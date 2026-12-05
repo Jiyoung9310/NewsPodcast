@@ -1,0 +1,12 @@
+.venv/
+.env
+cache/
+data/
+output/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+scripts/com.newspodcast.daily.plist

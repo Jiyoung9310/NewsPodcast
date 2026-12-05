@@ -1,0 +1,43 @@
+[project]
+name = "newspodcast"
+version = "0.1.0"
+description = "Daily Dual-Track Android & AI/Tech Korean Podcast Generator"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=2.25.0",
+    "edge-tts>=7.0.0",
+    "httpx>=0.28.0",
+    "feedparser>=6.0.11",
+    "trafilatura>=2.0.0",
+    "pydantic>=2.10.0",
+    "pyyaml>=6.0.2",
+    "python-dotenv>=1.0.1",
+    "typer>=0.15.0",
+    "rich>=13.9.0",
+    "imageio-ffmpeg>=0.6.0",
+    "mutagen>=1.47.0",
+    "pillow>=11.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.25.0",
+    "respx>=0.22.0",
+]
+
+[project.scripts]
+newspodcast = "newspodcast.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/newspodcast"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

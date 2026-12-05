@@ -1,0 +1,137 @@
+name: Daily Podcast Generator & YouTube RSS Publisher
+
+on:
+  schedule:
+    # 매일 오전 5:00 KST (UTC 20:00)
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Podcast track to generate"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - android
+          - ai-tech
+      tts:
+        description: "TTS engine"
+        required: true
+        default: "edge"
+        type: choice
+        options:
+          - edge
+          - gemini
+          - gemini-lite
+      target_minutes:
+        description: "Optional override for target duration (minutes)"
+        required: false
+        default: ""
+        type: string
+      force:
+        description: "Generate Android episode even if unseen articles < min_articles"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-podcast
+  cancel-in-progress: false
+
+jobs:
+  generate-and-publish:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PODCAST_OWNER_EMAIL: ${{ secrets.PODCAST_OWNER_EMAIL }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+
+      - name: Restore persisted state from gh-pages (history.db & metadata)
+        shell: bash
+        run: |
+          mkdir -p data output/episodes _gh_pages
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+            git fetch origin gh-pages --depth=1
+            git archive FETCH_HEAD | tar -x -C _gh_pages
+            if [ -f _gh_pages/state/history.db ]; then
+              cp _gh_pages/state/history.db data/history.db
+            fi
+            if [ -d _gh_pages/state/episodes ]; then
+              cp -R _gh_pages/state/episodes/. output/episodes/
+            fi
+          fi
+
+      - name: Set up uv and Python 3.12
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen || uv sync
+
+      - name: Generate podcast episodes
+        shell: bash
+        run: |
+          EPISODE_DATE="$(TZ=Asia/Seoul date +%Y-%m-%d)"
+          echo "EPISODE_DATE=$EPISODE_DATE" >> "$GITHUB_ENV"
+
+          TOPIC="${{ inputs.topic || 'all' }}"
+          TTS="${{ inputs.tts || 'edge' }}"
+          echo "TARGET_TOPIC=$TOPIC" >> "$GITHUB_ENV"
+
+          ARGS=(--topic "$TOPIC" --date "$EPISODE_DATE" --tts "$TTS")
+          if [ -n "${{ inputs.target_minutes }}" ]; then
+            ARGS+=(--target-minutes "${{ inputs.target_minutes }}")
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS+=(--force)
+          fi
+
+          uv run newspodcast generate "${ARGS[@]}"
+
+      - name: Publish MP3s to GitHub Releases and rebuild YouTube RSS feeds
+        shell: bash
+        run: |
+          PAGES_URL="${{ vars.PODCAST_PAGES_URL }}"
+          if [ -z "$PAGES_URL" ]; then
+            PAGES_URL="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+          fi
+          uv run newspodcast publish-github \
+            --repo "${{ github.repository }}" \
+            --pages-url "$PAGES_URL" \
+            --date "$EPISODE_DATE" \
+            --topic "$TARGET_TOPIC"
+
+      - name: Deploy RSS feeds, covers, and state to gh-pages branch
+        shell: bash
+        run: |
+          rm -rf _gh_pages_stage
+          mkdir -p _gh_pages_stage/state/episodes
+
+          cp output/feed-android.xml output/feed-ai-tech.xml output/feed.xml _gh_pages_stage/
+          cp output/cover-*.png output/index.html output/.nojekyll _gh_pages_stage/
+          if [ -f data/history.db ]; then
+            cp data/history.db _gh_pages_stage/state/history.db
+          fi
+
+          # Preserve lightweight metadata.json only (strictly exclude .mp3 files)
+          if [ -d output/episodes ]; then
+            (cd output/episodes && find . -name "metadata.json" -exec cp --parents {} ../../_gh_pages_stage/state/episodes/ \;)
+          fi
+
+          cd _gh_pages_stage
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(podcast): publish ${EPISODE_DATE} (${TARGET_TOPIC})"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages:gh-pages

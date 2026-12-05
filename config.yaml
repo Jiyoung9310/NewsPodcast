@@ -1,0 +1,137 @@
+llm:
+  model: "gemini-3.8-flash"
+
+tts:
+  default_engine: "gemini"
+  gemini_model: "gemini-3.8-flash-tts"
+  gemini_lite_model: "gemini-3.8-flash-lite-tts"
+  max_chunk_chars: 1100
+  host_voice_gemini: "Kore"
+  expert_voice_gemini: "Puck"
+  host_voice_edge: "ko-KR-SunHiNeural"
+  expert_voice_edge: "ko-KR-InJoonNeural"
+
+hosts:
+  host_name: "민지"
+  expert_name: "준호"
+
+tracks:
+  android:
+    title: "안드로이드 데일리 브리프"
+    description: "안드로이드 앱 개발자를 위한 최신 Android, Kotlin, Jetpack Compose, KMP 및 모바일 생태계 심층 팟캐스트"
+    target_minutes: 18
+    lookback_hours: 168
+    min_articles: 4
+    chars_per_minute: 430
+  ai-tech:
+    title: "AI·테크 데일리 딥다이브"
+    description: "GeekNews, Hacker News 및 글로벌 테크 미디어를 바탕으로 AI·개발자·기술 트렌드를 깊이 있게 다루는 데일리 팟캐스트"
+    target_minutes: 35
+    lookback_hours: 26
+    min_articles: 1
+    chars_per_minute: 430
+
+sources:
+  - name: "Android Developers Blog"
+    type: "rss"
+    url: "https://android-developers.googleblog.com/feeds/posts/default"
+    track_hint: "android"
+    weight: 2.4
+    enabled: true
+  - name: "Kotlin Blog"
+    type: "rss"
+    url: "https://blog.jetbrains.com/kotlin/feed/"
+    track_hint: "android"
+    weight: 1.8
+    enabled: true
+  - name: "ProAndroidDev"
+    type: "rss"
+    url: "https://proandroiddev.com/feed"
+    track_hint: "android"
+    weight: 1.7
+    enabled: true
+  - name: "r/androiddev"
+    type: "reddit"
+    url: "https://www.reddit.com/r/androiddev/top.json"
+    track_hint: "android"
+    weight: 1.6
+    enabled: true
+  - name: "GeekNews"
+    type: "rss"
+    url: "https://news.hada.io/rss/news"
+    track_hint: "general"
+    weight: 2.2
+    enabled: true
+  - name: "Hacker News"
+    type: "hackernews"
+    url: "https://hn.algolia.com/api/v1/search"
+    track_hint: "general"
+    weight: 1.2
+    enabled: true
+  - name: "TechCrunch"
+    type: "rss"
+    url: "https://techcrunch.com/feed/"
+    track_hint: "general"
+    weight: 1.6
+    enabled: true
+  - name: "The Verge"
+    type: "rss"
+    url: "https://www.theverge.com/rss/index.xml"
+    track_hint: "general"
+    weight: 1.6
+    enabled: true
+  - name: "Ars Technica"
+    type: "rss"
+    url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
+    track_hint: "general"
+    weight: 1.7
+    enabled: true
+
+routing:
+  android_strong_keywords:
+    - "android"
+    - "kotlin"
+    - "jetpack compose"
+    - "compose multiplatform"
+    - "kmp"
+    - "kotlin multiplatform"
+    - "gradle"
+    - "play store"
+    - "google play"
+    - "android studio"
+    - "apk"
+    - "aab"
+    - "adb"
+    - "gemini nano"
+    - "litert"
+    - "aicore"
+    - "안드로이드"
+    - "코틀린"
+    - "제트팩 컴포즈"
+    - "모바일 앱"
+    - "플레이 스토어"
+  ai_keywords:
+    - "ai"
+    - "llm"
+    - "agent"
+    - "gemini"
+    - "claude"
+    - "openai"
+    - "gpt"
+    - "anthropic"
+    - "model"
+    - "inference"
+    - "rag"
+    - "coding"
+    - "mcp"
+    - "인공지능"
+    - "에이전트"
+    - "모델"
+
+feed:
+  base_url: "http://localhost:8765"
+  author: "NewsPodcast AI"
+  owner_email: ""
+  language: "ko"
+  combined_title: "데일리 안드로이드 & AI·테크 팟캐스트"
+  combined_description: "안드로이드 최신 근황과 AI·개발자·글로벌 테크 트렌드를 함께 들을 수 있는 통합 팟캐스트 피드"
