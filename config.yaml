@@ -1,13 +1,18 @@
 llm:
   model: "gemini-3.8-flash"
+  fallback_models:
+    - "gemini-3.5-flash-lite"
+    - "gemini-3.1-flash-lite"
 
 tts:
   default_engine: "gemini"
   gemini_model: "gemini-3.8-flash-tts"
   gemini_lite_model: "gemini-3.8-flash-lite-tts"
   max_chunk_chars: 1100
-  host_voice_gemini: "Kore"
-  expert_voice_gemini: "Puck"
+  chunk_delay_seconds: 12.0
+  enable_fallback: true
+  host_voice_gemini: "en-us-jori"
+  expert_voice_gemini: "en-us-mako"
   host_voice_edge: "ko-KR-SunHiNeural"
   expert_voice_edge: "ko-KR-InJoonNeural"
 

@@ -99,5 +99,52 @@ def test_chunk_turns_respects_max_chars_and_splits_long_turn() -> None:
 
 
 def test_clean_text_for_edge_tts_strips_inline_tags() -> None:
-    raw = "와, 정말 대단하네요! <laugh> 잠깐만요 <short pause> 이것 좀 보세요."
+    raw = "와, 정말 대단하네요! |어 진짜요?| <laugh> 잠깐만요 <short pause> 이것 좀 보세요."
     assert clean_text_for_edge_tts(raw) == "와, 정말 대단하네요! 잠깐만요 이것 좀 보세요."
+
+
+def test_config_loads_jori_and_mako_voices() -> None:
+    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    assert cfg.tts.host_voice_gemini == "en-us-jori"
+    assert cfg.tts.expert_voice_gemini == "en-us-mako"
+    assert cfg.tts.chunk_delay_seconds == 12.0
+    assert cfg.tts.enable_fallback is True
+
+
+def test_gemini_tts_falls_back_on_rate_limit() -> None:
+    from newspodcast.tts.base import TTSEngine
+    from newspodcast.tts.gemini_tts import GeminiTTSEngine
+
+    class _DummyFallback(TTSEngine):
+        engine_id = "edge"
+        model_id = "edge-tts"
+        voices = ("a", "b")
+
+        def synthesize_chunk(self, turns: list[DialogueTurn]) -> bytes:
+            return b"RIFF_FALLBACK_WAV"
+
+    class _FailingInteractions:
+        def create(self, **kwargs):  # noqa: ANN003, ANN201
+            raise RuntimeError("429 RESOURCE_EXHAUSTED")
+
+    class _FakeClient:
+        interactions = _FailingInteractions()
+
+    engine = GeminiTTSEngine(
+        api_key="test-key",
+        max_retries=1,
+        chunk_delay_seconds=0.0,
+        fallback_engines=[_DummyFallback()],
+    )
+    engine.client = _FakeClient()  # type: ignore[assignment]
+
+    out = engine.synthesize_chunk([DialogueTurn(speaker="host", text="테스트", style="casual")])
+    assert out == b"RIFF_FALLBACK_WAV"
+
+
+def test_sanitize_turn_text_strips_speaker_prefix() -> None:
+    from newspodcast.scriptwriter.generator import sanitize_turn_text
+
+    assert sanitize_turn_text("민지: 안녕하세요!", "민지", "준호") == "안녕하세요!"
+    assert sanitize_turn_text("준호 : 맞아요", "민지", "준호") == "맞아요"
+    assert sanitize_turn_text("그냥 본문입니다.", "민지", "준호") == "그냥 본문입니다."

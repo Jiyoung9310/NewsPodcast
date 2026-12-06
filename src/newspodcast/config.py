@@ -13,6 +13,18 @@ from pydantic import BaseModel, Field
 
 class LLMConfig(BaseModel):
     model: str = "gemini-3.8-flash"
+    fallback_models: list[str] = Field(
+        default_factory=lambda: ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+    )
+
+
+def disable_interactions_retry(client: object) -> None:
+    """Disable google-genai's built-in Retry-After sleep so our code handles fallback/backoff."""
+    interactions = getattr(client, "interactions", None)
+    sdk_cfg = getattr(interactions, "sdk_configuration", None)
+    retry_cfg = getattr(sdk_cfg, "retry_config", None)
+    if retry_cfg is not None and hasattr(retry_cfg, "strategy"):
+        retry_cfg.strategy = "none"
 
 
 class TTSConfig(BaseModel):
@@ -20,8 +32,10 @@ class TTSConfig(BaseModel):
     gemini_model: str = "gemini-3.8-flash-tts"
     gemini_lite_model: str = "gemini-3.8-flash-lite-tts"
     max_chunk_chars: int = 1100
-    host_voice_gemini: str = "Kore"
-    expert_voice_gemini: str = "Puck"
+    chunk_delay_seconds: float = 12.0
+    enable_fallback: bool = True
+    host_voice_gemini: str = "en-us-jori"
+    expert_voice_gemini: str = "en-us-mako"
     host_voice_edge: str = "ko-KR-SunHiNeural"
     expert_voice_edge: str = "ko-KR-InJoonNeural"
 

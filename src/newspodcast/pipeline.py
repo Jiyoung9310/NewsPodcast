@@ -42,21 +42,36 @@ _CHAPTER_LIST_ADAPTER = TypeAdapter(list[ChapterScript])
 
 
 def build_tts_engine(tts_mode: str, config: AppConfig) -> TTSEngine:
+    edge_engine = EdgeTTSEngine(
+        host_voice=config.tts.host_voice_edge,
+        expert_voice=config.tts.expert_voice_edge,
+    )
     if tts_mode == "edge":
-        return EdgeTTSEngine(
-            host_voice=config.tts.host_voice_edge,
-            expert_voice=config.tts.expert_voice_edge,
-        )
+        return edge_engine
+
     if tts_mode == "gemini-lite":
+        fallbacks: list[TTSEngine] = [edge_engine] if config.tts.enable_fallback else []
         return GeminiTTSEngine(
             model_name=config.tts.gemini_lite_model,
             host_voice=config.tts.host_voice_gemini,
             expert_voice=config.tts.expert_voice_gemini,
+            chunk_delay_seconds=config.tts.chunk_delay_seconds,
+            fallback_engines=fallbacks,
         )
+
+    lite_engine = GeminiTTSEngine(
+        model_name=config.tts.gemini_lite_model,
+        host_voice=config.tts.host_voice_gemini,
+        expert_voice=config.tts.expert_voice_gemini,
+        chunk_delay_seconds=config.tts.chunk_delay_seconds,
+    )
+    gemini_fallbacks: list[TTSEngine] = [lite_engine, edge_engine] if config.tts.enable_fallback else []
     return GeminiTTSEngine(
         model_name=config.tts.gemini_model,
         host_voice=config.tts.host_voice_gemini,
         expert_voice=config.tts.expert_voice_gemini,
+        chunk_delay_seconds=config.tts.chunk_delay_seconds,
+        fallback_engines=gemini_fallbacks,
     )
 
 

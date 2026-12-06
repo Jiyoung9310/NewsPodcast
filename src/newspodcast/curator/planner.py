@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import logging
+import time
 from typing import Protocol
 
 from google import genai
 
-from newspodcast.config import AppConfig
+from newspodcast.config import AppConfig, disable_interactions_retry
 from newspodcast.models import EpisodeOutline, NewsItem, TopicType
 
 logger = logging.getLogger(__name__)
@@ -29,6 +30,7 @@ class OutlinePlanner(Protocol):
 class GeminiOutlinePlanner:
     def __init__(self, api_key: str | None = None) -> None:
         self.client = genai.Client(api_key=api_key) if api_key else genai.Client()
+        disable_interactions_retry(self.client)
 
     def plan_outline(
         self,
@@ -91,16 +93,46 @@ class GeminiOutlinePlanner:
             f"Candidate Articles:\n{candidates_block}"
         )
 
-        interaction = self.client.interactions.create(
-            model=config.llm.model,
-            system_instruction=system_instruction,
-            input=prompt,
-            response_format={
-                "type": "text",
-                "mime_type": "application/json",
-                "schema": EpisodeOutline.model_json_schema(),
-            },
-        )
+        models_to_try = [config.llm.model, *config.llm.fallback_models]
+        interaction = None
+        last_exc: Exception | None = None
+        for model_name in models_to_try:
+            for attempt in range(1, 4):
+                try:
+                    interaction = self.client.interactions.create(
+                        model=model_name,
+                        system_instruction=system_instruction,
+                        input=prompt,
+                        response_format={
+                            "type": "text",
+                            "mime_type": "application/json",
+                            "schema": EpisodeOutline.model_json_schema(),
+                        },
+                        timeout=90.0,
+                    )
+                    break
+                except Exception as exc:
+                    last_exc = exc
+                    msg = str(exc).lower()
+                    if "429" in msg and ("per day" in msg or "retry in" in msg):
+                        logger.warning("Model %s hit daily quota; trying next fallback model...", model_name)
+                        break
+                    if attempt == 3:
+                        break
+                    delay = 10 * attempt if "429" in msg else 2 ** attempt
+                    logger.warning(
+                        "Outline planner (%s) attempt %d/3 failed (%s); retrying in %ds",
+                        model_name,
+                        attempt,
+                        exc,
+                        delay,
+                    )
+                    time.sleep(delay)
+            if interaction is not None:
+                break
+        if interaction is None:
+            assert last_exc is not None
+            raise last_exc
         outline = EpisodeOutline.model_validate_json(interaction.output_text)
         # Ensure target_chars match our calibrated targets
         for idx, chapter in enumerate(outline.chapters):

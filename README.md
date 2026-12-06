@@ -65,7 +65,7 @@ uv run newspodcast install-schedule --hour 7 --minute 0 --topic all --tts gemini
 
 ## GitHub Actions 자동 생성 & YouTube 팟캐스트 RSS 연동 가이드
 
-내 맥을 켜두지 않아도 매일 **오전 5시(KST)** 에 GitHub Actions가 자동으로 에피소드를 생성해 **GitHub Releases(MP3)** 와 **GitHub Pages(RSS)** 에 올리고, **YouTube Studio가 RSS를 읽어 자동으로 YouTube(및 YouTube Music)에 업로드**하도록 구성할 수 있습니다.
+내 맥을 켜두지 않아도 매일 **오전 5시(KST)** 에 GitHub Actions가 자동으로 에피소드를 생성해 **GitHub Releases(MP3)** 와 **GitHub Pages(RSS)** 에 올리고, **YouTube Studio가 RSS를 읽어 자동으로 YouTube(및 YouTube Music)에 업로드**하도록 구성할 수 있습니다. (기본 음성은 NotebookLM 스타일 대화 + `Jori`/`Mako` 보이스의 `gemini-3.8-flash-tts`이며, 무료 한도 초과 시 `gemini-lite` → `edge`로 자동 전환됩니다.)
 
 ### 1. GitHub 저장소 생성 및 푸시 (Public 권장)
 무료 GitHub Pages 호스팅을 위해 **Public 저장소**로 생성하는 것을 권장합니다.

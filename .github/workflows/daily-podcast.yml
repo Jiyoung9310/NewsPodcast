@@ -18,12 +18,12 @@ on:
       tts:
         description: "TTS engine"
         required: true
-        default: "edge"
+        default: "gemini"
         type: choice
         options:
-          - edge
           - gemini
           - gemini-lite
+          - edge
       target_minutes:
         description: "Optional override for target duration (minutes)"
         required: false
@@ -85,7 +85,7 @@ jobs:
           echo "EPISODE_DATE=$EPISODE_DATE" >> "$GITHUB_ENV"
 
           TOPIC="${{ inputs.topic || 'all' }}"
-          TTS="${{ inputs.tts || 'edge' }}"
+          TTS="${{ inputs.tts || 'gemini' }}"
           echo "TARGET_TOPIC=$TOPIC" >> "$GITHUB_ENV"
 
           ARGS=(--topic "$TOPIC" --date "$EPISODE_DATE" --tts "$TTS")

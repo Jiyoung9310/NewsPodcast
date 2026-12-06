@@ -16,13 +16,15 @@ from newspodcast.audio.mixer import resolve_ffmpeg
 from newspodcast.models import DialogueTurn
 from newspodcast.tts.base import TTSEngine
 
+_BACKCHANNEL_RE = re.compile(r"\|[^|]+\|")
 _INLINE_TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
 
 
 def clean_text_for_edge_tts(text: str) -> str:
-    """Strip inline vocal tags like <laugh> or <short pause> before Edge-TTS synthesis."""
-    cleaned = _INLINE_TAG_RE.sub(" ", text)
+    """Strip Gemini backchannels (|...|) and inline vocal tags (<laugh>) before Edge-TTS."""
+    cleaned = _BACKCHANNEL_RE.sub(" ", text)
+    cleaned = _INLINE_TAG_RE.sub(" ", cleaned)
     return _WS_RE.sub(" ", cleaned).strip()
 
 
