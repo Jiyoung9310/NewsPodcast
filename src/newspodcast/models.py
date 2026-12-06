@@ -76,6 +76,9 @@ class EpisodeMetadata(BaseModel):
     episode_summary: str
     audio_filename: str
     audio_url: str | None = None
+    script_url: str | None = None
+    transcript_vtt_url: str | None = None
+    transcript_txt_url: str | None = None
     audio_size_bytes: int
     duration_seconds: float
     tts_engine: str

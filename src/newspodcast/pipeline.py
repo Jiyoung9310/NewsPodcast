@@ -31,6 +31,11 @@ from newspodcast.scriptwriter.generator import (
     render_script_markdown,
     render_shownotes_markdown,
 )
+from newspodcast.scriptwriter.transcript import (
+    render_script_html,
+    render_webvtt,
+    render_youtube_transcript_txt,
+)
 from newspodcast.storage.history import HistoryStore
 from newspodcast.tts.base import TTSEngine
 from newspodcast.tts.edge_tts_engine import EdgeTTSEngine
@@ -270,6 +275,15 @@ def run_topic_pipeline(
     )
     (ep_dir / "script.md").write_text(render_script_markdown(outline, chapters, config), encoding="utf-8")
     (ep_dir / "shownotes.md").write_text(render_shownotes_markdown(metadata), encoding="utf-8")
+    (ep_dir / "transcript.txt").write_text(render_youtube_transcript_txt(chapters), encoding="utf-8")
+    (ep_dir / "transcript.vtt").write_text(
+        render_webvtt(chapters, chapter_timestamps, config),
+        encoding="utf-8",
+    )
+    (ep_dir / "script.html").write_text(
+        render_script_html(metadata, chapters, config),
+        encoding="utf-8",
+    )
     (ep_dir / "metadata.json").write_text(metadata.model_dump_json(indent=2), encoding="utf-8")
 
     # 7. Mark used articles as broadcasted & rebuild RSS feeds

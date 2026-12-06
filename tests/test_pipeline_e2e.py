@@ -192,6 +192,9 @@ def test_dual_track_e2e_and_resume_hits_cache(tmp_path: Path) -> None:
     ep_dir = cfg.output_dir / "episodes" / "ai-tech" / "2026-12-05"
     assert (ep_dir / "episode.mp3").exists()
     assert (ep_dir / "script.md").exists()
+    assert (ep_dir / "script.html").exists()
+    assert (ep_dir / "transcript.txt").exists()
+    assert (ep_dir / "transcript.vtt").exists()
     assert (ep_dir / "shownotes.md").exists()
     assert (ep_dir / "metadata.json").exists()
 

@@ -67,6 +67,9 @@ jobs:
             if [ -d _gh_pages/state/episodes ]; then
               cp -R _gh_pages/state/episodes/. output/episodes/
             fi
+            if [ -d _gh_pages/episodes ]; then
+              cp -R _gh_pages/episodes/. output/episodes/
+            fi
           fi
 
       - name: Set up uv and Python 3.12
@@ -123,9 +126,11 @@ jobs:
             cp data/history.db _gh_pages_stage/state/history.db
           fi
 
-          # Preserve lightweight metadata.json only (strictly exclude .mp3 files)
+          # Preserve lightweight metadata.json and web transcripts (strictly exclude .mp3 files)
           if [ -d output/episodes ]; then
             (cd output/episodes && find . -name "metadata.json" -exec cp --parents {} ../../_gh_pages_stage/state/episodes/ \;)
+            mkdir -p _gh_pages_stage/episodes
+            (cd output/episodes && find . \( -name "script.html" -o -name "transcript.vtt" -o -name "transcript.txt" \) -exec cp --parents {} ../../_gh_pages_stage/episodes/ \;)
           fi
 
           cd _gh_pages_stage

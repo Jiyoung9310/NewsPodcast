@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import json
 import logging
 import shutil
 import subprocess
@@ -13,7 +14,8 @@ from pathlib import Path
 from newspodcast.audio.duration import format_timestamp
 from newspodcast.config import AppConfig
 from newspodcast.feed.rss_builder import _load_episodes, rebuild_all_feeds
-from newspodcast.models import EpisodeMetadata, TopicType
+from newspodcast.models import ChapterScript, EpisodeMetadata, TopicType
+from newspodcast.scriptwriter.transcript import render_script_html
 
 logger = logging.getLogger(__name__)
 
@@ -61,6 +63,13 @@ def upload_episode_to_release(
             shutil.copy2(script_src, staged_script)
             upload_files.append(str(staged_script))
 
+        for extra_name in ("transcript.txt", "transcript.vtt"):
+            extra_src = ep_dir / extra_name
+            if extra_src.exists():
+                staged_extra = tmp_root / f"{meta.topic}-{meta.date}-{extra_name}"
+                shutil.copy2(extra_src, staged_extra)
+                upload_files.append(str(staged_extra))
+
         check_proc = subprocess.run(
             ["gh", "release", "view", tag, "--repo", repo],
             stdout=subprocess.DEVNULL,
@@ -101,10 +110,15 @@ def render_pages_index_html(output_dir: Path, pages_url: str, config: AppConfig)
     ep_items = []
     for ep in episodes:
         audio_href = html.escape(ep.audio_url or f"{clean_base}/episodes/{ep.topic}/{ep.date}/{ep.audio_filename}", quote=True)
+        script_link = (
+            f' · <a href="{html.escape(ep.script_url, quote=True)}">대본 보기</a>'
+            if ep.script_url
+            else ""
+        )
         ep_items.append(
             f"<li><strong>[{html.escape(ep.topic)}] {html.escape(ep.date)}</strong> — "
             f"{html.escape(ep.episode_title)} ({format_timestamp(ep.duration_seconds)}) "
-            f'— <a href="{audio_href}">MP3</a></li>'
+            f'— <a href="{audio_href}">MP3</a>{script_link}</li>'
         )
     ep_list_html = "\n".join(ep_items) if ep_items else "<li>아직 발행된 에피소드가 없습니다.</li>"
 
@@ -166,6 +180,27 @@ def publish_to_github(
         meta = EpisodeMetadata.model_validate_json(meta_path.read_text(encoding="utf-8"))
         release_url = uploader(repo, ep_dir, meta, dry_run)
         meta.audio_url = release_url
+
+        ep_pages_base = f"{clean_pages_url}/episodes/{topic}/{episode_date}"
+        script_json_path = ep_dir / "script.json"
+        if (ep_dir / "script.html").exists() or script_json_path.exists():
+            meta.script_url = f"{ep_pages_base}/script.html"
+        if (ep_dir / "transcript.vtt").exists():
+            meta.transcript_vtt_url = f"{ep_pages_base}/transcript.vtt"
+        if (ep_dir / "transcript.txt").exists():
+            meta.transcript_txt_url = f"{ep_pages_base}/transcript.txt"
+
+        if script_json_path.exists():
+            try:
+                raw_script = json.loads(script_json_path.read_text(encoding="utf-8"))
+                chapters = [ChapterScript.model_validate(c) for c in raw_script.get("chapters", [])]
+                (ep_dir / "script.html").write_text(
+                    render_script_html(meta, chapters, config),
+                    encoding="utf-8",
+                )
+            except Exception as exc:
+                logger.warning("Failed to re-render script.html for %s/%s: %s", topic, episode_date, exc)
+
         meta_path.write_text(meta.model_dump_json(indent=2), encoding="utf-8")
 
     feeds = rebuild_all_feeds(

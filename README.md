@@ -106,6 +106,9 @@ git push -u origin main
 ## 생성 결과물 구조
 - `output/episodes/<topic>/<YYYY-MM-DD>/episode.mp3` (`-16 LUFS` 정규화, 128kbps MP3 + ID3)
 - `output/episodes/<topic>/<YYYY-MM-DD>/script.md` (전체 대화 대본)
+- `output/episodes/<topic>/<YYYY-MM-DD>/script.html` (웹 대본 페이지 · YouTube 영상 설명란에 자동 링크)
+- `output/episodes/<topic>/<YYYY-MM-DD>/transcript.txt` (YouTube Studio "타이밍 없이 업로드"용 순수 대본)
+- `output/episodes/<topic>/<YYYY-MM-DD>/transcript.vtt` (WebVTT 자막 · RSS `<podcast:transcript>` 자동 연결)
 - `output/episodes/<topic>/<YYYY-MM-DD>/shownotes.md` (챕터 타임스탬프 + 원문 링크)
 - `output/feed-android.xml`, `output/feed-ai-tech.xml`, `output/feed.xml`
 - `data/history.db` (기보도 기사 중복 방지 SQLite DB)

@@ -17,10 +17,12 @@ from newspodcast.models import EpisodeMetadata, TopicType
 ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 CONTENT_NS = "http://purl.org/rss/1.0/modules/content/"
 ATOM_NS = "http://www.w3.org/2005/Atom"
+PODCAST_NS = "https://podcastindex.org/namespace/1.0"
 
 ET.register_namespace("itunes", ITUNES_NS)
 ET.register_namespace("content", CONTENT_NS)
 ET.register_namespace("atom", ATOM_NS)
+ET.register_namespace("podcast", PODCAST_NS)
 
 
 def _load_episodes(output_dir: Path, topics: list[TopicType]) -> list[EpisodeMetadata]:
@@ -39,8 +41,11 @@ def _load_episodes(output_dir: Path, topics: list[TopicType]) -> list[EpisodeMet
 
 
 def _render_plain_description(ep: EpisodeMetadata) -> str:
-    """Render YouTube-compatible plain-text description starting with 00:00 chapter timestamps."""
-    lines = [ep.episode_summary, "", "챕터 타임스탬프:", "00:00 인트로"]
+    """Render YouTube-compatible plain-text description starting with transcript link and 00:00 chapters."""
+    lines = [ep.episode_summary]
+    if ep.script_url:
+        lines.extend(["", f"📄 전체 대본 보기: {ep.script_url}"])
+    lines.extend(["", "챕터 타임스탬프:", "00:00 인트로"])
     for ch in ep.chapters:
         ts = format_timestamp(ch.start_seconds)
         lines.append(f"{ts} {ch.chapter_index}. {ch.title}")
@@ -52,7 +57,15 @@ def _render_plain_description(ep: EpisodeMetadata) -> str:
 
 
 def _render_html_shownotes(ep: EpisodeMetadata) -> str:
-    parts = [f"<p>{html.escape(ep.episode_summary)}</p>", "<h3>챕터 타임스탬프</h3><ul>"]
+    parts = [f"<p>{html.escape(ep.episode_summary)}</p>"]
+    if ep.script_url:
+        safe_script_url = html.escape(ep.script_url, quote=True)
+        link_line = f'<a href="{safe_script_url}">📄 전체 대본 보기</a>'
+        if ep.transcript_txt_url:
+            safe_txt_url = html.escape(ep.transcript_txt_url, quote=True)
+            link_line += f' · <a href="{safe_txt_url}">YouTube 자막용 텍스트(.txt)</a>'
+        parts.append(f"<p>{link_line}</p>")
+    parts.append("<h3>챕터 타임스탬프</h3><ul>")
     parts.append("<li><code>00:00</code> <strong>인트로</strong></li>")
     for ch in ep.chapters:
         ts = format_timestamp(ch.start_seconds)
@@ -133,6 +146,17 @@ def _build_feed_xml(
                 "type": "audio/mpeg",
             },
         )
+        if ep.transcript_vtt_url:
+            ET.SubElement(
+                item,
+                f"{{{PODCAST_NS}}}transcript",
+                {
+                    "url": ep.transcript_vtt_url,
+                    "type": "text/vtt",
+                    "language": config.feed.language,
+                    "rel": "captions",
+                },
+            )
 
     ET.indent(rss, space="  ")
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
