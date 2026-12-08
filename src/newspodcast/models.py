@@ -82,6 +82,7 @@ class EpisodeMetadata(BaseModel):
     audio_size_bytes: int
     duration_seconds: float
     tts_engine: str
+    guid_suffix: str | None = None
     chapters: list[ChapterTimestamp]
     articles: list[ArticleRef]
     created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))

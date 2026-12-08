@@ -129,8 +129,9 @@ def _build_feed_xml(
         ep_url_path = f"episodes/{ep.topic}/{ep.date}/{quote(ep.audio_filename)}"
         enclosure_url = ep.audio_url or f"{clean_base}/{ep_url_path}"
 
+        guid_value = f"{ep.topic}-{ep.date}-{ep.guid_suffix}" if ep.guid_suffix else f"{ep.topic}-{ep.date}"
         ET.SubElement(item, "title").text = f"[{ep.date}] {ep.episode_title}"
-        ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = f"{ep.topic}-{ep.date}"
+        ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = guid_value
         pub_dt = ep.created_at if ep.created_at.tzinfo else ep.created_at.replace(tzinfo=timezone.utc)
         ET.SubElement(item, "pubDate").text = format_datetime(pub_dt)
         ET.SubElement(item, "description").text = _render_plain_description(ep)

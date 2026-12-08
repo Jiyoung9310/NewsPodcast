@@ -32,7 +32,11 @@ def upload_episode_to_release(
 ) -> str:
     """Upload episode MP3 (+ shownotes/script) to a GitHub Release via gh CLI and return public MP3 URL."""
     tag = f"ep-{meta.topic}-{meta.date}"
-    asset_name = f"{meta.topic}-{meta.date}.mp3"
+    asset_name = (
+        f"{meta.topic}-{meta.date}-{meta.guid_suffix}.mp3"
+        if meta.guid_suffix
+        else f"{meta.topic}-{meta.date}.mp3"
+    )
     asset_url = build_release_asset_url(repo, tag, asset_name)
 
     if dry_run:

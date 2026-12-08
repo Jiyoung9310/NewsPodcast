@@ -20,6 +20,11 @@ from newspodcast.feed.rss_builder import rebuild_all_feeds
 from newspodcast.feed.server import create_range_server, detect_lan_ip
 from newspodcast.models import TopicType
 from newspodcast.pipeline import collect_candidates_by_topic, run_topic_pipeline
+from newspodcast.revoice import (
+    fetch_remote_episode_inputs,
+    publish_revoiced_to_github_pages,
+    revoice_from_script,
+)
 
 app = typer.Typer(
     name="newspodcast",
@@ -174,6 +179,68 @@ def publish_github(
     )
     for f in feeds:
         console.print(f"[green]Published feed:[/green] {f}")
+
+
+@app.command()
+def revoice(
+    topic: Literal["android", "ai-tech"] = typer.Option(..., help="Track to revoice"),
+    date: str = typer.Option(..., help="Episode date YYYY-MM-DD"),
+    tts: Literal["gemini", "gemini-lite", "edge"] = typer.Option("gemini", help="TTS engine"),
+    max_chunk_chars: int = typer.Option(1800, help="Max chars per TTS chunk (higher saves daily calls)"),
+    guid_suffix: Optional[str] = typer.Option("v2", help="GUID suffix so YouTube/apps ingest as new episode"),
+    publish_repo: Optional[str] = typer.Option(None, help="GitHub repo (OWNER/REPO) to download script & publish"),
+    pages_url: Optional[str] = typer.Option(None, help="GitHub Pages base URL when publishing"),
+    owner_email: Optional[str] = typer.Option(None, help="Owner email for <itunes:email>"),
+    dry_run: bool = typer.Option(False, help="Skip gh release upload and gh-pages push"),
+    config_path: Optional[Path] = typer.Option(None, "--config", help="Path to config.yaml"),
+) -> None:
+    """Re-synthesize audio from an existing script.md without re-running LLM script generation."""
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+    cfg = load_config(config_path)
+    ep_dir = cfg.output_dir / "episodes" / topic / date
+
+    if publish_repo:
+        console.print(f"[cyan]Fetching remote script.md and metadata.json from {publish_repo}...[/cyan]")
+        script_path, meta_path = fetch_remote_episode_inputs(publish_repo, topic, date, ep_dir, overwrite=True)
+    else:
+        script_path = ep_dir / "script.md"
+        meta_path = ep_dir / "metadata.json"
+
+    meta = revoice_from_script(
+        topic=topic,
+        episode_date=date,
+        script_md_path=script_path,
+        metadata_path=meta_path,
+        ep_dir=ep_dir,
+        output_dir=cfg.output_dir,
+        cache_dir=cfg.cache_dir,
+        config=cfg,
+        tts_mode=tts,
+        max_chunk_chars=max_chunk_chars,
+        guid_suffix=guid_suffix,
+        status_cb=lambda m: console.print(f"  {m}"),
+    )
+    console.print(
+        f"[bold green]Revoiced ({topic} {date}):[/bold green] "
+        f"{format_timestamp(meta.duration_seconds)} | engine={meta.tts_engine} | guid_suffix={meta.guid_suffix}"
+    )
+
+    if publish_repo:
+        if not pages_url:
+            owner, repo_name = publish_repo.split("/", 1)
+            pages_url = f"https://{owner}.github.io/{repo_name}"
+        feeds = publish_revoiced_to_github_pages(
+            repo=publish_repo,
+            pages_url=pages_url,
+            topic=topic,
+            episode_date=date,
+            ep_dir=ep_dir,
+            config=cfg,
+            owner_email=owner_email,
+            dry_run=dry_run,
+        )
+        for f in feeds:
+            console.print(f"[green]Updated GitHub Pages feed:[/green] {f.name}")
 
 
 @app.command()
