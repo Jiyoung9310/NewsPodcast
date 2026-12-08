@@ -184,7 +184,7 @@ def test_github_actions_workflow_yaml_valid() -> None:
     # Note: YAML 1.1 parses top-level 'on:' key as boolean True unless quoted
     on_block = parsed.get("on") if "on" in parsed else parsed.get(True)
     assert on_block is not None
-    assert on_block["schedule"][0]["cron"] == "0 20 * * *"
+    assert on_block["schedule"][0]["cron"] == "17 17 * * *"
     assert on_block["workflow_dispatch"]["inputs"]["tts"]["default"] == "gemini"
     assert parsed["permissions"]["contents"] == "write"
     steps_text = "\n".join(str(s.get("run", "")) for s in parsed["jobs"]["generate-and-publish"]["steps"])
