@@ -2,8 +2,8 @@ name: Daily Podcast Generator & YouTube RSS Publisher
 
 on:
   schedule:
-    # 매일 새벽 2:17 KST (UTC 17:17 — 정각 큐 혼잡 회피용 비정각 스케줄)
-    - cron: "17 17 * * *"
+    # 주중(월~금) 새벽 2:17 KST, 주말(토·일) 휴무 (UTC 일~목 17:17 — 정각 큐 혼잡 회피용 비정각 스케줄)
+    - cron: "17 17 * * 0-4"
   workflow_dispatch:
     inputs:
       topic:

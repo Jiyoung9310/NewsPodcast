@@ -177,14 +177,14 @@ def test_transcript_renderers_produce_clean_txt_and_valid_vtt() -> None:
 
 
 def test_github_actions_workflow_yaml_valid() -> None:
-    wf_path = Path("/Users/jiyoung/workspace/NewsPotcast/.github/workflows/daily-podcast.yml")
+    wf_path = Path(__file__).resolve().parent.parent / ".github" / "workflows" / "daily-podcast.yml"
     assert wf_path.exists()
     parsed = yaml.safe_load(wf_path.read_text(encoding="utf-8"))
 
     # Note: YAML 1.1 parses top-level 'on:' key as boolean True unless quoted
     on_block = parsed.get("on") if "on" in parsed else parsed.get(True)
     assert on_block is not None
-    assert on_block["schedule"][0]["cron"] == "17 17 * * *"
+    assert on_block["schedule"][0]["cron"] == "17 17 * * 0-4"
     assert on_block["workflow_dispatch"]["inputs"]["tts"]["default"] == "gemini"
     assert parsed["permissions"]["contents"] == "write"
     steps_text = "\n".join(str(s.get("run", "")) for s in parsed["jobs"]["generate-and-publish"]["steps"])
