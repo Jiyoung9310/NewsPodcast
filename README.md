@@ -65,7 +65,7 @@ uv run newspodcast install-schedule --hour 7 --minute 0 --topic all --tts gemini
 
 ## GitHub Actions 자동 생성 & YouTube 팟캐스트 RSS 연동 가이드
 
-내 맥을 켜두지 않아도 **주중(월~금) 새벽 2시 17분(KST, UTC 일~목 17:17 · 주말 휴무)** 에 GitHub Actions가 자동으로 에피소드를 생성해 **GitHub Releases(MP3)** 와 **GitHub Pages(RSS)** 에 올리고, **YouTube Studio가 RSS를 읽어 자동으로 YouTube(및 YouTube Music)에 업로드**하도록 구성할 수 있습니다. (정각 스케줄 혼잡을 피해 새벽 2시 17분으로 설정되어 있어 지연이 발생해도 출근 전 반영되며, 기본 음성은 NotebookLM 스타일 대화 + `Jori`/`Mako` 보이스의 `gemini-3.8-flash-tts`이고 무료 한도 초과 시 `gemini-lite` → `edge`로 자동 전환됩니다.)
+내 맥을 켜두지 않아도 외부 **Google Apps Script**가 **주중(월~금) 새벽 2~3시(KST · 주말 휴무)** 에 GitHub Actions의 `workflow_dispatch`를 트리거해 자동으로 에피소드를 생성하고 **GitHub Releases(MP3)** 와 **GitHub Pages(RSS)** 에 올리며, **YouTube Studio가 RSS를 읽어 자동으로 YouTube(및 YouTube Music)에 업로드**하도록 구성할 수 있습니다. (GitHub Actions 내장 `schedule` cron의 지연 실행과 중복을 피하기 위해 외부 `workflow_dispatch` 트리거를 사용하며, 기본 음성은 NotebookLM 스타일 대화 + `Jori`/`Mako` 보이스의 `gemini-3.8-flash-tts`이고 무료 한도 초과 시 `gemini-lite` → `edge`로 자동 전환됩니다.)
 
 ### 1. GitHub 저장소 생성 및 푸시 (Public 권장)
 무료 GitHub Pages 호스팅을 위해 **Public 저장소**로 생성하는 것을 권장합니다.
@@ -99,7 +99,7 @@ git push -u origin main
 1. **YouTube Studio** → 우측 상단 **만들기(Create)** → **새 팟캐스트(New podcast)** → **RSS 피드 제출(Submit RSS feed)** 선택
 2. 위 RSS URL(`feed-android.xml`, `feed-ai-tech.xml` 각각 별도 팟캐스트로 등록 권장)을 입력
 3. `PODCAST_OWNER_EMAIL`로 온 6자리 인증 코드를 입력해 소유권 확인 완료
-4. 이후 주중(월~금) 새벽 2시 17분(KST, 주말 휴무) GitHub Actions가 새 에피소드를 발행하면 YouTube가 자동으로 커버 이미지 + `00:00` 챕터 타임스탬프가 포함된 팟캐스트 영상을 채널에 업로드합니다.
+4. 이후 주중(월~금) 새벽 2~3시(KST, 주말 휴무) 외부 Google Apps Script가 `workflow_dispatch`로 GitHub Actions를 실행해 새 에피소드를 발행하면 YouTube가 자동으로 커버 이미지 + `00:00` 챕터 타임스탬프가 포함된 팟캐스트 영상을 채널에 업로드합니다.
 
 ---
 
