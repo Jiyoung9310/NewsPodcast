@@ -70,7 +70,7 @@ uv run newspodcast install-schedule --hour 7 --minute 0 --topic all --tts gemini
 ### 1. GitHub 저장소 생성 및 푸시 (Public 권장)
 무료 GitHub Pages 호스팅을 위해 **Public 저장소**로 생성하는 것을 권장합니다.
 ```bash
-cd /Users/jiyoung/workspace/NewsPotcast
+cd /Users/jiyoung/workspace/NewsPodcast
 git init
 git add .
 git commit -m "feat: initial newspodcast dual-track generator"

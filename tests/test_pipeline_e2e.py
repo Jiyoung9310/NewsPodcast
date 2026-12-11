@@ -119,7 +119,7 @@ def _make_items(topic_hint: str, count: int) -> list[NewsItem]:
 
 
 def _isolated_config(tmp_path: Path) -> AppConfig:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     cfg.project_root = tmp_path
     cfg.data_dir = tmp_path / "data"
     cfg.cache_dir = tmp_path / "cache"

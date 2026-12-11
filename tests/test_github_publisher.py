@@ -23,7 +23,7 @@ PODCAST_NS = "https://podcastindex.org/namespace/1.0"
 
 
 def test_publish_to_github_sets_release_url_and_youtube_rss_fields(tmp_path: Path) -> None:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     cfg.output_dir = tmp_path / "output"
     ep_dir = cfg.output_dir / "episodes" / "android" / "2026-12-05"
     ep_dir.mkdir(parents=True)
@@ -90,8 +90,8 @@ def test_publish_to_github_sets_release_url_and_youtube_rss_fields(tmp_path: Pat
     feeds = publish_to_github(
         output_dir=cfg.output_dir,
         config=cfg,
-        repo="jiyoung/NewsPotcast",
-        pages_url="https://jiyoung.github.io/NewsPotcast",
+        repo="jiyoung/NewsPodcast",
+        pages_url="https://jiyoung.github.io/NewsPodcast",
         episode_date="2026-12-05",
         topics=["android", "ai-tech"],
         owner_email="owner@example.com",
@@ -99,14 +99,14 @@ def test_publish_to_github_sets_release_url_and_youtube_rss_fields(tmp_path: Pat
     )
 
     assert len(feeds) == 3
-    assert uploaded_calls == [("jiyoung/NewsPotcast", "ep-android-2026-12-05")]
+    assert uploaded_calls == [("jiyoung/NewsPodcast", "ep-android-2026-12-05")]
 
     updated_meta = EpisodeMetadata.model_validate_json((ep_dir / "metadata.json").read_text(encoding="utf-8"))
-    expected_url = "https://github.com/jiyoung/NewsPotcast/releases/download/ep-android-2026-12-05/android-2026-12-05.mp3"
+    expected_url = "https://github.com/jiyoung/NewsPodcast/releases/download/ep-android-2026-12-05/android-2026-12-05.mp3"
     assert updated_meta.audio_url == expected_url
-    assert updated_meta.script_url == "https://jiyoung.github.io/NewsPotcast/episodes/android/2026-12-05/script.html"
-    assert updated_meta.transcript_vtt_url == "https://jiyoung.github.io/NewsPotcast/episodes/android/2026-12-05/transcript.vtt"
-    assert updated_meta.transcript_txt_url == "https://jiyoung.github.io/NewsPotcast/episodes/android/2026-12-05/transcript.txt"
+    assert updated_meta.script_url == "https://jiyoung.github.io/NewsPodcast/episodes/android/2026-12-05/script.html"
+    assert updated_meta.transcript_vtt_url == "https://jiyoung.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.vtt"
+    assert updated_meta.transcript_txt_url == "https://jiyoung.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.txt"
 
     # script.html should be re-rendered with the GitHub Release MP3 URL
     script_html = (ep_dir / "script.html").read_text(encoding="utf-8")
@@ -115,7 +115,7 @@ def test_publish_to_github_sets_release_url_and_youtube_rss_fields(tmp_path: Pat
 
     assert (cfg.output_dir / ".nojekyll").exists()
     index_html = (cfg.output_dir / "index.html").read_text(encoding="utf-8")
-    assert "https://jiyoung.github.io/NewsPotcast/feed-android.xml" in index_html
+    assert "https://jiyoung.github.io/NewsPodcast/feed-android.xml" in index_html
     assert "대본 보기" in index_html
 
     root = ET.fromstring((cfg.output_dir / "feed-android.xml").read_text(encoding="utf-8"))
@@ -125,7 +125,7 @@ def test_publish_to_github_sets_release_url_and_youtube_rss_fields(tmp_path: Pat
     atom_link = channel.find(f"{{{ATOM_NS}}}link")
     assert atom_link is not None
     assert atom_link.attrib["rel"] == "self"
-    assert atom_link.attrib["href"] == "https://jiyoung.github.io/NewsPotcast/feed-android.xml"
+    assert atom_link.attrib["href"] == "https://jiyoung.github.io/NewsPodcast/feed-android.xml"
 
     owner_email_el = channel.find(f"{{{ITUNES_NS}}}owner/{{{ITUNES_NS}}}email")
     assert owner_email_el is not None
@@ -139,18 +139,18 @@ def test_publish_to_github_sets_release_url_and_youtube_rss_fields(tmp_path: Pat
 
     desc = item.find("description")
     assert desc is not None and desc.text is not None
-    assert "📄 전체 대본 보기: https://jiyoung.github.io/NewsPotcast/episodes/android/2026-12-05/script.html" in desc.text
+    assert "📄 전체 대본 보기: https://jiyoung.github.io/NewsPodcast/episodes/android/2026-12-05/script.html" in desc.text
     assert "00:00 인트로" in desc.text
     assert "01:04 2. 컴포즈 딥다이브" in desc.text
 
     transcript_el = item.find(f"{{{PODCAST_NS}}}transcript")
     assert transcript_el is not None
-    assert transcript_el.attrib["url"] == "https://jiyoung.github.io/NewsPotcast/episodes/android/2026-12-05/transcript.vtt"
+    assert transcript_el.attrib["url"] == "https://jiyoung.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.vtt"
     assert transcript_el.attrib["type"] == "text/vtt"
 
 
 def test_transcript_renderers_produce_clean_txt_and_valid_vtt() -> None:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     chapters = [
         ChapterScript(
             chapter_index=1,

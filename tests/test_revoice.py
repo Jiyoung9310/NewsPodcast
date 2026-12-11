@@ -42,7 +42,7 @@ class _FakeToneTTS(TTSEngine):
 
 
 def test_parse_script_markdown_extracts_chapters_and_turns() -> None:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     md = """# 테스트 제목
 
 > 요약 문장
@@ -71,7 +71,7 @@ def test_parse_script_markdown_extracts_chapters_and_turns() -> None:
 
 
 def test_revoice_from_script_updates_v2_guid_and_release_asset_name(tmp_path: Path) -> None:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     cfg.output_dir = tmp_path / "output"
     cfg.cache_dir = tmp_path / "cache"
 
@@ -139,8 +139,8 @@ def test_revoice_from_script_updates_v2_guid_and_release_asset_name(tmp_path: Pa
     publish_to_github(
         output_dir=cfg.output_dir,
         config=cfg,
-        repo="Jiyoung9310/NewsPotcast",
-        pages_url="https://Jiyoung9310.github.io/NewsPotcast",
+        repo="Jiyoung9310/NewsPodcast",
+        pages_url="https://Jiyoung9310.github.io/NewsPodcast",
         episode_date="2026-12-05",
         topics=["android"],
         owner_email="ji9310@gmail.com",

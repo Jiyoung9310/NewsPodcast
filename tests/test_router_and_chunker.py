@@ -14,7 +14,7 @@ from newspodcast.tts.edge_tts_engine import clean_text_for_edge_tts
 
 
 def test_route_and_score_separates_android_and_ai_tech() -> None:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     now = datetime.now(timezone.utc)
 
     items = [
@@ -104,7 +104,7 @@ def test_clean_text_for_edge_tts_strips_inline_tags() -> None:
 
 
 def test_config_loads_jori_and_mako_voices() -> None:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     assert cfg.tts.host_voice_gemini == "en-us-jori"
     assert cfg.tts.expert_voice_gemini == "en-us-mako"
     assert cfg.tts.chunk_delay_seconds == 12.0

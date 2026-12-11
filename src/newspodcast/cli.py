@@ -156,7 +156,7 @@ def rebuild_rss(
 @app.command("publish-github")
 def publish_github(
     repo: str = typer.Option(..., help="GitHub repository (OWNER/REPO)"),
-    pages_url: str = typer.Option(..., help="GitHub Pages base URL (e.g. https://user.github.io/NewsPotcast)"),
+    pages_url: str = typer.Option(..., help="GitHub Pages base URL (e.g. https://user.github.io/NewsPodcast)"),
     date: Optional[str] = typer.Option(None, help="Episode date YYYY-MM-DD (default: today)"),
     topic: Literal["all", "android", "ai-tech"] = typer.Option("all", help="Track to publish"),
     owner_email: Optional[str] = typer.Option(None, help="Owner email for <itunes:email>"),

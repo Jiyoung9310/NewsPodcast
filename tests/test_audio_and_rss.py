@@ -41,7 +41,7 @@ def _make_tone_wav(path: Path, seconds: float = 0.6) -> Path:
 
 
 def test_mix_episode_audio_and_rss_and_range_server(tmp_path: Path) -> None:
-    cfg = load_config(root_dir=Path("/Users/jiyoung/workspace/NewsPotcast"))
+    cfg = load_config(root_dir=Path(__file__).resolve().parents[1])
     cfg.output_dir = tmp_path / "output"
     cfg.output_dir.mkdir(parents=True, exist_ok=True)
 
