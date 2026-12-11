@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>안드로이드 데일리 브리프</title>
+    <link>https://Jiyoung9310.github.io/NewsPodcast</link>
+    <description>안드로이드 앱 개발자를 위한 최신 Android, Kotlin, Jetpack Compose, KMP 및 모바일 생태계 심층 팟캐스트</description>
+    <language>ko</language>
+    <atom:link href="https://Jiyoung9310.github.io/NewsPodcast/feed-android.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>NewsPodcast AI</itunes:author>
+    <itunes:owner>
+      <itunes:name>NewsPodcast AI</itunes:name>
+      <itunes:email>ji9310@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://Jiyoung9310.github.io/NewsPodcast/cover-android.png" />
+    <image>
+      <url>https://Jiyoung9310.github.io/NewsPodcast/cover-android.png</url>
+      <title>안드로이드 데일리 브리프</title>
+      <link>https://Jiyoung9310.github.io/NewsPodcast</link>
+    </image>
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <item>
+      <title>[2026-12-11] Android 18 Beta 1 공개와 컴포즈 상태 최적화 기법</title>
+      <guid isPermaLink="false">android-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 08:41:33 +0000</pubDate>
+      <description>예상보다 빠르게 공개된 Android 18 Beta 1의 핵심 변경점과 대응 전략을 살펴봅니다. Jetpack Compose 성능을 극대화하는 상태 계산 팁과 Media3 실시간 번역 자막 파이프라인 구현 노하우를 함께 정리합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인
+01:27 2. 코어 안드로이드·코틀린·컴포즈 딥다이브
+08:32 3. Android XR 스마트 안경과 코틀린 카프카 이벤트 파이프라인
+15:00 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Live Translated Captions on Mobile Video (ProAndroidDev): https://proandroiddev.com/live-translated-captions-on-mobile-video-73adcc6e0111?source=rss----c72404660798---4
+- Show GN: FloatWeb+ – 웹사이트를 떠 있는 창으로 (항상 위·반투명·클릭 통과, Windows/Android) (GeekNews): https://news.hada.io/topic?id=38784&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Start building audio experiences for intelligent eyewear today (Android Developers Blog): https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today
+- Show GN: 수영단 - 레벨테스트로 시작 위치를 정해 주는 수능 영단어 앱 (GeekNews): https://news.hada.io/topic?id=38790&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Messaging in Microservices: A Beginner’s Guide to Apache Kafka (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/
+- Android 18 Beta 1 Is Here: What’s Actually New (ProAndroidDev): https://proandroiddev.com/android-18-beta-1-is-here-whats-actually-new-e51412b2d173?source=rss----c72404660798---4
+- Skip the Cache: When computedStateOf Beats derivedStateOf in Compose (ProAndroidDev): https://proandroiddev.com/skip-the-cache-when-computedstateof-beats-derivedstateof-in-compose-699df7098af5?source=rss----c72404660798---4</description>
+      <itunes:summary>예상보다 빠르게 공개된 Android 18 Beta 1의 핵심 변경점과 대응 전략을 살펴봅니다. Jetpack Compose 성능을 극대화하는 상태 계산 팁과 Media3 실시간 번역 자막 파이프라인 구현 노하우를 함께 정리합니다.</itunes:summary>
+      <itunes:duration>1029</itunes:duration>
+      <content:encoded>&lt;p&gt;예상보다 빠르게 공개된 Android 18 Beta 1의 핵심 변경점과 대응 전략을 살펴봅니다. Jetpack Compose 성능을 극대화하는 상태 계산 팁과 Media3 실시간 번역 자막 파이프라인 구현 노하우를 함께 정리합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:27&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드·코틀린·컴포즈 딥다이브&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:32&lt;/code&gt; &lt;strong&gt;3. Android XR 스마트 안경과 코틀린 카프카 이벤트 파이프라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;15:00&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/live-translated-captions-on-mobile-video-73adcc6e0111?source=rss----c72404660798---4"&gt;Live Translated Captions on Mobile Video&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38784&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: FloatWeb+ – 웹사이트를 떠 있는 창으로 (항상 위·반투명·클릭 통과, Windows/Android)&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today"&gt;Start building audio experiences for intelligent eyewear today&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38790&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: 수영단 - 레벨테스트로 시작 위치를 정해 주는 수능 영단어 앱&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/"&gt;Messaging in Microservices: A Beginner’s Guide to Apache Kafka&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/android-18-beta-1-is-here-whats-actually-new-e51412b2d173?source=rss----c72404660798---4"&gt;Android 18 Beta 1 Is Here: What’s Actually New&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/skip-the-cache-when-computedstateof-beats-derivedstateof-in-compose-699df7098af5?source=rss----c72404660798---4"&gt;Skip the Cache: When computedStateOf Beats derivedStateOf in Compose&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-11/android-2026-12-11.mp3" length="16500498" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-10] 안드로이드 데일리 브리프: Compose First 전환과 온디바이스 AI, 그리고 멀티플랫폼의 최전선</title>
+      <guid isPermaLink="false">android-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:01:42 +0000</pubDate>
+      <description>이번 에피소드에서는 안드로이드 UI의 완전한 Compose First 전환 소식과 대형 프로젝트 빌드 최적화 가이드, 그리고 새롭게 공개된 ML Kit Decisions API와 KMP Swift Export 베타 소식을 깊이 있게 다룹니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인
+01:48 2. 코어 안드로이드·코틀린·컴포즈 딥다이브
+08:38 3. 생태계·툴링·온디바이스 AI &amp; 커뮤니티 반응
+14:55 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Migrate your Views UI to Jetpack Compose with Android Studio (Android Developers Blog): https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose
+- Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API (Android Developers Blog): https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api
+- Opinionated Build Guidance for Large Projects (Android Developers Blog): https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects
+- 메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 한국 출시 (GeekNews): https://news.hada.io/topic?id=38710&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- SwiftCrossUI - SwiftUI 스타일로 여러 플랫폼의 네이티브 앱을 만드는 Swift 프레임워크 (GeekNews): https://news.hada.io/topic?id=38698&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/</description>
+      <itunes:summary>이번 에피소드에서는 안드로이드 UI의 완전한 Compose First 전환 소식과 대형 프로젝트 빌드 최적화 가이드, 그리고 새롭게 공개된 ML Kit Decisions API와 KMP Swift Export 베타 소식을 깊이 있게 다룹니다.</itunes:summary>
+      <itunes:duration>1016</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 안드로이드 UI의 완전한 Compose First 전환 소식과 대형 프로젝트 빌드 최적화 가이드, 그리고 새롭게 공개된 ML Kit Decisions API와 KMP Swift Export 베타 소식을 깊이 있게 다룹니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:48&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드·코틀린·컴포즈 딥다이브&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:38&lt;/code&gt; &lt;strong&gt;3. 생태계·툴링·온디바이스 AI &amp;amp; 커뮤니티 반응&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:55&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose"&gt;Migrate your Views UI to Jetpack Compose with Android Studio&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api"&gt;Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects"&gt;Opinionated Build Guidance for Large Projects&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38710&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 한국 출시&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38698&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;SwiftCrossUI - SwiftUI 스타일로 여러 플랫폼의 네이티브 앱을 만드는 Swift 프레임워크&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/"&gt;Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-10/android-2026-12-10.mp3" length="16286762" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-08] 안드로이드 팟캐스트: 컴포즈 디자인 시스템, AI 디버깅 혁신과 ProfilingManager 성능 최적화</title>
+      <guid isPermaLink="false">android-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:46:20 +0000</pubDate>
+      <description>이번 에피소드에서는 Compose Multiplatform을 활용한 일관된 디자인 시스템 구축, ProfilingManager를 통한 ANR 및 메모리 절감 사례, 그리고 안드로이드 스튜디오의 AI 디버깅 플러그인과 웹어셈블리 기반 안드로이드 17 구동 소식까지 안드로이드 개발자의 필수 최신 트렌드를 심층 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. Kindle Author Notes와 모바일 UX 트레이드오프
+01:28 2. Compose Multiplatform 디자인 시스템과 ProfilingManager 실무 적용
+06:23 3. AI 네트워크 툴링과 웹어셈블리 안드로이드
+09:49 4. 에피소드 마무리 및 아웃트로
+
+참고 기사:
+- You Need a Design System: Consistent UIs with Compose Multiplatform (ProAndroidDev): https://proandroiddev.com/you-need-a-design-system-consistent-uis-with-compose-multiplatform-851995cdcfd6?source=rss----c72404660798---4
+- Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel) (Hacker News): https://wasmdroid.dev/
+- Your AI Was Debugging Blind. Until Now. (ProAndroidDev): https://proandroiddev.com/your-ai-was-debugging-blind-until-now-04fbf939fea2?source=rss----c72404660798---4
+- How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager (Android Developers Blog): https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager
+- Kindle books are getting author commentaries (The Verge): https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries</description>
+      <itunes:summary>이번 에피소드에서는 Compose Multiplatform을 활용한 일관된 디자인 시스템 구축, ProfilingManager를 통한 ANR 및 메모리 절감 사례, 그리고 안드로이드 스튜디오의 AI 디버깅 플러그인과 웹어셈블리 기반 안드로이드 17 구동 소식까지 안드로이드 개발자의 필수 최신 트렌드를 심층 분석합니다.</itunes:summary>
+      <itunes:duration>689</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 Compose Multiplatform을 활용한 일관된 디자인 시스템 구축, ProfilingManager를 통한 ANR 및 메모리 절감 사례, 그리고 안드로이드 스튜디오의 AI 디버깅 플러그인과 웹어셈블리 기반 안드로이드 17 구동 소식까지 안드로이드 개발자의 필수 최신 트렌드를 심층 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. Kindle Author Notes와 모바일 UX 트레이드오프&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:28&lt;/code&gt; &lt;strong&gt;2. Compose Multiplatform 디자인 시스템과 ProfilingManager 실무 적용&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;06:23&lt;/code&gt; &lt;strong&gt;3. AI 네트워크 툴링과 웹어셈블리 안드로이드&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;09:49&lt;/code&gt; &lt;strong&gt;4. 에피소드 마무리 및 아웃트로&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/you-need-a-design-system-consistent-uis-with-compose-multiplatform-851995cdcfd6?source=rss----c72404660798---4"&gt;You Need a Design System: Consistent UIs with Compose Multiplatform&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://wasmdroid.dev/"&gt;Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/your-ai-was-debugging-blind-until-now-04fbf939fea2?source=rss----c72404660798---4"&gt;Your AI Was Debugging Blind. Until Now.&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager"&gt;How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries"&gt;Kindle books are getting author commentaries&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-08/android-2026-12-08.mp3" length="11060485" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-07] 안드로이드 17 QPR2 AOSP 공개부터 툴링 보안, Spring AI Agent까지 핵심 업데이트 총정리</title>
+      <guid isPermaLink="false">android-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 01:50:15 +0000</pubDate>
+      <description>이번 에피소드에서는 최신 안드로이드 플랫폼 변화와 AOSP 소식, 코틀린 생태계 보안 다이제스트, 그리고 제트브레인과 스프링의 협업으로 탄생한 Spring AI Agent 소식을 깊이 있게 살펴봅니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. Android 17 QPR2 AOSP 공개와 App Memory Budgets
+01:24 2. 안드로이드 코어 심화: Vulkan, 보안 패치, 그리고 컴포즈 테스트 팁
+05:55 3. Koog와 Spring AI Agent의 결합 그리고 코틀린 라운드업
+09:47 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Android 17 QPR2 is live in AOSP (Android Developers Blog): https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp
+- Vulkan: The Essential Standard for High-Performance Android Gaming (Android Developers Blog): https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming
+- Kotlin Ecosystem Security Digest #1 (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/
+- Four ways an Android library release breaks the apps that use it (ProAndroidDev): https://proandroiddev.com/four-ways-an-android-library-release-breaks-the-apps-that-use-it-ea3942a058dd?source=rss----c72404660798---4
+- Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/
+- What Spring AI Agent Means for Koog Users (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/
+- Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/
+- Test Internal state in Compose Screenshot validation using CompositionLocal (ProAndroidDev): https://proandroiddev.com/test-internal-state-in-compose-screenshot-validation-using-compositionlocal-f085146785e1?source=rss----c72404660798---4</description>
+      <itunes:summary>이번 에피소드에서는 최신 안드로이드 플랫폼 변화와 AOSP 소식, 코틀린 생태계 보안 다이제스트, 그리고 제트브레인과 스프링의 협업으로 탄생한 Spring AI Agent 소식을 깊이 있게 살펴봅니다.</itunes:summary>
+      <itunes:duration>700</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 최신 안드로이드 플랫폼 변화와 AOSP 소식, 코틀린 생태계 보안 다이제스트, 그리고 제트브레인과 스프링의 협업으로 탄생한 Spring AI Agent 소식을 깊이 있게 살펴봅니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. Android 17 QPR2 AOSP 공개와 App Memory Budgets&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:24&lt;/code&gt; &lt;strong&gt;2. 안드로이드 코어 심화: Vulkan, 보안 패치, 그리고 컴포즈 테스트 팁&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;05:55&lt;/code&gt; &lt;strong&gt;3. Koog와 Spring AI Agent의 결합 그리고 코틀린 라운드업&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;09:47&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp"&gt;Android 17 QPR2 is live in AOSP&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming"&gt;Vulkan: The Essential Standard for High-Performance Android Gaming&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/"&gt;Kotlin Ecosystem Security Digest #1&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/four-ways-an-android-library-release-breaks-the-apps-that-use-it-ea3942a058dd?source=rss----c72404660798---4"&gt;Four ways an Android library release breaks the apps that use it&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/"&gt;Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/"&gt;What Spring AI Agent Means for Koog Users&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/"&gt;Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/test-internal-state-in-compose-screenshot-validation-using-compositionlocal-f085146785e1?source=rss----c72404660798---4"&gt;Test Internal state in Compose Screenshot validation using CompositionLocal&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-07/android-2026-12-07.mp3" length="11232308" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-05] 안드로이드 18 첫 베타 공개, Kotlin 2.5.0 릴리스와 AI 에이전트 네이티브 UI 시대의 개막</title>
+      <guid isPermaLink="false">android-2026-12-05-v2</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:25 +0000</pubDate>
+      <description>안드로이드 18 첫 번째 공식 베타 출시 소식과 함께 Wasm 정식 지원 및 Valhalla 연계 가치 클래스를 선보인 Kotlin 2.5.0 핵심 변경점을 살펴봅니다. 또한 안정화된 AppFunctions 1.0과 챗봇을 네이티브 컴포즈 뷰로 렌더링하는 A2UI 기술, 그리고 컴포즈 리컴포지션 최적화 기법을 집중 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인: 안드로이드 18 첫 베타 공개
+01:54 2. 코어 안드로이드·코틀린·컴포즈 딥다이브
+08:16 3. 생태계·툴링·온디바이스 AI &amp; 커뮤니티 반응
+14:56 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Kotlin 2.5.0 Released (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/
+- How to Direct AI Coding Agents Like a Tech Lead in Modern Android Development (ProAndroidDev): https://proandroiddev.com/how-to-direct-ai-coding-agents-like-a-tech-lead-in-modern-android-development-a8c5596c6069?source=rss----c72404660798---4
+- The first beta of Android 18 (Android Developers Blog): https://developer.android.com/blog/posts/the-first-beta-of-android-18
+- A2UI for Android: Let AI Agents Build Native Jetpack Compose Interfaces (ProAndroidDev): https://proandroiddev.com/a2ui-for-android-let-ai-agents-build-native-jetpack-compose-interfaces-e87ded9633a2?source=rss----c72404660798---4
+- CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거 (GeekNews): https://news.hada.io/topic?id=38386&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Value classes in Kotlin 2.5.0 and beyond (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/
+- AppFunctions 1.0 Is Stable: Turning Your Android App Into a Tool for AI Agents (ProAndroidDev): https://proandroiddev.com/appfunctions-1-0-is-stable-turning-your-android-app-into-a-tool-for-ai-agents-ad3bad998f4d?source=rss----c72404660798---4
+- Smart Recomposition in Jetpack Compose: Computed State and Deferred Reads (ProAndroidDev): https://proandroiddev.com/jetpack-compose-state-read-optimization-64e9fcbc4ca0?source=rss----c72404660798---4
+- Compose Multiplatform 1.13.0 Released (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/</description>
+      <itunes:summary>안드로이드 18 첫 번째 공식 베타 출시 소식과 함께 Wasm 정식 지원 및 Valhalla 연계 가치 클래스를 선보인 Kotlin 2.5.0 핵심 변경점을 살펴봅니다. 또한 안정화된 AppFunctions 1.0과 챗봇을 네이티브 컴포즈 뷰로 렌더링하는 A2UI 기술, 그리고 컴포즈 리컴포지션 최적화 기법을 집중 분석합니다.</itunes:summary>
+      <itunes:duration>1094</itunes:duration>
+      <content:encoded>&lt;p&gt;안드로이드 18 첫 번째 공식 베타 출시 소식과 함께 Wasm 정식 지원 및 Valhalla 연계 가치 클래스를 선보인 Kotlin 2.5.0 핵심 변경점을 살펴봅니다. 또한 안정화된 AppFunctions 1.0과 챗봇을 네이티브 컴포즈 뷰로 렌더링하는 A2UI 기술, 그리고 컴포즈 리컴포지션 최적화 기법을 집중 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인: 안드로이드 18 첫 베타 공개&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:54&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드·코틀린·컴포즈 딥다이브&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:16&lt;/code&gt; &lt;strong&gt;3. 생태계·툴링·온디바이스 AI &amp;amp; 커뮤니티 반응&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:56&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/"&gt;Kotlin 2.5.0 Released&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/how-to-direct-ai-coding-agents-like-a-tech-lead-in-modern-android-development-a8c5596c6069?source=rss----c72404660798---4"&gt;How to Direct AI Coding Agents Like a Tech Lead in Modern Android Development&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/the-first-beta-of-android-18"&gt;The first beta of Android 18&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/a2ui-for-android-let-ai-agents-build-native-jetpack-compose-interfaces-e87ded9633a2?source=rss----c72404660798---4"&gt;A2UI for Android: Let AI Agents Build Native Jetpack Compose Interfaces&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38386&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/"&gt;Value classes in Kotlin 2.5.0 and beyond&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/appfunctions-1-0-is-stable-turning-your-android-app-into-a-tool-for-ai-agents-ad3bad998f4d?source=rss----c72404660798---4"&gt;AppFunctions 1.0 Is Stable: Turning Your Android App Into a Tool for AI Agents&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/jetpack-compose-state-read-optimization-64e9fcbc4ca0?source=rss----c72404660798---4"&gt;Smart Recomposition in Jetpack Compose: Computed State and Deferred Reads&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/"&gt;Compose Multiplatform 1.13.0 Released&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-05/android-2026-12-05-v2.mp3" length="17563892" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+  </channel>
+</rss>
