@@ -1,0 +1,157 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-07",
+  "episode_title": "[AI·테크 데일리 딥다이브] 에이전트 경제와 로컬 자격 증명 데몬, 그리고 수학 연구 보조 LLM의 최전선",
+  "episode_summary": "오늘의 테크 뉴스에서는 오픈소스 수학 연구 보조 모델과 LLM UI 사용성 문제, AWS의 로컬 자격 증명 데몬 및 AI 에이전트 생태계의 변화를 심층적으로 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-07/ai-tech-2026-12-07.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-07/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-07/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-07/transcript.txt",
+  "audio_size_bytes": 15973753,
+  "duration_seconds": 996.23,
+  "tts_engine": "gemini",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "로컬 AI와 음성 인식의 대변화",
+      "start_seconds": 1.95,
+      "duration_seconds": 93.6
+    },
+    {
+      "chapter_index": 2,
+      "title": "에이전트 실무의 이면: 파일시스템 MCP부터 씁쓸한 메모리 교훈까지",
+      "start_seconds": 97.15,
+      "duration_seconds": 274.72
+    },
+    {
+      "chapter_index": 3,
+      "title": "AWS 자격 증명 데몬부터 B2A 경제, 서버리스 Postgres Peat까지",
+      "start_seconds": 373.47,
+      "duration_seconds": 229.6
+    },
+    {
+      "chapter_index": 4,
+      "title": "LLM UI Slop, Silent Overrides, and Post-Quantum SSH",
+      "start_seconds": 604.67,
+      "duration_seconds": 221.39
+    },
+    {
+      "chapter_index": 5,
+      "title": "퀵 라운드업 & 클로징",
+      "start_seconds": 827.66,
+      "duration_seconds": 166.77
+    }
+  ],
+  "articles": [
+    {
+      "id": "5f1a15c63d3f",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News"
+    },
+    {
+      "id": "89dd06403133",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News"
+    },
+    {
+      "id": "e971d7bed47d",
+      "title": "[AI 코딩] 안티그래비티 오류 7가지, 로그인 안됨과 권한 거부 해결",
+      "url": "https://news.hada.io/topic?id=38498&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "33c8092ff75b",
+      "title": "OpenAI mcpfs: MCP 파일시스템 도구",
+      "url": "https://news.hada.io/topic?id=38495&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "1f0df49a4807",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Hacker News"
+    },
+    {
+      "id": "cd38a30a61a9",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News"
+    },
+    {
+      "id": "54798ad5adad",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "Hacker News"
+    },
+    {
+      "id": "d4f455ec4cc3",
+      "title": "AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개",
+      "url": "https://news.hada.io/topic?id=38502&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a196c7756225",
+      "title": "Claude, Apple Watch에서 이용 가능",
+      "url": "https://news.hada.io/topic?id=38497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e6bccfa20e6f",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News"
+    },
+    {
+      "id": "a7aba2d7c777",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "f4d5f28339dd",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "Hacker News"
+    },
+    {
+      "id": "84ccabe44b7f",
+      "title": "B2A 경제에 오신 것을 환영합니다: 에이전트는 어떻게 구매하는가",
+      "url": "https://news.hada.io/topic?id=38501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "040c690af1e8",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "fa370e1ab631",
+      "title": "AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화",
+      "url": "https://news.hada.io/topic?id=38486&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e30addb065d6",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge"
+    },
+    {
+      "id": "bed5f5a2b24d",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "Hacker News"
+    },
+    {
+      "id": "9d3866133273",
+      "title": "Peat - Kubernetes에서 직접 운영하는 서버리스 Postgres, Neon 포크",
+      "url": "https://news.hada.io/topic?id=38499&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-07T01:58:23.621518Z"
+}

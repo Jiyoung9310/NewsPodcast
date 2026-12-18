@@ -1,0 +1,158 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-10",
+  "episode_title": "AI 에이전트의 아이폰 제어부터 오픈소스 Rust UI 프레임워크와 인프라 보안 이슈까지",
+  "episode_summary": "오늘의 테크 데일리 딥다이브에서는 AI 에이전트의 실제 기기 조작 MCP 서버부터 오픈소스 고성능 UI 프레임워크 GPUI의 독립, 그리고 빅테크 인프라와 보안 트렌드까지 깊이 있게 짚어봅니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-10/ai-tech-2026-12-10.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-10/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-10/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-10/transcript.txt",
+  "audio_size_bytes": 27678696,
+  "duration_seconds": 1727.06,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 123.1
+    },
+    {
+      "chapter_index": 2,
+      "title": "화면을 장악하는 AI 에이전트와 인프라의 현실",
+      "start_seconds": 126.65,
+      "duration_seconds": 730.87
+    },
+    {
+      "chapter_index": 3,
+      "title": "소프트웨어 엔지니어링 & 빅테크 트렌드",
+      "start_seconds": 859.12,
+      "duration_seconds": 409.81
+    },
+    {
+      "chapter_index": 4,
+      "title": "AI 글쓰기의 허점, 토렌트 저작권 소송, 그리고 NSA의 암호 경고",
+      "start_seconds": 1270.53,
+      "duration_seconds": 296.2
+    },
+    {
+      "chapter_index": 5,
+      "title": "퀵 라운드업 및 클로징",
+      "start_seconds": 1568.33,
+      "duration_seconds": 156.94
+    }
+  ],
+  "articles": [
+    {
+      "id": "1f11d9e3f7d3",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "6a954d2cb5aa",
+      "title": "mirroir-mcp - AI 에이전트가 내 아이폰을 조작하는 MCP 서버",
+      "url": "https://news.hada.io/topic?id=38708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a092aced13a8",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "source": "Hacker News"
+    },
+    {
+      "id": "12726b58de8c",
+      "title": "Olo - BeOS의 정신을 이어받은 Linux 데스크톱 환경",
+      "url": "https://news.hada.io/topic?id=38700&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "75b455127d9c",
+      "title": "Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여",
+      "url": "https://news.hada.io/topic?id=38696&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "ad2ff4c0e827",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "Hacker News"
+    },
+    {
+      "id": "e5ef3a53bf31",
+      "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+      "url": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "4db1cf1e4b9b",
+      "title": "인터넷에는 새 자물쇠가 필요하다. NSA에 선택을 맡기지 말자",
+      "url": "https://news.hada.io/topic?id=38692&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3e9fc902ec89",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "56997955f904",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "Hacker News"
+    },
+    {
+      "id": "3034214ac7f8",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "Hacker News"
+    },
+    {
+      "id": "4fbc9cd61fec",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "dbbcde4be60e",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "source": "Hacker News"
+    },
+    {
+      "id": "abd64c37f912",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "bf281eaa767f",
+      "title": "GPUI, 독립 저장소로 분리",
+      "url": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "bc99cac855d0",
+      "title": "AI는 물과 전기를 얼마나 사용할까?",
+      "url": "https://news.hada.io/topic?id=38712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b485802d3f47",
+      "title": "글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과",
+      "url": "https://news.hada.io/topic?id=38706&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6ae5e226aa36",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "source": "Hacker News"
+    }
+  ],
+  "created_at": "2026-12-10T07:13:35.762509Z"
+}

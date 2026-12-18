@@ -1,0 +1,68 @@
+{
+  "topic": "android",
+  "date": "2026-12-18",
+  "episode_title": "ART 런타임의 GC 혁신과 차세대 안드로이드 XR·AI 개발 생태계",
+  "episode_summary": "안드로이드 런타임(ART)이 도입하는 시간 기반 가비지 컬렉션(GC) 트리거의 동작 원리와 성능 최적화 영향을 심층 분석합니다. 아울러 급성장하는 안드로이드 XR 생태계 현황과 바이브 코딩 기반 네이티브 앱 제작 도구 Lovable, 크롬OS/구글북스 환경의 리눅스 앱 통합 소식을 정리해 전해드립니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-18/android-2026-12-18.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-18/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-18/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-18/transcript.txt",
+  "audio_size_bytes": 16193077,
+  "duration_seconds": 1009.92,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 모바일 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 87.06
+    },
+    {
+      "chapter_index": 2,
+      "title": "코어 안드로이드: ART 시간 기반 가비지 컬렉션 딥다이브",
+      "start_seconds": 90.61,
+      "duration_seconds": 401.31
+    },
+    {
+      "chapter_index": 3,
+      "title": "Android XR 생태계의 도약과 Lovable의 네이티브 바이브 코딩",
+      "start_seconds": 493.52,
+      "duration_seconds": 369.3
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 및 클로징",
+      "start_seconds": 864.42,
+      "duration_seconds": 143.7
+    }
+  ],
+  "articles": [
+    {
+      "id": "ffabbe0e7e26",
+      "title": "Meet the developers shaping the next wave of Android XR apps",
+      "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "4adc0bffa6ea",
+      "title": "How it works: time-based garbage collection triggering",
+      "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "4314ee5ed825",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "source": "The Verge"
+    },
+    {
+      "id": "2dde9c729ac4",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch"
+    }
+  ],
+  "created_at": "2026-12-18T07:29:07.956723Z"
+}

@@ -1,0 +1,199 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-08",
+  "episode_title": "[AI & Tech 데일리 딥다이브] AI 시대의 역설: 스킬의 무용론부터 21년묵은 리눅스 커널 취약점, 그리고 수학과 정수론의 거대한 도약까지",
+  "episode_summary": "오늘의 테크 및 개발자 커뮤니티에서는 AI 시대 속 '스킬'의 본질에 대한 깊은 성찰과 함께, 리눅스 커널 및 주요 오픈소스의 보안 이슈, 그리고 AI와 인간이 함께 이뤄낸 수학적/문화적 성과들이 뜨거운 화두로 떠올랐습니다. 현업 개발자들이 주목해야 할 핵심 뉴스들을 다각도로 심층 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-08/ai-tech-2026-12-08.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-08/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-08/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-08/transcript.txt",
+  "audio_size_bytes": 18957801,
+  "duration_seconds": 1182.54,
+  "tts_engine": "gemini",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 147.56
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 활용 능력 논란부터 오픈웨이트 음성 모델과 영상 프롬프트까지",
+      "start_seconds": 151.11,
+      "duration_seconds": 237.47
+    },
+    {
+      "chapter_index": 3,
+      "title": "리눅스 커널 보안 이슈와 라스베이거스 뷔페의 역설",
+      "start_seconds": 390.18,
+      "duration_seconds": 324.92
+    },
+    {
+      "chapter_index": 4,
+      "title": "AI 시대의 개발자 생존 전략과 디지털 공해",
+      "start_seconds": 716.7,
+      "duration_seconds": 298.75
+    },
+    {
+      "chapter_index": 5,
+      "title": "퀵 라운드업 & 클로징",
+      "start_seconds": 1017.05,
+      "duration_seconds": 163.69
+    }
+  ],
+  "articles": [
+    {
+      "id": "84a8f2d097d1",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "4f6805c51a41",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "Hacker News"
+    },
+    {
+      "id": "3668d39ceefc",
+      "title": "문화의 획일화, AI 시대로 접어들다",
+      "url": "https://news.hada.io/topic?id=38572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "04bd15d3c9ee",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "Hacker News"
+    },
+    {
+      "id": "3ce605658b02",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "dd12db3118bb",
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e5b832478a4e",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "0120f6835668",
+      "title": "Ask HN: AI \"활용 능력\"은 별 의미가 없을까요?",
+      "url": "https://news.hada.io/topic?id=38581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "78def9b8b88a",
+      "title": "Sans AI는 AI가 읽는 데 문제없지만, 나는 전혀 읽을 수 없다",
+      "url": "https://news.hada.io/topic?id=38568&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d2b96d4a022e",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "Hacker News"
+    },
+    {
+      "id": "51ffb9503c66",
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "source": "Hacker News"
+    },
+    {
+      "id": "7fad6d453c1b",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "477479299d06",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ebea595d3278",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "source": "Hacker News"
+    },
+    {
+      "id": "2ae5ae8b9a83",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "67dacace6113",
+      "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
+      "url": "https://news.hada.io/topic?id=38589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b4254e28504a",
+      "title": "Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브",
+      "url": "https://news.hada.io/topic?id=38580&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "292efeaa6334",
+      "title": "라스베이거스 뷔페의 역설 - 좋은 기능을 모아도 좋은 제품이 되지 않는 이유",
+      "url": "https://news.hada.io/topic?id=38569&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "5594b4013ea9",
+      "title": "Bento - 소프트웨어를 분해하며 배우는 앱",
+      "url": "https://news.hada.io/topic?id=38567&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "12eb7becb890",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "350f1dea8396",
+      "title": "Little Snitch 7 is available",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "c8ed10dca624",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News"
+    },
+    {
+      "id": "99fe39894247",
+      "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+      "url": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "671896896644",
+      "title": "Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구",
+      "url": "https://news.hada.io/topic?id=38587&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "186bdd5f5efd",
+      "title": "Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함",
+      "url": "https://news.hada.io/topic?id=38585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-08T06:56:23.764574Z"
+}

@@ -1,0 +1,128 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-14",
+  "episode_title": "에이전트 런타임의 진화와 코딩 에이전트 검증의 시대: 토마스 툰구즈의 2027 전망부터 C/C++ 메모리 안전성까지",
+  "episode_summary": "토마스 툰구즈의 2027 AI 시장 예측과 글로벌 클라우드 이슈를 시작으로, 에이전트 하네스 플러그인 아키텍처와 코딩 에이전트 도구 호출 검증 기술을 깊이 파헤칩니다. Thoughtworks의 AI 코드 인수 테스트 기법과 C/C++ 컴파일 타임 메모리 안전성 논의, 그리고 AI 생성 콘텐츠 피로도와 임베디드 OS BMDS까지 개발 생태계 핵심 소식을 전합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-14/ai-tech-2026-12-14.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-14/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-14/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-14/transcript.txt",
+  "audio_size_bytes": 32093213,
+  "duration_seconds": 2002.68,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 오늘의 테크 헤드라인: 2027 AI 대전망과 클라우드 충격",
+      "start_seconds": 1.95,
+      "duration_seconds": 116.03
+    },
+    {
+      "chapter_index": 2,
+      "title": "에이전트 런타임의 진화와 코딩 에이전트 검증의 시대",
+      "start_seconds": 119.58,
+      "duration_seconds": 621.01
+    },
+    {
+      "chapter_index": 3,
+      "title": "소프트웨어 엔지니어링 & 빅테크 트렌드",
+      "start_seconds": 742.19,
+      "duration_seconds": 508.0
+    },
+    {
+      "chapter_index": 4,
+      "title": "GeekNews & Hacker News 커뮤니티 화제와 댓글 인사이트",
+      "start_seconds": 1251.79,
+      "duration_seconds": 516.79
+    },
+    {
+      "chapter_index": 5,
+      "title": "퀵 라운드업 & 클로징",
+      "start_seconds": 1770.18,
+      "duration_seconds": 230.7
+    }
+  ],
+  "articles": [
+    {
+      "id": "d3b6bd0db6fd",
+      "title": "토마스 툰구즈의 2027년 AI 시장 전망 12가지",
+      "url": "https://news.hada.io/topic?id=38943&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "9d35046d098d",
+      "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+      "url": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "64d8d3fc5645",
+      "title": "Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI",
+      "url": "https://news.hada.io/topic?id=38946&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "0eb490eb4e61",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News"
+    },
+    {
+      "id": "d3df6e6858a8",
+      "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+      "url": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "639294b85438",
+      "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
+      "url": "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d34392dc8444",
+      "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+      "url": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "189bd55f75a7",
+      "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+      "url": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "952d39a8a37f",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "fa50ae57b62d",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "bc4d2765bfd4",
+      "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
+      "url": "https://news.hada.io/topic?id=38969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "90fc98a93cad",
+      "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
+      "url": "https://news.hada.io/topic?id=38957&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b70a7300b5aa",
+      "title": "Global Azure Outage",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Hacker News"
+    }
+  ],
+  "created_at": "2026-12-14T07:35:22.988415Z"
+}

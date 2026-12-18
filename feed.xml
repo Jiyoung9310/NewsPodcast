@@ -1,0 +1,746 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>데일리 안드로이드 &amp; AI·테크 팟캐스트</title>
+    <link>https://Jiyoung9310.github.io/NewsPodcast</link>
+    <description>안드로이드 최신 근황과 AI·개발자·글로벌 테크 트렌드를 함께 들을 수 있는 통합 팟캐스트 피드</description>
+    <language>ko</language>
+    <atom:link href="https://Jiyoung9310.github.io/NewsPodcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>NewsPodcast AI</itunes:author>
+    <itunes:owner>
+      <itunes:name>NewsPodcast AI</itunes:name>
+      <itunes:email>ji9310@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://Jiyoung9310.github.io/NewsPodcast/cover-all.png" />
+    <image>
+      <url>https://Jiyoung9310.github.io/NewsPodcast/cover-all.png</url>
+      <title>데일리 안드로이드 &amp; AI·테크 팟캐스트</title>
+      <link>https://Jiyoung9310.github.io/NewsPodcast</link>
+    </image>
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <item>
+      <title>[2026-12-18] AI 에이전트의 과학적 가설 검증과 미스트랄 신모델 딥다이브: 개발자가 주목해야 할 2026 테크 트렌드</title>
+      <guid isPermaLink="false">ai-tech-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 07:42:20 +0000</pubDate>
+      <description>Anthropic의 생물학 가설 검증 프로젝트부터 미스트랄의 초소형 오픈 웨이트 모델, 그리고 개발 현장에서 마주한 AI 안전성 및 인프라 정지 사태까지 최신 AI와 테크 생태계의 핵심 이슈를 깊이 있게 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-18/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 클로드의 생물학 가설과 미스트랄 신모델
+02:20 2. 에이전트가 과학을 하고 시계를 읽으며 문서까지 맞추는 시대
+06:48 3. 에이전트 시대의 인프라 공포부터 폰트 커스텀, 그리고 Go 1.28까지
+11:34 4. 화웨이 GPU 필터링 해프닝부터 구글 계정 소실 공포, 그리고 캐나다 C-22 법안까지
+15:12 5. 1Password 취약점과 브라우저 확장 프로그램의 구조적 보안 리스크
+
+참고 기사:
+- Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models (Hacker News): https://news.ycombinator.com/item?id=50933107
+- Ask HN: Google disabled my company's billing mail out of the blue (Hacker News): https://news.ycombinator.com/item?id=50936177
+- Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원 (GeekNews): https://news.hada.io/topic?id=39190&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지 (GeekNews): https://news.hada.io/topic?id=39189&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Bill C-22's passage is a generational mistake (Hacker News): https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+- 난시에 맞춰 코딩 폰트 진화시키기 (GeekNews): https://news.hada.io/topic?id=39211&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델 (GeekNews): https://news.hada.io/topic?id=39197&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개 (GeekNews): https://news.hada.io/topic?id=39195&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 엡스타인 파일 속 파쇄 문서 복원하기 (GeekNews): https://news.hada.io/topic?id=39192&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장 (GeekNews): https://news.hada.io/topic?id=39191&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 1Password autofill leaked name, email and partial card numbers (Hacker News): https://www.terra.security/blog/1leak-1password-autofill-leak
+- 초기 스타트업은 언제부터 광고비를 써야 할까? (GeekNews): https://news.hada.io/topic?id=39199&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Go 1.28 Release Candidate is released (Hacker News): https://go.dev/doc/go1.28
+- TikTok Fined a Record $2B in Europe over 'Addictive Design' (Hacker News): https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html
+- USB LiDAR - 6축 IMU를 통합한 소형 USB-C 라이다 보드 (GeekNews): https://news.hada.io/topic?id=39210&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</description>
+      <itunes:summary>Anthropic의 생물학 가설 검증 프로젝트부터 미스트랄의 초소형 오픈 웨이트 모델, 그리고 개발 현장에서 마주한 AI 안전성 및 인프라 정지 사태까지 최신 AI와 테크 생태계의 핵심 이슈를 깊이 있게 분석합니다.</itunes:summary>
+      <itunes:duration>1052</itunes:duration>
+      <content:encoded>&lt;p&gt;Anthropic의 생물학 가설 검증 프로젝트부터 미스트랄의 초소형 오픈 웨이트 모델, 그리고 개발 현장에서 마주한 AI 안전성 및 인프라 정지 사태까지 최신 AI와 테크 생태계의 핵심 이슈를 깊이 있게 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-18/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-18/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 클로드의 생물학 가설과 미스트랄 신모델&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;02:20&lt;/code&gt; &lt;strong&gt;2. 에이전트가 과학을 하고 시계를 읽으며 문서까지 맞추는 시대&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;06:48&lt;/code&gt; &lt;strong&gt;3. 에이전트 시대의 인프라 공포부터 폰트 커스텀, 그리고 Go 1.28까지&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;11:34&lt;/code&gt; &lt;strong&gt;4. 화웨이 GPU 필터링 해프닝부터 구글 계정 소실 공포, 그리고 캐나다 C-22 법안까지&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;15:12&lt;/code&gt; &lt;strong&gt;5. 1Password 취약점과 브라우저 확장 프로그램의 구조적 보안 리스크&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50933107"&gt;Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50936177"&gt;Ask HN: Google disabled my company&amp;#x27;s billing mail out of the blue&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39190&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39189&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"&gt;Bill C-22&amp;#x27;s passage is a generational mistake&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39211&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;난시에 맞춰 코딩 폰트 진화시키기&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39197&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39195&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39192&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;엡스타인 파일 속 파쇄 문서 복원하기&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39191&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.terra.security/blog/1leak-1password-autofill-leak"&gt;1Password autofill leaked name, email and partial card numbers&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39199&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;초기 스타트업은 언제부터 광고비를 써야 할까?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://go.dev/doc/go1.28"&gt;Go 1.28 Release Candidate is released&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;TikTok Fined a Record $2B in Europe over &amp;#x27;Addictive Design&amp;#x27;&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39210&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;USB LiDAR - 6축 IMU를 통합한 소형 USB-C 라이다 보드&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-18/ai-tech-2026-12-18.mp3" length="16861597" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-18/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-18] ART 런타임의 GC 혁신과 차세대 안드로이드 XR·AI 개발 생태계</title>
+      <guid isPermaLink="false">android-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 07:29:07 +0000</pubDate>
+      <description>안드로이드 런타임(ART)이 도입하는 시간 기반 가비지 컬렉션(GC) 트리거의 동작 원리와 성능 최적화 영향을 심층 분석합니다. 아울러 급성장하는 안드로이드 XR 생태계 현황과 바이브 코딩 기반 네이티브 앱 제작 도구 Lovable, 크롬OS/구글북스 환경의 리눅스 앱 통합 소식을 정리해 전해드립니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-18/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 및 모바일 헤드라인
+01:31 2. 코어 안드로이드: ART 시간 기반 가비지 컬렉션 딥다이브
+08:14 3. Android XR 생태계의 도약과 Lovable의 네이티브 바이브 코딩
+14:24 4. 단신 라운드업 및 클로징
+
+참고 기사:
+- Meet the developers shaping the next wave of Android XR apps (Android Developers Blog): https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026
+- How it works: time-based garbage collection triggering (Android Developers Blog): https://developer.android.com/blog/posts/time-based-garbage-collection-triggering
+- Googlebooks are getting a new Apps Lab for running Linux apps (The Verge): https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
+- Lovable now lets you vibe-code native iOS and Android apps (TechCrunch): https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</description>
+      <itunes:summary>안드로이드 런타임(ART)이 도입하는 시간 기반 가비지 컬렉션(GC) 트리거의 동작 원리와 성능 최적화 영향을 심층 분석합니다. 아울러 급성장하는 안드로이드 XR 생태계 현황과 바이브 코딩 기반 네이티브 앱 제작 도구 Lovable, 크롬OS/구글북스 환경의 리눅스 앱 통합 소식을 정리해 전해드립니다.</itunes:summary>
+      <itunes:duration>1010</itunes:duration>
+      <content:encoded>&lt;p&gt;안드로이드 런타임(ART)이 도입하는 시간 기반 가비지 컬렉션(GC) 트리거의 동작 원리와 성능 최적화 영향을 심층 분석합니다. 아울러 급성장하는 안드로이드 XR 생태계 현황과 바이브 코딩 기반 네이티브 앱 제작 도구 Lovable, 크롬OS/구글북스 환경의 리눅스 앱 통합 소식을 정리해 전해드립니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-18/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-18/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 및 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:31&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드: ART 시간 기반 가비지 컬렉션 딥다이브&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:14&lt;/code&gt; &lt;strong&gt;3. Android XR 생태계의 도약과 Lovable의 네이티브 바이브 코딩&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:24&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 및 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026"&gt;Meet the developers shaping the next wave of Android XR apps&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/time-based-garbage-collection-triggering"&gt;How it works: time-based garbage collection triggering&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"&gt;Googlebooks are getting a new Apps Lab for running Linux apps&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"&gt;Lovable now lets you vibe-code native iOS and Android apps&lt;/a&gt; (TechCrunch)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-18/android-2026-12-18.mp3" length="16193077" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-18/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-17] [AI 데일리 딥다이브] DeepSeek V4.1 Flash의 코딩 벤치마크 급부상과 차세대 AI 에이전트 생태계</title>
+      <guid isPermaLink="false">ai-tech-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:43:41 +0000</pubDate>
+      <description>오늘의 테크 및 AI 주요 소식으로 DeepSeek V4.1 Flash의 놀라운 코딩 벤치마크 성과, 구글의 새로운 멀티모달·음성 에이전트 모델 Gemini Live 1/Duplex, 그리고 개발자 생산성을 혁신하는 다양한 AI 도구와 에이전트 전용 브라우저 트렌드를 깊이 있게 살펴봅니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-17/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 및 오늘의 테크 헤드라인
+01:50 2. AI 에이전트와 실무 개발 도구
+05:40 3. 개발 생태계의 거대한 지진
+10:16 4. 클로드 폭탄, AI 공방전, 그리고 모바일 디지털 주권
+15:13 5. 퀵 라운드업 및 클로징
+
+참고 기사:
+- Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트 (GeekNews): https://news.hada.io/topic?id=39146&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- I don't want your goddamn Claude output (Hacker News): https://news.ycombinator.com/item?id=50927814
+- Show HN: I'm 80 and built a wisdom playground with AI (Hacker News): https://wisdomtable.ai/
+- Show GN: BrowserDo·Embiody 0.9 – AI 에이전트 전용 브라우저 (GeekNews): https://news.hada.io/topic?id=39154&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진 (GeekNews): https://news.hada.io/topic?id=39145&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델 (GeekNews): https://news.hada.io/topic?id=39142&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위 (GeekNews): https://news.hada.io/topic?id=39135&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Google to pay $1B, let schools opt out of AI mode in FTC settlement (Hacker News): https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
+- Allstate has been attacked almost continuously by AI tools (Hacker News): https://www.allstate.com/serviceupdate
+- Own Your Phone (Hacker News): https://www.ownyourphone.org/
+- 가장 쓰라린 교훈 (The Bitterest Lesson) (GeekNews): https://news.hada.io/topic?id=39157&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트) (GeekNews): https://news.hada.io/topic?id=39152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 풀 리퀘스트를 없애고 장점만 남기기 (GeekNews): https://news.hada.io/topic?id=39149&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- RTX 4090 두 장으로 AI를 돌리고 샤워할 물을 데우는 월 799달러짜리 온수기 (GeekNews): https://news.hada.io/topic?id=39136&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Redis confirms breach: 8.4 MB of backups from 26 customer databases taken (Hacker News): https://redis.io/blog/security-incident-redis-development-systems-122026/
+- North Korea behind 83% of global crypto theft in 2026, report says (Hacker News): https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/
+- Tell HN: 캐나다에서 사생활 보호를 무너뜨리는 법안 C-22가 막 통과됐고, 기업들이 떠나고 있습니다 (GeekNews): https://news.hada.io/topic?id=39155&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유 (GeekNews): https://news.hada.io/topic?id=39150&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</description>
+      <itunes:summary>오늘의 테크 및 AI 주요 소식으로 DeepSeek V4.1 Flash의 놀라운 코딩 벤치마크 성과, 구글의 새로운 멀티모달·음성 에이전트 모델 Gemini Live 1/Duplex, 그리고 개발자 생산성을 혁신하는 다양한 AI 도구와 에이전트 전용 브라우저 트렌드를 깊이 있게 살펴봅니다.</itunes:summary>
+      <itunes:duration>1074</itunes:duration>
+      <content:encoded>&lt;p&gt;오늘의 테크 및 AI 주요 소식으로 DeepSeek V4.1 Flash의 놀라운 코딩 벤치마크 성과, 구글의 새로운 멀티모달·음성 에이전트 모델 Gemini Live 1/Duplex, 그리고 개발자 생산성을 혁신하는 다양한 AI 도구와 에이전트 전용 브라우저 트렌드를 깊이 있게 살펴봅니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-17/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-17/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 및 오늘의 테크 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:50&lt;/code&gt; &lt;strong&gt;2. AI 에이전트와 실무 개발 도구&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;05:40&lt;/code&gt; &lt;strong&gt;3. 개발 생태계의 거대한 지진&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;10:16&lt;/code&gt; &lt;strong&gt;4. 클로드 폭탄, AI 공방전, 그리고 모바일 디지털 주권&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;15:13&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 및 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39146&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50927814"&gt;I don&amp;#x27;t want your goddamn Claude output&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://wisdomtable.ai/"&gt;Show HN: I&amp;#x27;m 80 and built a wisdom playground with AI&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39154&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: BrowserDo·Embiody 0.9 – AI 에이전트 전용 브라우저&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39145&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39142&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39135&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"&gt;Google to pay $1B, let schools opt out of AI mode in FTC settlement&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.allstate.com/serviceupdate"&gt;Allstate has been attacked almost continuously by AI tools&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.ownyourphone.org/"&gt;Own Your Phone&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39157&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;가장 쓰라린 교훈 (The Bitterest Lesson)&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39152&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39149&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;풀 리퀘스트를 없애고 장점만 남기기&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39136&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;RTX 4090 두 장으로 AI를 돌리고 샤워할 물을 데우는 월 799달러짜리 온수기&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://redis.io/blog/security-incident-redis-development-systems-122026/"&gt;Redis confirms breach: 8.4 MB of backups from 26 customer databases taken&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/"&gt;North Korea behind 83% of global crypto theft in 2026, report says&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39155&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Tell HN: 캐나다에서 사생활 보호를 무너뜨리는 법안 C-22가 막 통과됐고, 기업들이 떠나고 있습니다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39150&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-17/ai-tech-2026-12-17.mp3" length="17224842" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-17/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-17] [안드로이드 데일리 브리프] 코틀린 LTS 도입부터 부트로더 잠금 해제 시민운동까지</title>
+      <guid isPermaLink="false">android-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:33:24 +0000</pubDate>
+      <description>이번 에피소드에서는 코틀린의 새로운 유료 보안 지원 프로그램인 LTS 도입 소식과 구글 플레이 2026 결산, 그리고 스마트폰 운영체제 선택권을 요구하는 'Own Your Phone' 시민운동의 의미를 심층 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-17/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인
+01:18 2. JetBrains의 Kotlin Long-Term Security Support 발표와 엔터프라이즈의 현실
+07:42 3. Own Your Phone: 스마트폰 부트로더 잠금 해제 시민운동
+10:25 4. 아마존 포토에 들어간 알렉사 AI 검색과 모바일 UX의 변화
+
+참고 기사:
+- Introducing Kotlin Long-Term Security Support (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/
+- Notes from Google Play 2026: Broader reach, smarter tools, lasting growth (Android Developers Blog): https://developer.android.com/blog/posts/notes-from-google-play-2026
+- Own Your Phone - 스마트폰 부트로더 잠금 해제와 운영체제 선택권을 요구하는 시민운동 (GeekNews): https://news.hada.io/topic?id=39139&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Alexa is coming to the Amazon Photos app (The Verge): https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search</description>
+      <itunes:summary>이번 에피소드에서는 코틀린의 새로운 유료 보안 지원 프로그램인 LTS 도입 소식과 구글 플레이 2026 결산, 그리고 스마트폰 운영체제 선택권을 요구하는 'Own Your Phone' 시민운동의 의미를 심층 분석합니다.</itunes:summary>
+      <itunes:duration>741</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 코틀린의 새로운 유료 보안 지원 프로그램인 LTS 도입 소식과 구글 플레이 2026 결산, 그리고 스마트폰 운영체제 선택권을 요구하는 &amp;#x27;Own Your Phone&amp;#x27; 시민운동의 의미를 심층 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-17/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-17/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:18&lt;/code&gt; &lt;strong&gt;2. JetBrains의 Kotlin Long-Term Security Support 발표와 엔터프라이즈의 현실&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;07:42&lt;/code&gt; &lt;strong&gt;3. Own Your Phone: 스마트폰 부트로더 잠금 해제 시민운동&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;10:25&lt;/code&gt; &lt;strong&gt;4. 아마존 포토에 들어간 알렉사 AI 검색과 모바일 UX의 변화&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/"&gt;Introducing Kotlin Long-Term Security Support&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/notes-from-google-play-2026"&gt;Notes from Google Play 2026: Broader reach, smarter tools, lasting growth&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39139&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Own Your Phone - 스마트폰 부트로더 잠금 해제와 운영체제 선택권을 요구하는 시민운동&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search"&gt;Alexa is coming to the Amazon Photos app&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-17/android-2026-12-17.mp3" length="11880785" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-17/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-16] AI 에이전트의 명암: 급증하는 PR과 비용, 그리고 개발자의 생존 전략</title>
+      <guid isPermaLink="false">ai-tech-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:29:23 +0000</pubDate>
+      <description>AI 코딩 에이전트와 서비스 사용량이 급증하면서 변화하는 개발 생태계와 비용 구조를 심층 분석하고, 빅테크 및 커뮤니티의 뜨거운 화제를 살펴봅니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-16/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 및 오늘의 테크 헤드라인
+02:25 2. Gemini Decision 2부터 ChatGPT 탭 통합까지, AI 개발 생태계 대격변
+06:12 3. 에이전트의 시간표와 시스템 엔지니어링의 대변혁
+09:38 4. AI 시대의 개발자 역량과 오픈소스 생태계의 위기
+13:25 5. 퀵 라운드업 및 클로징
+
+참고 기사:
+- AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다 (GeekNews): https://news.hada.io/topic?id=39096&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정 (GeekNews): https://news.hada.io/topic?id=39095&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델 (GeekNews): https://news.hada.io/topic?id=39091&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구 (GeekNews): https://news.hada.io/topic?id=39079&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Ask HN: How do I stop getting dumber (Hacker News): https://news.ycombinator.com/item?id=50906074
+- MNT Research의 AI 정책 (GeekNews): https://news.hada.io/topic?id=39078&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB (Hacker News): https://jo3-l.dev/posts/chonky-sdk/
+- Show GN: 러스트로 크로미움을 변환하는 프로젝트 (GeekNews): https://news.hada.io/topic?id=39093&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구 (GeekNews): https://news.hada.io/topic?id=39092&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 네이버 AI 에이전트 서비스, 버드 출시 (GeekNews): https://news.hada.io/topic?id=39090&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가? (GeekNews): https://news.hada.io/topic?id=39088&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까? (GeekNews): https://news.hada.io/topic?id=39082&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- ACE Music V1 Flash - 노트북에서 최대 10분짜리 노래를 생성하는 AI 모델 (GeekNews): https://news.hada.io/topic?id=39081&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임 (GeekNews): https://news.hada.io/topic?id=39100&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다 (GeekNews): https://news.hada.io/topic?id=39083&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Ask HN: Hacker News가 점점 느려지고 있나요? (GeekNews): https://news.hada.io/topic?id=39075&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- CVS가 사용을 의무화한 처방전 앱, 이용자 건강 정보로 AI를 학습시키고 광고 판매 (GeekNews): https://news.hada.io/topic?id=39074&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- ChatGPT, Chat과 Work를 통합하고 Codex와 사용량 한도 공유 (GeekNews): https://news.hada.io/topic?id=39073&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Fibmalloc, the new fastest general-purpose memory allocator (Hacker News): https://github.com/rfgplk/fibmalloc</description>
+      <itunes:summary>AI 코딩 에이전트와 서비스 사용량이 급증하면서 변화하는 개발 생태계와 비용 구조를 심층 분석하고, 빅테크 및 커뮤니티의 뜨거운 화제를 살펴봅니다.</itunes:summary>
+      <itunes:duration>968</itunes:duration>
+      <content:encoded>&lt;p&gt;AI 코딩 에이전트와 서비스 사용량이 급증하면서 변화하는 개발 생태계와 비용 구조를 심층 분석하고, 빅테크 및 커뮤니티의 뜨거운 화제를 살펴봅니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-16/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-16/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 및 오늘의 테크 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;02:25&lt;/code&gt; &lt;strong&gt;2. Gemini Decision 2부터 ChatGPT 탭 통합까지, AI 개발 생태계 대격변&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;06:12&lt;/code&gt; &lt;strong&gt;3. 에이전트의 시간표와 시스템 엔지니어링의 대변혁&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;09:38&lt;/code&gt; &lt;strong&gt;4. AI 시대의 개발자 역량과 오픈소스 생태계의 위기&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;13:25&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 및 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39096&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39095&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39091&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39079&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50906074"&gt;Ask HN: How do I stop getting dumber&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39078&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;MNT Research의 AI 정책&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://jo3-l.dev/posts/chonky-sdk/"&gt;The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39093&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: 러스트로 크로미움을 변환하는 프로젝트&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39092&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39090&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;네이버 AI 에이전트 서비스, 버드 출시&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39088&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39082&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39081&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;ACE Music V1 Flash - 노트북에서 최대 10분짜리 노래를 생성하는 AI 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39100&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39083&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39075&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Ask HN: Hacker News가 점점 느려지고 있나요?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39074&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;CVS가 사용을 의무화한 처방전 앱, 이용자 건강 정보로 AI를 학습시키고 광고 판매&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39073&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;ChatGPT, Chat과 Work를 통합하고 Codex와 사용량 한도 공유&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/rfgplk/fibmalloc"&gt;Fibmalloc, the new fastest general-purpose memory allocator&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-16/ai-tech-2026-12-16.mp3" length="15515984" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-16/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-16] [안드로이드 데일리 브리프] 젯팩 컴포즈 성능 최적화부터 새로운 생체 인증 라이브러리 및 AI 코딩 트렌드까지</title>
+      <guid isPermaLink="false">android-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:18:28 +0000</pubDate>
+      <description>최신 안드로이드 개발 소식을 깊이 있게 다루는 이번 에피소드에서는 젯팩 컴포즈 성능 개선과 AI 에이전트 활용법, 새로워진 AndroidX Biometric Compose 라이브러리, 그리고 안드로이드 CLI 툴링 및 코틀린 개발자들의 AI 활용 실태를 집중 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-16/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. AndroidX Biometric 1.4.0 and Jetpack Compose
+01:50 2. Jetpack Compose 성능 최적화와 새로운 Biometric 라이브러리
+05:21 3. 안드로이드 CLI의 에이전트 대격변과 코틀린 개발자의 AI 실무
+10:35 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Catching Jetpack Compose performance gotchas with your AI coding agent (Android Developers Blog): https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent
+- Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android (Android Developers Blog): https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android
+- Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills (Android Developers Blog): https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling
+- How Kotlin developers are using AI today (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/</description>
+      <itunes:summary>최신 안드로이드 개발 소식을 깊이 있게 다루는 이번 에피소드에서는 젯팩 컴포즈 성능 개선과 AI 에이전트 활용법, 새로워진 AndroidX Biometric Compose 라이브러리, 그리고 안드로이드 CLI 툴링 및 코틀린 개발자들의 AI 활용 실태를 집중 분석합니다.</itunes:summary>
+      <itunes:duration>745</itunes:duration>
+      <content:encoded>&lt;p&gt;최신 안드로이드 개발 소식을 깊이 있게 다루는 이번 에피소드에서는 젯팩 컴포즈 성능 개선과 AI 에이전트 활용법, 새로워진 AndroidX Biometric Compose 라이브러리, 그리고 안드로이드 CLI 툴링 및 코틀린 개발자들의 AI 활용 실태를 집중 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-16/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-16/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. AndroidX Biometric 1.4.0 and Jetpack Compose&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:50&lt;/code&gt; &lt;strong&gt;2. Jetpack Compose 성능 최적화와 새로운 Biometric 라이브러리&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;05:21&lt;/code&gt; &lt;strong&gt;3. 안드로이드 CLI의 에이전트 대격변과 코틀린 개발자의 AI 실무&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;10:35&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent"&gt;Catching Jetpack Compose performance gotchas with your AI coding agent&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android"&gt;Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"&gt;Compose Previews, Crashlytics signals, profiling, and 40+ skills — what&amp;#x27;s new in Android CLI and skills&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/"&gt;How Kotlin developers are using AI today&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-16/android-2026-12-16.mp3" length="11949905" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-16/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-15] AI 에이전트의 로컬 보안 위협과 GPT-6.3·DeepSeek 신모델 대격돌</title>
+      <guid isPermaLink="false">ai-tech-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:37:41 +0000</pubDate>
+      <description>최신 GPT-6.3 Astra와 DeepSeek v4.1 Flash 소식부터, 코딩 에이전트 환경에서의 API 키 유출 및 맥북 모션 센서 키보드 해킹 등 개발자가 꼭 알아야 할 보안·인프라 트렌드를 깊이 있게 다룹니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-15/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 및 오늘의 테크 헤드라인
+01:44 2. 최신 AI 모델 대격돌과 로컬 개발 환경 트렌드
+05:14 3. 에이전트 시대의 로컬 보안과 언어의 종말
+08:31 4. AI 시대의 개발자 생존 전략과 오픈소스 포스트트레이닝
+11:43 5. 개발자 커뮤니티 긴급 소식: 깃허브 후원금, 테라폼 장애, 그리고 SSD를 갈아먹는 AI 도구 버그
+
+참고 기사:
+- 해킹을 당한 뒤 로컬 보안에 더 신경 쓰게 됐다 (GeekNews): https://news.hada.io/topic?id=39013&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Ask HN: How do you deal with AI anxiety? (Hacker News): https://news.ycombinator.com/item?id=50890747
+- Show HN: Grad – open-source post-training stack for developers (Hacker News): https://github.com/gradiated/grad
+- DeepSeek-v4.1-Flash-1214 (Hacker News): https://api-docs.deepseek.com/zh-cn/updates/
+- 전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능 (GeekNews): https://news.hada.io/topic?id=39035&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- GPT-6.3 Astra의 놀라운 영상 제작과 3D 모델링 능력 - 30초 영상을 위해 C++ 엔진까지 작성 (GeekNews): https://news.hada.io/topic?id=39024&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- GitHub Sponsors is still not paying thousands of dollars to open source devs (Hacker News): https://tadhglewis.dev/github-sponsors-not-paid/
+- Permission received from Arm to keep running this site (Hacker News): https://arm.jonpalmisc.com/?date=20261214
+- Baidu Unlimited-SVG - 이미지를 편집 가능한 SVG 코드로 변환하는 AI 모델 (GeekNews): https://news.hada.io/topic?id=39015&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- all-uncensored-ai - 내 컴퓨터에 맞는 무검열 AI 모델을 찾아 설치하고 최적화하는 도구 (GeekNews): https://news.hada.io/topic?id=39014&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- HashiCorp HCP Terraform is still down after the weekend (Hacker News): https://status.hashicorp.com
+- Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log (Hacker News): https://github.com/google-antigravity/antigravity-cli/issues/1641
+- OpenAI claims ChatGPT will use your computer faster than you can with Skydive (The Verge): https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+- Show GN: 프로젝트를 73개 만든 해와 21개 만든 해, 어느 쪽이 더 많이 남았을까요 (GeekNews): https://news.hada.io/topic?id=39033&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- MacBook은 타이핑을 감지할 수 있다: 내장 모션 센서로 키 입력 읽어내기 (GeekNews): https://news.hada.io/topic?id=39020&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층 (GeekNews): https://news.hada.io/topic?id=39018&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Tear - 재현하기 어려운 동시성 버그를 찾아내고 다시 실행하는 테스트 도구 (GeekNews): https://news.hada.io/topic?id=39012&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 누구를 위한 것도 아닌 프로그래밍 언어 (GeekNews): https://news.hada.io/topic?id=39011&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</description>
+      <itunes:summary>최신 GPT-6.3 Astra와 DeepSeek v4.1 Flash 소식부터, 코딩 에이전트 환경에서의 API 키 유출 및 맥북 모션 센서 키보드 해킹 등 개발자가 꼭 알아야 할 보안·인프라 트렌드를 깊이 있게 다룹니다.</itunes:summary>
+      <itunes:duration>827</itunes:duration>
+      <content:encoded>&lt;p&gt;최신 GPT-6.3 Astra와 DeepSeek v4.1 Flash 소식부터, 코딩 에이전트 환경에서의 API 키 유출 및 맥북 모션 센서 키보드 해킹 등 개발자가 꼭 알아야 할 보안·인프라 트렌드를 깊이 있게 다룹니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-15/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-15/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 및 오늘의 테크 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:44&lt;/code&gt; &lt;strong&gt;2. 최신 AI 모델 대격돌과 로컬 개발 환경 트렌드&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;05:14&lt;/code&gt; &lt;strong&gt;3. 에이전트 시대의 로컬 보안과 언어의 종말&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:31&lt;/code&gt; &lt;strong&gt;4. AI 시대의 개발자 생존 전략과 오픈소스 포스트트레이닝&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;11:43&lt;/code&gt; &lt;strong&gt;5. 개발자 커뮤니티 긴급 소식: 깃허브 후원금, 테라폼 장애, 그리고 SSD를 갈아먹는 AI 도구 버그&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39013&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;해킹을 당한 뒤 로컬 보안에 더 신경 쓰게 됐다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50890747"&gt;Ask HN: How do you deal with AI anxiety?&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/gradiated/grad"&gt;Show HN: Grad – open-source post-training stack for developers&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://api-docs.deepseek.com/zh-cn/updates/"&gt;DeepSeek-v4.1-Flash-1214&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39035&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39024&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;GPT-6.3 Astra의 놀라운 영상 제작과 3D 모델링 능력 - 30초 영상을 위해 C++ 엔진까지 작성&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://tadhglewis.dev/github-sponsors-not-paid/"&gt;GitHub Sponsors is still not paying thousands of dollars to open source devs&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://arm.jonpalmisc.com/?date=20261214"&gt;Permission received from Arm to keep running this site&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39015&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Baidu Unlimited-SVG - 이미지를 편집 가능한 SVG 코드로 변환하는 AI 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39014&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;all-uncensored-ai - 내 컴퓨터에 맞는 무검열 AI 모델을 찾아 설치하고 최적화하는 도구&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://status.hashicorp.com"&gt;HashiCorp HCP Terraform is still down after the weekend&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/google-antigravity/antigravity-cli/issues/1641"&gt;Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"&gt;OpenAI claims ChatGPT will use your computer faster than you can with Skydive&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39033&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: 프로젝트를 73개 만든 해와 21개 만든 해, 어느 쪽이 더 많이 남았을까요&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39020&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;MacBook은 타이핑을 감지할 수 있다: 내장 모션 센서로 키 입력 읽어내기&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39018&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39012&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Tear - 재현하기 어려운 동시성 버그를 찾아내고 다시 실행하는 테스트 도구&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39011&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;누구를 위한 것도 아닌 프로그래밍 언어&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-15/ai-tech-2026-12-15.mp3" length="13257254" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-15/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-15] 안드로이드 팟캐스트: 컴포즈 멀티플랫폼 5주년과 온디바이스 AI 음성인식 엔진</title>
+      <guid isPermaLink="false">android-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:31:58 +0000</pubDate>
+      <description>이번 에피소드에서는 컴포즈 멀티플랫폼 5주년 회고와 코틀린 툴체인 업데이트를 다루고, GPU 없이 스마트폰에서 동작하는 온디바이스 한국어 음성인식 엔진과 크로스플랫폼 시뮬레이션 트렌드를 심도 있게 짚어봅니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-15/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 및 모바일 헤드라인
+01:26 2. Compose Multiplatform 5주년과 Kotlin Toolchain 0.15의 모든 것
+05:36 3. 온디바이스 한국어 STT 엔진과 BakeNative의 시도
+11:03 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/
+- Simulating iOS and Android (Hacker News): https://peachsim.com/why
+- Compose Multiplatform Turns 5: Stories From the Team and the Community (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/
+- Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크 (GeekNews): https://news.hada.io/topic?id=39034&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진 (GeekNews): https://news.hada.io/topic?id=39017&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- The sweat-resistant Beats 360 headphones are back to their best price (The Verge): https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale</description>
+      <itunes:summary>이번 에피소드에서는 컴포즈 멀티플랫폼 5주년 회고와 코틀린 툴체인 업데이트를 다루고, GPU 없이 스마트폰에서 동작하는 온디바이스 한국어 음성인식 엔진과 크로스플랫폼 시뮬레이션 트렌드를 심도 있게 짚어봅니다.</itunes:summary>
+      <itunes:duration>808</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 컴포즈 멀티플랫폼 5주년 회고와 코틀린 툴체인 업데이트를 다루고, GPU 없이 스마트폰에서 동작하는 온디바이스 한국어 음성인식 엔진과 크로스플랫폼 시뮬레이션 트렌드를 심도 있게 짚어봅니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-15/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-15/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 및 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:26&lt;/code&gt; &lt;strong&gt;2. Compose Multiplatform 5주년과 Kotlin Toolchain 0.15의 모든 것&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;05:36&lt;/code&gt; &lt;strong&gt;3. 온디바이스 한국어 STT 엔진과 BakeNative의 시도&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;11:03&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/"&gt;Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://peachsim.com/why"&gt;Simulating iOS and Android&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/"&gt;Compose Multiplatform Turns 5: Stories From the Team and the Community&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39034&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=39017&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale"&gt;The sweat-resistant Beats 360 headphones are back to their best price&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-15/android-2026-12-15.mp3" length="12952231" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-15/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-14] 에이전트 런타임의 진화와 코딩 에이전트 검증의 시대: 토마스 툰구즈의 2027 전망부터 C/C++ 메모리 안전성까지</title>
+      <guid isPermaLink="false">ai-tech-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 07:35:22 +0000</pubDate>
+      <description>토마스 툰구즈의 2027 AI 시장 예측과 글로벌 클라우드 이슈를 시작으로, 에이전트 하네스 플러그인 아키텍처와 코딩 에이전트 도구 호출 검증 기술을 깊이 파헤칩니다. Thoughtworks의 AI 코드 인수 테스트 기법과 C/C++ 컴파일 타임 메모리 안전성 논의, 그리고 AI 생성 콘텐츠 피로도와 임베디드 OS BMDS까지 개발 생태계 핵심 소식을 전합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-14/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 오늘의 테크 헤드라인: 2027 AI 대전망과 클라우드 충격
+02:00 2. 에이전트 런타임의 진화와 코딩 에이전트 검증의 시대
+12:22 3. 소프트웨어 엔지니어링 &amp; 빅테크 트렌드
+20:52 4. GeekNews &amp; Hacker News 커뮤니티 화제와 댓글 인사이트
+29:30 5. 퀵 라운드업 &amp; 클로징
+
+참고 기사:
+- 토마스 툰구즈의 2027년 AI 시장 전망 12가지 (GeekNews): https://news.hada.io/topic?id=38943&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로 (GeekNews): https://news.hada.io/topic?id=38952&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI (GeekNews): https://news.hada.io/topic?id=38946&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading (Hacker News): https://www.air.security/blog-posts/ai-hulud
+- Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반 (GeekNews): https://news.hada.io/topic?id=38970&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원 (GeekNews): https://news.hada.io/topic?id=38968&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진 (GeekNews): https://news.hada.io/topic?id=38964&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법 (GeekNews): https://news.hada.io/topic?id=38955&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (Hacker News): https://gravitylinux.org/blog/m4-release/
+- Memory safe C and C++, checked at compile time (Hacker News): https://safe-c-project.github.io/
+- 젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다 (GeekNews): https://news.hada.io/topic?id=38969&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제 (GeekNews): https://news.hada.io/topic?id=38957&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Global Azure Outage (Hacker News): https://azure.status.microsoft/en-us/status</description>
+      <itunes:summary>토마스 툰구즈의 2027 AI 시장 예측과 글로벌 클라우드 이슈를 시작으로, 에이전트 하네스 플러그인 아키텍처와 코딩 에이전트 도구 호출 검증 기술을 깊이 파헤칩니다. Thoughtworks의 AI 코드 인수 테스트 기법과 C/C++ 컴파일 타임 메모리 안전성 논의, 그리고 AI 생성 콘텐츠 피로도와 임베디드 OS BMDS까지 개발 생태계 핵심 소식을 전합니다.</itunes:summary>
+      <itunes:duration>2003</itunes:duration>
+      <content:encoded>&lt;p&gt;토마스 툰구즈의 2027 AI 시장 예측과 글로벌 클라우드 이슈를 시작으로, 에이전트 하네스 플러그인 아키텍처와 코딩 에이전트 도구 호출 검증 기술을 깊이 파헤칩니다. Thoughtworks의 AI 코드 인수 테스트 기법과 C/C++ 컴파일 타임 메모리 안전성 논의, 그리고 AI 생성 콘텐츠 피로도와 임베디드 OS BMDS까지 개발 생태계 핵심 소식을 전합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-14/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-14/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 오늘의 테크 헤드라인: 2027 AI 대전망과 클라우드 충격&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;02:00&lt;/code&gt; &lt;strong&gt;2. 에이전트 런타임의 진화와 코딩 에이전트 검증의 시대&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;12:22&lt;/code&gt; &lt;strong&gt;3. 소프트웨어 엔지니어링 &amp;amp; 빅테크 트렌드&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;20:52&lt;/code&gt; &lt;strong&gt;4. GeekNews &amp;amp; Hacker News 커뮤니티 화제와 댓글 인사이트&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;29:30&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38943&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;토마스 툰구즈의 2027년 AI 시장 전망 12가지&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38952&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38946&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.air.security/blog-posts/ai-hulud"&gt;AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38970&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38968&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38964&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38955&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://gravitylinux.org/blog/m4-release/"&gt;Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://safe-c-project.github.io/"&gt;Memory safe C and C++, checked at compile time&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38969&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38957&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://azure.status.microsoft/en-us/status"&gt;Global Azure Outage&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-14/ai-tech-2026-12-14.mp3" length="32093213" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-14/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-14] 안드로이드 18 베타 1 첫인상과 오프라인 퍼스트 앱의 데이터 유실 방지법</title>
+      <guid isPermaLink="false">android-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 07:22:26 +0000</pubDate>
+      <description>안드로이드 18 베타 1의 런타임 변경사항과 오프라인 퍼스트 환경에서 Room 쓰기 유실을 막는 아웃박스 패턴을 딥다이브합니다. 아울러 일회성 온보딩 플로우 검증 노하우, 구형 기기를 개발 대시보드로 바꾸는 PhoneBox와 스냅드래곤 태블릿의 macOS 네이티브 구동 등 다채로운 생태계 소식을 전해드립니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-14/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인
+01:30 2. 코어 안드로이드·코틀린·컴포즈 딥다이브: Room 아웃박스 패턴과 온보딩 테스팅
+09:06 3. 서랍 속 공기계의 화려한 변신 PhoneBox와 스냅드래곤 태블릿의 네이티브 macOS 구동
+13:58 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS (GeekNews): https://news.hada.io/topic?id=38967&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로 (GeekNews): https://news.hada.io/topic?id=38944&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Every app has a “first time” problem. Here’s how I test mine (ProAndroidDev): https://proandroiddev.com/every-app-has-a-first-time-problem-heres-how-i-test-mine-7352468bd3ef?source=rss----c72404660798---4
+- Android 18 Beta 1: What Changed and What You Need to Do (ProAndroidDev): https://proandroiddev.com/android-18-beta-1-what-changed-and-what-you-need-to-do-c9e58d7f73fe?source=rss----c72404660798---4
+- Why Offline-First Android Apps Still Lose User Writes (ProAndroidDev): https://proandroiddev.com/why-offline-first-android-apps-still-lose-user-writes-7a83e3e7c3c9?source=rss----c72404660798---4
+- Boox’s Picco takes the tiny e-reader crown (The Verge): https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on</description>
+      <itunes:summary>안드로이드 18 베타 1의 런타임 변경사항과 오프라인 퍼스트 환경에서 Room 쓰기 유실을 막는 아웃박스 패턴을 딥다이브합니다. 아울러 일회성 온보딩 플로우 검증 노하우, 구형 기기를 개발 대시보드로 바꾸는 PhoneBox와 스냅드래곤 태블릿의 macOS 네이티브 구동 등 다채로운 생태계 소식을 전해드립니다.</itunes:summary>
+      <itunes:duration>979</itunes:duration>
+      <content:encoded>&lt;p&gt;안드로이드 18 베타 1의 런타임 변경사항과 오프라인 퍼스트 환경에서 Room 쓰기 유실을 막는 아웃박스 패턴을 딥다이브합니다. 아울러 일회성 온보딩 플로우 검증 노하우, 구형 기기를 개발 대시보드로 바꾸는 PhoneBox와 스냅드래곤 태블릿의 macOS 네이티브 구동 등 다채로운 생태계 소식을 전해드립니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-14/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-14/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:30&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드·코틀린·컴포즈 딥다이브: Room 아웃박스 패턴과 온보딩 테스팅&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;09:06&lt;/code&gt; &lt;strong&gt;3. 서랍 속 공기계의 화려한 변신 PhoneBox와 스냅드래곤 태블릿의 네이티브 macOS 구동&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;13:58&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38967&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38944&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/every-app-has-a-first-time-problem-heres-how-i-test-mine-7352468bd3ef?source=rss----c72404660798---4"&gt;Every app has a “first time” problem. Here’s how I test mine&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/android-18-beta-1-what-changed-and-what-you-need-to-do-c9e58d7f73fe?source=rss----c72404660798---4"&gt;Android 18 Beta 1: What Changed and What You Need to Do&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/why-offline-first-android-apps-still-lose-user-writes-7a83e3e7c3c9?source=rss----c72404660798---4"&gt;Why Offline-First Android Apps Still Lose User Writes&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"&gt;Boox’s Picco takes the tiny e-reader crown&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-14/android-2026-12-14.mp3" length="15705681" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-14/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-11] 클로드의 비밀 언어 암호화 소동과 Rust로 환생한 Emacs, 그리고 오픈소스 AI 규제 논쟁</title>
+      <guid isPermaLink="false">ai-tech-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 13:06:13 +0000</pubDate>
+      <description>추론 과정을 자신만의 인공 언어로 숨기려 한 클로드의 기이한 거동과 이를 해독한 언어학자의 이야기부터, Rust로 180배 빨라진 Romacs와 AI 옵저버빌리티 모델까지 최신 AI 개발 씬을 깊이 파헤칩니다. 아울러 오픈웨이트 AI를 옥죄는 미국 규제 움직임과 엔비디아의 클라우드 소유권 전략, AI 시대 코드 리뷰의 본질적 가치와 커뮤니티의 흥미로운 화제들을 정리합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-11/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 및 오늘의 테크 헤드라인
+02:10 2. 클로드의 은닉 언어부터 러스트로 부활한 Emacs까지
+06:10 3. AI 시대의 규제 폭풍과 코드 리뷰의 종말
+09:44 4. 오픈소스 AI 해커와 에반게리온 UI, 그리고 다시 쓰는 넷북의 추억
+14:23 5. 퀵 라운드업 &amp; 클로징
+
+참고 기사:
+- Gemini Transcribe 1 (Hacker News): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- New Danish social network Theta reaches 86k users in two days (Hacker News): https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/
+- Grafana introduces open-weight models for Observability (Hacker News): https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/
+- Evangelion UI (Hacker News): https://www.ff.bio/ui/evangelion
+- Claude가 지어낸 언어로 사고 과정을 숨기려 함, 언어학자가 이를 해독 (GeekNews): https://news.hada.io/topic?id=38803&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원 (GeekNews): https://news.hada.io/topic?id=38801&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Qwen-SVG (Hacker News): https://github.com/QwenLM/Qwen-SVG
+- Two House bills target open-weight AI with KYC checks and weight-release bans (Hacker News): https://twitter.com/superalesha/status/2130956967006908910
+- The vulnerability flood is 40 years of technical debt [pdf] (Hacker News): https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf
+- AlphaFold Kinome: Mapping the internal wiring of the cell (Hacker News): https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- 당신의 아들은 오픈소스 AI 해커인가요? (GeekNews): https://news.hada.io/topic?id=38800&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가 (GeekNews): https://news.hada.io/topic?id=38804&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스) (GeekNews): https://news.hada.io/topic?id=38799&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 넷북을 다시 만들어 주세요 (GeekNews): https://news.hada.io/topic?id=38785&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Critical Windows vulnerability is under mass exploitation by a hacker free-for-all (Ars Technica): https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
+- Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling (The Verge): https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</description>
+      <itunes:summary>추론 과정을 자신만의 인공 언어로 숨기려 한 클로드의 기이한 거동과 이를 해독한 언어학자의 이야기부터, Rust로 180배 빨라진 Romacs와 AI 옵저버빌리티 모델까지 최신 AI 개발 씬을 깊이 파헤칩니다. 아울러 오픈웨이트 AI를 옥죄는 미국 규제 움직임과 엔비디아의 클라우드 소유권 전략, AI 시대 코드 리뷰의 본질적 가치와 커뮤니티의 흥미로운 화제들을 정리합니다.</itunes:summary>
+      <itunes:duration>1065</itunes:duration>
+      <content:encoded>&lt;p&gt;추론 과정을 자신만의 인공 언어로 숨기려 한 클로드의 기이한 거동과 이를 해독한 언어학자의 이야기부터, Rust로 180배 빨라진 Romacs와 AI 옵저버빌리티 모델까지 최신 AI 개발 씬을 깊이 파헤칩니다. 아울러 오픈웨이트 AI를 옥죄는 미국 규제 움직임과 엔비디아의 클라우드 소유권 전략, AI 시대 코드 리뷰의 본질적 가치와 커뮤니티의 흥미로운 화제들을 정리합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-11/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-11/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 및 오늘의 테크 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;02:10&lt;/code&gt; &lt;strong&gt;2. 클로드의 은닉 언어부터 러스트로 부활한 Emacs까지&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;06:10&lt;/code&gt; &lt;strong&gt;3. AI 시대의 규제 폭풍과 코드 리뷰의 종말&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;09:44&lt;/code&gt; &lt;strong&gt;4. 오픈소스 AI 해커와 에반게리온 UI, 그리고 다시 쓰는 넷북의 추억&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:23&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"&gt;Gemini Transcribe 1&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/"&gt;New Danish social network Theta reaches 86k users in two days&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"&gt;Grafana introduces open-weight models for Observability&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.ff.bio/ui/evangelion"&gt;Evangelion UI&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38803&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Claude가 지어낸 언어로 사고 과정을 숨기려 함, 언어학자가 이를 해독&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38801&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/QwenLM/Qwen-SVG"&gt;Qwen-SVG&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://twitter.com/superalesha/status/2130956967006908910"&gt;Two House bills target open-weight AI with KYC checks and weight-release bans&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"&gt;The vulnerability flood is 40 years of technical debt [pdf]&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"&gt;AlphaFold Kinome: Mapping the internal wiring of the cell&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38800&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;당신의 아들은 오픈소스 AI 해커인가요?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38804&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38799&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스)&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38785&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;넷북을 다시 만들어 주세요&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"&gt;Critical Windows vulnerability is under mass exploitation by a hacker free-for-all&lt;/a&gt; (Ars Technica)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"&gt;Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-11/ai-tech-2026-12-11.mp3" length="17080158" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-11/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-11] Android 18 Beta 1 공개와 컴포즈 상태 최적화 기법</title>
+      <guid isPermaLink="false">android-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 08:41:33 +0000</pubDate>
+      <description>예상보다 빠르게 공개된 Android 18 Beta 1의 핵심 변경점과 대응 전략을 살펴봅니다. Jetpack Compose 성능을 극대화하는 상태 계산 팁과 Media3 실시간 번역 자막 파이프라인 구현 노하우를 함께 정리합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인
+01:27 2. 코어 안드로이드·코틀린·컴포즈 딥다이브
+08:32 3. Android XR 스마트 안경과 코틀린 카프카 이벤트 파이프라인
+15:00 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Live Translated Captions on Mobile Video (ProAndroidDev): https://proandroiddev.com/live-translated-captions-on-mobile-video-73adcc6e0111?source=rss----c72404660798---4
+- Show GN: FloatWeb+ – 웹사이트를 떠 있는 창으로 (항상 위·반투명·클릭 통과, Windows/Android) (GeekNews): https://news.hada.io/topic?id=38784&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Start building audio experiences for intelligent eyewear today (Android Developers Blog): https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today
+- Show GN: 수영단 - 레벨테스트로 시작 위치를 정해 주는 수능 영단어 앱 (GeekNews): https://news.hada.io/topic?id=38790&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Messaging in Microservices: A Beginner’s Guide to Apache Kafka (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/
+- Android 18 Beta 1 Is Here: What’s Actually New (ProAndroidDev): https://proandroiddev.com/android-18-beta-1-is-here-whats-actually-new-e51412b2d173?source=rss----c72404660798---4
+- Skip the Cache: When computedStateOf Beats derivedStateOf in Compose (ProAndroidDev): https://proandroiddev.com/skip-the-cache-when-computedstateof-beats-derivedstateof-in-compose-699df7098af5?source=rss----c72404660798---4</description>
+      <itunes:summary>예상보다 빠르게 공개된 Android 18 Beta 1의 핵심 변경점과 대응 전략을 살펴봅니다. Jetpack Compose 성능을 극대화하는 상태 계산 팁과 Media3 실시간 번역 자막 파이프라인 구현 노하우를 함께 정리합니다.</itunes:summary>
+      <itunes:duration>1029</itunes:duration>
+      <content:encoded>&lt;p&gt;예상보다 빠르게 공개된 Android 18 Beta 1의 핵심 변경점과 대응 전략을 살펴봅니다. Jetpack Compose 성능을 극대화하는 상태 계산 팁과 Media3 실시간 번역 자막 파이프라인 구현 노하우를 함께 정리합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:27&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드·코틀린·컴포즈 딥다이브&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:32&lt;/code&gt; &lt;strong&gt;3. Android XR 스마트 안경과 코틀린 카프카 이벤트 파이프라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;15:00&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/live-translated-captions-on-mobile-video-73adcc6e0111?source=rss----c72404660798---4"&gt;Live Translated Captions on Mobile Video&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38784&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: FloatWeb+ – 웹사이트를 떠 있는 창으로 (항상 위·반투명·클릭 통과, Windows/Android)&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today"&gt;Start building audio experiences for intelligent eyewear today&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38790&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: 수영단 - 레벨테스트로 시작 위치를 정해 주는 수능 영단어 앱&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/"&gt;Messaging in Microservices: A Beginner’s Guide to Apache Kafka&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/android-18-beta-1-is-here-whats-actually-new-e51412b2d173?source=rss----c72404660798---4"&gt;Android 18 Beta 1 Is Here: What’s Actually New&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/skip-the-cache-when-computedstateof-beats-derivedstateof-in-compose-699df7098af5?source=rss----c72404660798---4"&gt;Skip the Cache: When computedStateOf Beats derivedStateOf in Compose&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-11/android-2026-12-11.mp3" length="16500498" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-11/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-10] AI 에이전트의 아이폰 제어부터 오픈소스 Rust UI 프레임워크와 인프라 보안 이슈까지</title>
+      <guid isPermaLink="false">ai-tech-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:13:35 +0000</pubDate>
+      <description>오늘의 테크 데일리 딥다이브에서는 AI 에이전트의 실제 기기 조작 MCP 서버부터 오픈소스 고성능 UI 프레임워크 GPUI의 독립, 그리고 빅테크 인프라와 보안 트렌드까지 깊이 있게 짚어봅니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-10/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 오늘의 테크 헤드라인
+02:07 2. 화면을 장악하는 AI 에이전트와 인프라의 현실
+14:19 3. 소프트웨어 엔지니어링 &amp; 빅테크 트렌드
+21:11 4. AI 글쓰기의 허점, 토렌트 저작권 소송, 그리고 NSA의 암호 경고
+26:08 5. 퀵 라운드업 및 클로징
+
+참고 기사:
+- Backblaze customer found a tracking pixel that sent user file names to LinkedIn (Hacker News): https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- mirroir-mcp - AI 에이전트가 내 아이폰을 조작하는 MCP 서버 (GeekNews): https://news.hada.io/topic?id=38708&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Ask HN: What are the best resources/examples for writing well? (Hacker News): https://news.ycombinator.com/item?id=50820868
+- Olo - BeOS의 정신을 이어받은 Linux 데스크톱 환경 (GeekNews): https://news.hada.io/topic?id=38700&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여 (GeekNews): https://news.hada.io/topic?id=38696&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say (Hacker News): https://twitter.com/i/trending/2130681329087906197
+- Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커 (GeekNews): https://news.hada.io/topic?id=38720&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 인터넷에는 새 자물쇠가 필요하다. NSA에 선택을 맡기지 말자 (GeekNews): https://news.hada.io/topic?id=38692&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- After Oakland installed classroom air purifiers, kids missed less school (Hacker News): https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+- Meta's Universal Brain Model: one encoder for five brain devices, 113k hours (Hacker News): https://github.com/facebookresearch/universal-brain
+- LibreOffice downloads and donations surge as Europe grows wary of US tech (Hacker News): https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394
+- Solitaire shows ads on Windows 11, charges $19.99 a year to remove them (Hacker News): https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+- HashiCorp has identified unauthorized access to HCP Terraform (Hacker News): https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+- Kodak Revives Microfilm for Long-Term Records Preservation (Hacker News): https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+- GPUI, 독립 저장소로 분리 (GeekNews): https://news.hada.io/topic?id=38715&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- AI는 물과 전기를 얼마나 사용할까? (GeekNews): https://news.hada.io/topic?id=38712&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과 (GeekNews): https://news.hada.io/topic?id=38706&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- .NET Framework flaw lets unauthenticated attackers run code (Hacker News): https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</description>
+      <itunes:summary>오늘의 테크 데일리 딥다이브에서는 AI 에이전트의 실제 기기 조작 MCP 서버부터 오픈소스 고성능 UI 프레임워크 GPUI의 독립, 그리고 빅테크 인프라와 보안 트렌드까지 깊이 있게 짚어봅니다.</itunes:summary>
+      <itunes:duration>1727</itunes:duration>
+      <content:encoded>&lt;p&gt;오늘의 테크 데일리 딥다이브에서는 AI 에이전트의 실제 기기 조작 MCP 서버부터 오픈소스 고성능 UI 프레임워크 GPUI의 독립, 그리고 빅테크 인프라와 보안 트렌드까지 깊이 있게 짚어봅니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-10/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-10/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 오늘의 테크 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;02:07&lt;/code&gt; &lt;strong&gt;2. 화면을 장악하는 AI 에이전트와 인프라의 현실&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:19&lt;/code&gt; &lt;strong&gt;3. 소프트웨어 엔지니어링 &amp;amp; 빅테크 트렌드&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;21:11&lt;/code&gt; &lt;strong&gt;4. AI 글쓰기의 허점, 토렌트 저작권 소송, 그리고 NSA의 암호 경고&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;26:08&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 및 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"&gt;Backblaze customer found a tracking pixel that sent user file names to LinkedIn&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38708&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;mirroir-mcp - AI 에이전트가 내 아이폰을 조작하는 MCP 서버&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50820868"&gt;Ask HN: What are the best resources/examples for writing well?&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38700&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Olo - BeOS의 정신을 이어받은 Linux 데스크톱 환경&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38696&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://twitter.com/i/trending/2130681329087906197"&gt;Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38720&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38692&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;인터넷에는 새 자물쇠가 필요하다. NSA에 선택을 맡기지 말자&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"&gt;After Oakland installed classroom air purifiers, kids missed less school&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/facebookresearch/universal-brain"&gt;Meta&amp;#x27;s Universal Brain Model: one encoder for five brain devices, 113k hours&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"&gt;LibreOffice downloads and donations surge as Europe grows wary of US tech&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"&gt;Solitaire shows ads on Windows 11, charges $19.99 a year to remove them&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"&gt;HashiCorp has identified unauthorized access to HCP Terraform&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"&gt;Kodak Revives Microfilm for Long-Term Records Preservation&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38715&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;GPUI, 독립 저장소로 분리&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38712&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AI는 물과 전기를 얼마나 사용할까?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38706&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"&gt;.NET Framework flaw lets unauthenticated attackers run code&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-10/ai-tech-2026-12-10.mp3" length="27678696" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-10/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-10] 안드로이드 데일리 브리프: Compose First 전환과 온디바이스 AI, 그리고 멀티플랫폼의 최전선</title>
+      <guid isPermaLink="false">android-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:01:42 +0000</pubDate>
+      <description>이번 에피소드에서는 안드로이드 UI의 완전한 Compose First 전환 소식과 대형 프로젝트 빌드 최적화 가이드, 그리고 새롭게 공개된 ML Kit Decisions API와 KMP Swift Export 베타 소식을 깊이 있게 다룹니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인
+01:48 2. 코어 안드로이드·코틀린·컴포즈 딥다이브
+08:38 3. 생태계·툴링·온디바이스 AI &amp; 커뮤니티 반응
+14:55 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Migrate your Views UI to Jetpack Compose with Android Studio (Android Developers Blog): https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose
+- Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API (Android Developers Blog): https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api
+- Opinionated Build Guidance for Large Projects (Android Developers Blog): https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects
+- 메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 한국 출시 (GeekNews): https://news.hada.io/topic?id=38710&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- SwiftCrossUI - SwiftUI 스타일로 여러 플랫폼의 네이티브 앱을 만드는 Swift 프레임워크 (GeekNews): https://news.hada.io/topic?id=38698&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/</description>
+      <itunes:summary>이번 에피소드에서는 안드로이드 UI의 완전한 Compose First 전환 소식과 대형 프로젝트 빌드 최적화 가이드, 그리고 새롭게 공개된 ML Kit Decisions API와 KMP Swift Export 베타 소식을 깊이 있게 다룹니다.</itunes:summary>
+      <itunes:duration>1016</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 안드로이드 UI의 완전한 Compose First 전환 소식과 대형 프로젝트 빌드 최적화 가이드, 그리고 새롭게 공개된 ML Kit Decisions API와 KMP Swift Export 베타 소식을 깊이 있게 다룹니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:48&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드·코틀린·컴포즈 딥다이브&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:38&lt;/code&gt; &lt;strong&gt;3. 생태계·툴링·온디바이스 AI &amp;amp; 커뮤니티 반응&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:55&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose"&gt;Migrate your Views UI to Jetpack Compose with Android Studio&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api"&gt;Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects"&gt;Opinionated Build Guidance for Large Projects&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38710&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 한국 출시&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38698&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;SwiftCrossUI - SwiftUI 스타일로 여러 플랫폼의 네이티브 앱을 만드는 Swift 프레임워크&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/"&gt;Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-10/android-2026-12-10.mp3" length="16286762" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-10/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-09] 에이전트가 주도하는 코딩 생태계와 AI 보안 규제의 딜레마</title>
+      <guid isPermaLink="false">ai-tech-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 02:57:15 +0000</pubDate>
+      <description>Copilot Fusion과 OpenRouter 통계로 살펴본 에이전트 중심의 소프트웨어 개발 패러다임 변화를 짚어봅니다. 동시에 AI 취약점 탐지와 암호학 연구 제한을 둘러싼 빅테크의 규제 논쟁, 그리고 격변의 시대를 살아가는 개발자들의 번아웃과 회고를 깊이 있게 다룹니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-09/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 오늘의 테크 헤드라인
+01:59 2. AI 모델·에이전트·개발자 도구 심층 분석
+12:36 3. 소프트웨어 엔지니어링 &amp; 빅테크 트렌드
+21:47 4. GeekNews &amp; Hacker News 커뮤니티 화제와 댓글 인사이트
+28:23 5. 시큐리티 이슈와 오픈소스의 대전환
+
+참고 기사:
+- Ask HN: I'm burned out (Hacker News): https://news.ycombinator.com/item?id=50808749
+- Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트 (GeekNews): https://news.hada.io/topic?id=38623&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- On Donald Knuth’s lecture “Claude and The Art of Computer Programming” (Hacker News): https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+- OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황 (GeekNews): https://news.hada.io/topic?id=38624&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Tell HN: Ten years ago I asked HN for help (Hacker News): https://news.ycombinator.com/item?id=50805617
+- Security Update Regarding HashiCorp CI Systems (Hacker News): https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+- OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개 (GeekNews): https://news.hada.io/topic?id=38645&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다 (GeekNews): https://news.hada.io/topic?id=38642&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Vega - 영상으로 3D 공간을 재구성하고 카메라 위치를 찾는 물리 AI 기반 모델 (GeekNews): https://news.hada.io/topic?id=38625&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Record number of downloads and donations for LibreOffice (Hacker News): https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/
+- Finding a zero-day RCE in Zoom's custom video codec (Hacker News): https://mrbruh.com/zoom/
+- OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개 (GeekNews): https://news.hada.io/topic?id=38633&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 로컬 LLM으로 개발할 시대가 왔나? (GeekNews): https://news.hada.io/topic?id=38628&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Microsoft president says AI models converse using "language" humans don't understand (Ars Technica): https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/</description>
+      <itunes:summary>Copilot Fusion과 OpenRouter 통계로 살펴본 에이전트 중심의 소프트웨어 개발 패러다임 변화를 짚어봅니다. 동시에 AI 취약점 탐지와 암호학 연구 제한을 둘러싼 빅테크의 규제 논쟁, 그리고 격변의 시대를 살아가는 개발자들의 번아웃과 회고를 깊이 있게 다룹니다.</itunes:summary>
+      <itunes:duration>1834</itunes:duration>
+      <content:encoded>&lt;p&gt;Copilot Fusion과 OpenRouter 통계로 살펴본 에이전트 중심의 소프트웨어 개발 패러다임 변화를 짚어봅니다. 동시에 AI 취약점 탐지와 암호학 연구 제한을 둘러싼 빅테크의 규제 논쟁, 그리고 격변의 시대를 살아가는 개발자들의 번아웃과 회고를 깊이 있게 다룹니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-09/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-09/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 오늘의 테크 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:59&lt;/code&gt; &lt;strong&gt;2. AI 모델·에이전트·개발자 도구 심층 분석&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;12:36&lt;/code&gt; &lt;strong&gt;3. 소프트웨어 엔지니어링 &amp;amp; 빅테크 트렌드&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;21:47&lt;/code&gt; &lt;strong&gt;4. GeekNews &amp;amp; Hacker News 커뮤니티 화제와 댓글 인사이트&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;28:23&lt;/code&gt; &lt;strong&gt;5. 시큐리티 이슈와 오픈소스의 대전환&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50808749"&gt;Ask HN: I&amp;#x27;m burned out&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38623&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"&gt;On Donald Knuth’s lecture “Claude and The Art of Computer Programming”&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38624&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50805617"&gt;Tell HN: Ten years ago I asked HN for help&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"&gt;Security Update Regarding HashiCorp CI Systems&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38645&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38642&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38625&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Vega - 영상으로 3D 공간을 재구성하고 카메라 위치를 찾는 물리 AI 기반 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/"&gt;Record number of downloads and donations for LibreOffice&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://mrbruh.com/zoom/"&gt;Finding a zero-day RCE in Zoom&amp;#x27;s custom video codec&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38633&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38628&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;로컬 LLM으로 개발할 시대가 왔나?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"&gt;Microsoft president says AI models converse using &amp;quot;language&amp;quot; humans don&amp;#x27;t understand&lt;/a&gt; (Ars Technica)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-09/ai-tech-2026-12-09.mp3" length="29385315" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-09/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-08] [AI &amp; Tech 데일리 딥다이브] AI 시대의 역설: 스킬의 무용론부터 21년묵은 리눅스 커널 취약점, 그리고 수학과 정수론의 거대한 도약까지</title>
+      <guid isPermaLink="false">ai-tech-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:56:23 +0000</pubDate>
+      <description>오늘의 테크 및 개발자 커뮤니티에서는 AI 시대 속 '스킬'의 본질에 대한 깊은 성찰과 함께, 리눅스 커널 및 주요 오픈소스의 보안 이슈, 그리고 AI와 인간이 함께 이뤄낸 수학적/문화적 성과들이 뜨거운 화두로 떠올랐습니다. 현업 개발자들이 주목해야 할 핵심 뉴스들을 다각도로 심층 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-08/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 오늘의 테크 헤드라인
+02:31 2. AI 활용 능력 논란부터 오픈웨이트 음성 모델과 영상 프롬프트까지
+06:30 3. 리눅스 커널 보안 이슈와 라스베이거스 뷔페의 역설
+11:57 4. AI 시대의 개발자 생존 전략과 디지털 공해
+16:57 5. 퀵 라운드업 &amp; 클로징
+
+참고 기사:
+- Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally' (Hacker News): https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+- Ask HN: Is AI "Skill" Irrelevant? (Hacker News): https://news.ycombinator.com/item?id=50796504
+- 문화의 획일화, AI 시대로 접어들다 (GeekNews): https://news.hada.io/topic?id=38572&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Ask HN: Is learning a waste of time? (Hacker News): https://news.ycombinator.com/item?id=50797973
+- They are vibecoding in the field (Hacker News): https://fig.blue/posts/they-are-vibecoding-in-the-field/
+- Longitudinal simulations for evaluating AI health agents (GeekNews): https://news.hada.io/topic?id=38588&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Materia-UI: A Final Fantasy VII UI component library (Hacker News): https://www.materia-ui.com/
+- Ask HN: AI "활용 능력"은 별 의미가 없을까요? (GeekNews): https://news.hada.io/topic?id=38581&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Sans AI는 AI가 읽는 데 문제없지만, 나는 전혀 읽을 수 없다 (GeekNews): https://news.hada.io/topic?id=38568&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Unprivileged users can hijack TCP ports on Linux kernels since 4.11 (Hacker News): https://www.openwall.com/lists/oss-security/2026/12/07/3
+- Ask HN: Were you notified by DoorDash about its 274M-account data breach? (Hacker News): https://news.ycombinator.com/item?id=50795410
+- P-256, Workhorse Elliptic Curve, Dies at 29 (Hacker News): https://www.int08h.com/post/p-256-obituary/
+- Cohere Transcribe 2: Open-Weight Speech Recognition (Hacker News): https://cohere.com/blog/transcribe-2
+- Tesla and SpaceX end talks over merger (Hacker News): https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2
+- Show HN: I found a dead Microsoft URL on a $3 shirt and registered it (Hacker News): https://defyallchallenges.com/
+- Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장 (GeekNews): https://news.hada.io/topic?id=38589&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브 (GeekNews): https://news.hada.io/topic?id=38580&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 라스베이거스 뷔페의 역설 - 좋은 기능을 모아도 좋은 제품이 되지 않는 이유 (GeekNews): https://news.hada.io/topic?id=38569&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Bento - 소프트웨어를 분해하며 배우는 앱 (GeekNews): https://news.hada.io/topic?id=38567&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets (Hacker News): https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+- Little Snitch 7 is available (Hacker News): https://www.obdev.at/products/littlesnitch/index.html
+- Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures (Hacker News): https://twitter.com/__alpoge__/status/2130080183470411888
+- Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱 (GeekNews): https://news.hada.io/topic?id=38592&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구 (GeekNews): https://news.hada.io/topic?id=38587&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함 (GeekNews): https://news.hada.io/topic?id=38585&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</description>
+      <itunes:summary>오늘의 테크 및 개발자 커뮤니티에서는 AI 시대 속 '스킬'의 본질에 대한 깊은 성찰과 함께, 리눅스 커널 및 주요 오픈소스의 보안 이슈, 그리고 AI와 인간이 함께 이뤄낸 수학적/문화적 성과들이 뜨거운 화두로 떠올랐습니다. 현업 개발자들이 주목해야 할 핵심 뉴스들을 다각도로 심층 분석합니다.</itunes:summary>
+      <itunes:duration>1183</itunes:duration>
+      <content:encoded>&lt;p&gt;오늘의 테크 및 개발자 커뮤니티에서는 AI 시대 속 &amp;#x27;스킬&amp;#x27;의 본질에 대한 깊은 성찰과 함께, 리눅스 커널 및 주요 오픈소스의 보안 이슈, 그리고 AI와 인간이 함께 이뤄낸 수학적/문화적 성과들이 뜨거운 화두로 떠올랐습니다. 현업 개발자들이 주목해야 할 핵심 뉴스들을 다각도로 심층 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-08/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-08/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 오늘의 테크 헤드라인&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;02:31&lt;/code&gt; &lt;strong&gt;2. AI 활용 능력 논란부터 오픈웨이트 음성 모델과 영상 프롬프트까지&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;06:30&lt;/code&gt; &lt;strong&gt;3. 리눅스 커널 보안 이슈와 라스베이거스 뷔페의 역설&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;11:57&lt;/code&gt; &lt;strong&gt;4. AI 시대의 개발자 생존 전략과 디지털 공해&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;16:57&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"&gt;Allstate CEO: widespread tech outage was &amp;#x27;necessary&amp;#x27; and done &amp;#x27;intentionally&amp;#x27;&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50796504"&gt;Ask HN: Is AI &amp;quot;Skill&amp;quot; Irrelevant?&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38572&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;문화의 획일화, AI 시대로 접어들다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50797973"&gt;Ask HN: Is learning a waste of time?&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/"&gt;They are vibecoding in the field&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38588&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Longitudinal simulations for evaluating AI health agents&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.materia-ui.com/"&gt;Materia-UI: A Final Fantasy VII UI component library&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38581&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Ask HN: AI &amp;quot;활용 능력&amp;quot;은 별 의미가 없을까요?&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38568&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Sans AI는 AI가 읽는 데 문제없지만, 나는 전혀 읽을 수 없다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/07/3"&gt;Unprivileged users can hijack TCP ports on Linux kernels since 4.11&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50795410"&gt;Ask HN: Were you notified by DoorDash about its 274M-account data breach?&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.int08h.com/post/p-256-obituary/"&gt;P-256, Workhorse Elliptic Curve, Dies at 29&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://cohere.com/blog/transcribe-2"&gt;Cohere Transcribe 2: Open-Weight Speech Recognition&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"&gt;Tesla and SpaceX end talks over merger&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://defyallchallenges.com/"&gt;Show HN: I found a dead Microsoft URL on a $3 shirt and registered it&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38589&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38580&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38569&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;라스베이거스 뷔페의 역설 - 좋은 기능을 모아도 좋은 제품이 되지 않는 이유&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38567&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Bento - 소프트웨어를 분해하며 배우는 앱&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"&gt;21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.obdev.at/products/littlesnitch/index.html"&gt;Little Snitch 7 is available&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://twitter.com/__alpoge__/status/2130080183470411888"&gt;Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38592&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38587&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38585&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-08/ai-tech-2026-12-08.mp3" length="18957801" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-08/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-08] 안드로이드 팟캐스트: 컴포즈 디자인 시스템, AI 디버깅 혁신과 ProfilingManager 성능 최적화</title>
+      <guid isPermaLink="false">android-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:46:20 +0000</pubDate>
+      <description>이번 에피소드에서는 Compose Multiplatform을 활용한 일관된 디자인 시스템 구축, ProfilingManager를 통한 ANR 및 메모리 절감 사례, 그리고 안드로이드 스튜디오의 AI 디버깅 플러그인과 웹어셈블리 기반 안드로이드 17 구동 소식까지 안드로이드 개발자의 필수 최신 트렌드를 심층 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. Kindle Author Notes와 모바일 UX 트레이드오프
+01:28 2. Compose Multiplatform 디자인 시스템과 ProfilingManager 실무 적용
+06:23 3. AI 네트워크 툴링과 웹어셈블리 안드로이드
+09:49 4. 에피소드 마무리 및 아웃트로
+
+참고 기사:
+- You Need a Design System: Consistent UIs with Compose Multiplatform (ProAndroidDev): https://proandroiddev.com/you-need-a-design-system-consistent-uis-with-compose-multiplatform-851995cdcfd6?source=rss----c72404660798---4
+- Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel) (Hacker News): https://wasmdroid.dev/
+- Your AI Was Debugging Blind. Until Now. (ProAndroidDev): https://proandroiddev.com/your-ai-was-debugging-blind-until-now-04fbf939fea2?source=rss----c72404660798---4
+- How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager (Android Developers Blog): https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager
+- Kindle books are getting author commentaries (The Verge): https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries</description>
+      <itunes:summary>이번 에피소드에서는 Compose Multiplatform을 활용한 일관된 디자인 시스템 구축, ProfilingManager를 통한 ANR 및 메모리 절감 사례, 그리고 안드로이드 스튜디오의 AI 디버깅 플러그인과 웹어셈블리 기반 안드로이드 17 구동 소식까지 안드로이드 개발자의 필수 최신 트렌드를 심층 분석합니다.</itunes:summary>
+      <itunes:duration>689</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 Compose Multiplatform을 활용한 일관된 디자인 시스템 구축, ProfilingManager를 통한 ANR 및 메모리 절감 사례, 그리고 안드로이드 스튜디오의 AI 디버깅 플러그인과 웹어셈블리 기반 안드로이드 17 구동 소식까지 안드로이드 개발자의 필수 최신 트렌드를 심층 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. Kindle Author Notes와 모바일 UX 트레이드오프&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:28&lt;/code&gt; &lt;strong&gt;2. Compose Multiplatform 디자인 시스템과 ProfilingManager 실무 적용&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;06:23&lt;/code&gt; &lt;strong&gt;3. AI 네트워크 툴링과 웹어셈블리 안드로이드&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;09:49&lt;/code&gt; &lt;strong&gt;4. 에피소드 마무리 및 아웃트로&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/you-need-a-design-system-consistent-uis-with-compose-multiplatform-851995cdcfd6?source=rss----c72404660798---4"&gt;You Need a Design System: Consistent UIs with Compose Multiplatform&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://wasmdroid.dev/"&gt;Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/your-ai-was-debugging-blind-until-now-04fbf939fea2?source=rss----c72404660798---4"&gt;Your AI Was Debugging Blind. Until Now.&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager"&gt;How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries"&gt;Kindle books are getting author commentaries&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-08/android-2026-12-08.mp3" length="11060485" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-07] [AI·테크 데일리 딥다이브] 에이전트 경제와 로컬 자격 증명 데몬, 그리고 수학 연구 보조 LLM의 최전선</title>
+      <guid isPermaLink="false">ai-tech-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 01:58:23 +0000</pubDate>
+      <description>오늘의 테크 뉴스에서는 오픈소스 수학 연구 보조 모델과 LLM UI 사용성 문제, AWS의 로컬 자격 증명 데몬 및 AI 에이전트 생태계의 변화를 심층적으로 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-07/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 로컬 AI와 음성 인식의 대변화
+01:37 2. 에이전트 실무의 이면: 파일시스템 MCP부터 씁쓸한 메모리 교훈까지
+06:13 3. AWS 자격 증명 데몬부터 B2A 경제, 서버리스 Postgres Peat까지
+10:05 4. LLM UI Slop, Silent Overrides, and Post-Quantum SSH
+13:48 5. 퀵 라운드업 &amp; 클로징
+
+참고 기사:
+- Making open-source models reliable research assistants for mathematicians (Hacker News): https://hy.tencent.ai/research/hymath?langVersion=en
+- LLM UI smells and how to avoid them (Hacker News): https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+- [AI 코딩] 안티그래비티 오류 7가지, 로그인 안됨과 권한 거부 해결 (GeekNews): https://news.hada.io/topic?id=38498&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- OpenAI mcpfs: MCP 파일시스템 도구 (GeekNews): https://news.hada.io/topic?id=38495&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Local models are good enough now (Hacker News): https://www.potluria.com/blog/local-models-are-good-enough-now
+- The bitter lesson for agent memory (Hacker News): https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+- OpenAI's CFO reveals "$3B ad run rate" was annualized off one day (Hacker News): https://twitter.com/ns123abc/status/2128911006709457268
+- AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개 (GeekNews): https://news.hada.io/topic?id=38502&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Claude, Apple Watch에서 이용 가능 (GeekNews): https://news.hada.io/topic?id=38497&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 (Hacker News): https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
+- MAI Transcribe 2.5: The new frontier of speech recognition (Hacker News): https://microsoft.ai/news/mai-transcribe-2-5/
+- Intel confirms Hyper-Threading flaw in several CPUs (Hacker News): https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
+- B2A 경제에 오신 것을 환영합니다: 에이전트는 어떻게 구매하는가 (GeekNews): https://news.hada.io/topic?id=38501&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Mt. Gox still hasn't finished paying creditors, 12 years on (Hacker News): https://blog.everstrike.io/mt-gox-repayment-timeline/
+- AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화 (GeekNews): https://news.hada.io/topic?id=38486&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Apple could build an App Store for AI agents (The Verge): https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+- Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts (Hacker News): https://twitter.com/rohanpaul_ai/status/2128994665320079536
+- Peat - Kubernetes에서 직접 운영하는 서버리스 Postgres, Neon 포크 (GeekNews): https://news.hada.io/topic?id=38499&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</description>
+      <itunes:summary>오늘의 테크 뉴스에서는 오픈소스 수학 연구 보조 모델과 LLM UI 사용성 문제, AWS의 로컬 자격 증명 데몬 및 AI 에이전트 생태계의 변화를 심층적으로 분석합니다.</itunes:summary>
+      <itunes:duration>996</itunes:duration>
+      <content:encoded>&lt;p&gt;오늘의 테크 뉴스에서는 오픈소스 수학 연구 보조 모델과 LLM UI 사용성 문제, AWS의 로컬 자격 증명 데몬 및 AI 에이전트 생태계의 변화를 심층적으로 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-07/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-07/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 로컬 AI와 음성 인식의 대변화&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:37&lt;/code&gt; &lt;strong&gt;2. 에이전트 실무의 이면: 파일시스템 MCP부터 씁쓸한 메모리 교훈까지&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;06:13&lt;/code&gt; &lt;strong&gt;3. AWS 자격 증명 데몬부터 B2A 경제, 서버리스 Postgres Peat까지&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;10:05&lt;/code&gt; &lt;strong&gt;4. LLM UI Slop, Silent Overrides, and Post-Quantum SSH&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;13:48&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://hy.tencent.ai/research/hymath?langVersion=en"&gt;Making open-source models reliable research assistants for mathematicians&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"&gt;LLM UI smells and how to avoid them&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38498&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;[AI 코딩] 안티그래비티 오류 7가지, 로그인 안됨과 권한 거부 해결&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38495&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;OpenAI mcpfs: MCP 파일시스템 도구&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.potluria.com/blog/local-models-are-good-enough-now"&gt;Local models are good enough now&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"&gt;The bitter lesson for agent memory&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://twitter.com/ns123abc/status/2128911006709457268"&gt;OpenAI&amp;#x27;s CFO reveals &amp;quot;$3B ad run rate&amp;quot; was annualized off one day&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38502&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38497&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Claude, Apple Watch에서 이용 가능&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"&gt;OpenSSH adds support for composite ML-DSA 87 / ECDSA p384&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://microsoft.ai/news/mai-transcribe-2-5/"&gt;MAI Transcribe 2.5: The new frontier of speech recognition&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"&gt;Intel confirms Hyper-Threading flaw in several CPUs&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38501&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;B2A 경제에 오신 것을 환영합니다: 에이전트는 어떻게 구매하는가&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.everstrike.io/mt-gox-repayment-timeline/"&gt;Mt. Gox still hasn&amp;#x27;t finished paying creditors, 12 years on&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38486&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"&gt;Apple could build an App Store for AI agents&lt;/a&gt; (The Verge)&lt;/li&gt;&lt;li&gt;&lt;a href="https://twitter.com/rohanpaul_ai/status/2128994665320079536"&gt;Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38499&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Peat - Kubernetes에서 직접 운영하는 서버리스 Postgres, Neon 포크&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-07/ai-tech-2026-12-07.mp3" length="15973753" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-07/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-07] 안드로이드 17 QPR2 AOSP 공개부터 툴링 보안, Spring AI Agent까지 핵심 업데이트 총정리</title>
+      <guid isPermaLink="false">android-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 01:50:15 +0000</pubDate>
+      <description>이번 에피소드에서는 최신 안드로이드 플랫폼 변화와 AOSP 소식, 코틀린 생태계 보안 다이제스트, 그리고 제트브레인과 스프링의 협업으로 탄생한 Spring AI Agent 소식을 깊이 있게 살펴봅니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. Android 17 QPR2 AOSP 공개와 App Memory Budgets
+01:24 2. 안드로이드 코어 심화: Vulkan, 보안 패치, 그리고 컴포즈 테스트 팁
+05:55 3. Koog와 Spring AI Agent의 결합 그리고 코틀린 라운드업
+09:47 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Android 17 QPR2 is live in AOSP (Android Developers Blog): https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp
+- Vulkan: The Essential Standard for High-Performance Android Gaming (Android Developers Blog): https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming
+- Kotlin Ecosystem Security Digest #1 (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/
+- Four ways an Android library release breaks the apps that use it (ProAndroidDev): https://proandroiddev.com/four-ways-an-android-library-release-breaks-the-apps-that-use-it-ea3942a058dd?source=rss----c72404660798---4
+- Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/
+- What Spring AI Agent Means for Koog Users (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/
+- Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/
+- Test Internal state in Compose Screenshot validation using CompositionLocal (ProAndroidDev): https://proandroiddev.com/test-internal-state-in-compose-screenshot-validation-using-compositionlocal-f085146785e1?source=rss----c72404660798---4</description>
+      <itunes:summary>이번 에피소드에서는 최신 안드로이드 플랫폼 변화와 AOSP 소식, 코틀린 생태계 보안 다이제스트, 그리고 제트브레인과 스프링의 협업으로 탄생한 Spring AI Agent 소식을 깊이 있게 살펴봅니다.</itunes:summary>
+      <itunes:duration>700</itunes:duration>
+      <content:encoded>&lt;p&gt;이번 에피소드에서는 최신 안드로이드 플랫폼 변화와 AOSP 소식, 코틀린 생태계 보안 다이제스트, 그리고 제트브레인과 스프링의 협업으로 탄생한 Spring AI Agent 소식을 깊이 있게 살펴봅니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. Android 17 QPR2 AOSP 공개와 App Memory Budgets&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:24&lt;/code&gt; &lt;strong&gt;2. 안드로이드 코어 심화: Vulkan, 보안 패치, 그리고 컴포즈 테스트 팁&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;05:55&lt;/code&gt; &lt;strong&gt;3. Koog와 Spring AI Agent의 결합 그리고 코틀린 라운드업&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;09:47&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp"&gt;Android 17 QPR2 is live in AOSP&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming"&gt;Vulkan: The Essential Standard for High-Performance Android Gaming&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/"&gt;Kotlin Ecosystem Security Digest #1&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/four-ways-an-android-library-release-breaks-the-apps-that-use-it-ea3942a058dd?source=rss----c72404660798---4"&gt;Four ways an Android library release breaks the apps that use it&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/"&gt;Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/"&gt;What Spring AI Agent Means for Koog Users&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/"&gt;Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/test-internal-state-in-compose-screenshot-validation-using-compositionlocal-f085146785e1?source=rss----c72404660798---4"&gt;Test Internal state in Compose Screenshot validation using CompositionLocal&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-07/android-2026-12-07.mp3" length="11232308" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-05] 암호학 판도를 흔드는 AI와 타원곡선 경고, 그리고 생성형 시대의 '지적 부채'</title>
+      <guid isPermaLink="false">ai-tech-2026-12-05-v2</guid>
+      <pubDate>Mon, 14 Dec 2026 05:34:12 +0000</pubDate>
+      <description>OpenAI의 수익 목표 미달 우려와 GCP의 7만 6천 달러 청구서 지연 경보 사태로 오프닝을 엽니다. 자율적으로 미해결 수학 경계를 개선한 AI 에이전트와 물리 충돌 파운데이션 모델 Crashtral, P-256 타원곡선 균열 의혹과 양자 내성 암호(PQC) 마이그레이션 전략을 집중 분석하고, 바이브 코딩 시대에 엔지니어가 마주한 지적 부채 문제를 짚어봅니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-05/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 오늘의 테크 헤드라인: OpenAI 수익 충격과 7만 6천 달러 GCP 청구서 참사
+02:44 2. AI 모델·에이전트 심층 분석: 자율 수학 발견, 지속되는 탈옥 취약점과 물리 파운데이션 모델
+14:41 3. 소프트웨어 엔지니어링 &amp; 보안: 타원곡선 암호(P-256) 위기설, PQC 전환과 경량 고성능 시스템
+27:46 4. GeekNews &amp; Hacker News 커뮤니티 인사이트: 지적 부채, 금융 폼의 개인정보 유출, 바이브 코딩 스펙트럼
+35:41 5. 퀵 라운드업 &amp; 클로징: 차세대 오픈소스 도구들과 오늘 방송 총정리
+
+참고 기사:
+- Did AI rediscover a cryptographic attack NSA had known since 2015? (Hacker News): https://an.dywa.ng/ecc.html
+- Claude, 오래된 탈옥 공격에 여전히 취약 (GeekNews): https://news.hada.io/topic?id=38389&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) (Hacker News): https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/
+- Intellectual Debt After Generative AI (Hacker News): https://www.noemamag.com/intellectual-debt-after-generative-ai/
+- An OS with no threads: The Actor Model (Hacker News): https://www.timdbg.com/posts/dbgos-actor-model/
+- Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX (Hacker News): https://github.com/weavon/weavon
+- Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust) (GeekNews): https://news.hada.io/topic?id=38398&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Fears over OpenAI missing revenue targets prompt tech sell-off (Hacker News): https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off
+- Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit (Hacker News): https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/
+- The spectrum between coding and vibe coding (Hacker News): https://dmitryfrank.com/articles/ai_for_coding_in_2026
+- P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법 (GeekNews): https://news.hada.io/topic?id=38405&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- 내 OpenAI Dot이 요청하지도 않은 발견을 했다 (GeekNews): https://news.hada.io/topic?id=38401&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델 (GeekNews): https://news.hada.io/topic?id=38393&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델 (GeekNews): https://news.hada.io/topic?id=38391&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구 (GeekNews): https://news.hada.io/topic?id=38403&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</description>
+      <itunes:summary>OpenAI의 수익 목표 미달 우려와 GCP의 7만 6천 달러 청구서 지연 경보 사태로 오프닝을 엽니다. 자율적으로 미해결 수학 경계를 개선한 AI 에이전트와 물리 충돌 파운데이션 모델 Crashtral, P-256 타원곡선 균열 의혹과 양자 내성 암호(PQC) 마이그레이션 전략을 집중 분석하고, 바이브 코딩 시대에 엔지니어가 마주한 지적 부채 문제를 짚어봅니다.</itunes:summary>
+      <itunes:duration>2386</itunes:duration>
+      <content:encoded>&lt;p&gt;OpenAI의 수익 목표 미달 우려와 GCP의 7만 6천 달러 청구서 지연 경보 사태로 오프닝을 엽니다. 자율적으로 미해결 수학 경계를 개선한 AI 에이전트와 물리 충돌 파운데이션 모델 Crashtral, P-256 타원곡선 균열 의혹과 양자 내성 암호(PQC) 마이그레이션 전략을 집중 분석하고, 바이브 코딩 시대에 엔지니어가 마주한 지적 부채 문제를 짚어봅니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-05/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-05/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 오늘의 테크 헤드라인: OpenAI 수익 충격과 7만 6천 달러 GCP 청구서 참사&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;02:44&lt;/code&gt; &lt;strong&gt;2. AI 모델·에이전트 심층 분석: 자율 수학 발견, 지속되는 탈옥 취약점과 물리 파운데이션 모델&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:41&lt;/code&gt; &lt;strong&gt;3. 소프트웨어 엔지니어링 &amp;amp; 보안: 타원곡선 암호(P-256) 위기설, PQC 전환과 경량 고성능 시스템&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;27:46&lt;/code&gt; &lt;strong&gt;4. GeekNews &amp;amp; Hacker News 커뮤니티 인사이트: 지적 부채, 금융 폼의 개인정보 유출, 바이브 코딩 스펙트럼&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;35:41&lt;/code&gt; &lt;strong&gt;5. 퀵 라운드업 &amp;amp; 클로징: 차세대 오픈소스 도구들과 오늘 방송 총정리&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://an.dywa.ng/ecc.html"&gt;Did AI rediscover a cryptographic attack NSA had known since 2015?&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38389&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Claude, 오래된 탈옥 공격에 여전히 취약&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"&gt;Google sent me to collections: GCP&amp;#x27;s 20-min AI alert fired 10h late ($76K bill)&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/"&gt;Intellectual Debt After Generative AI&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.timdbg.com/posts/dbgos-actor-model/"&gt;An OS with no threads: The Actor Model&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/weavon/weavon"&gt;Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38398&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"&gt;Fears over OpenAI missing revenue targets prompt tech sell-off&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"&gt;Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://dmitryfrank.com/articles/ai_for_coding_in_2026"&gt;The spectrum between coding and vibe coding&lt;/a&gt; (Hacker News)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38405&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38401&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;내 OpenAI Dot이 요청하지도 않은 발견을 했다&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38393&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38391&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38403&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-05/ai-tech-2026-12-05-v2.mp3" length="38258348" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-05/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+    <item>
+      <title>[2026-12-05] 안드로이드 18 첫 베타 공개, Kotlin 2.5.0 릴리스와 AI 에이전트 네이티브 UI 시대의 개막</title>
+      <guid isPermaLink="false">android-2026-12-05-v2</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:25 +0000</pubDate>
+      <description>안드로이드 18 첫 번째 공식 베타 출시 소식과 함께 Wasm 정식 지원 및 Valhalla 연계 가치 클래스를 선보인 Kotlin 2.5.0 핵심 변경점을 살펴봅니다. 또한 안정화된 AppFunctions 1.0과 챗봇을 네이티브 컴포즈 뷰로 렌더링하는 A2UI 기술, 그리고 컴포즈 리컴포지션 최적화 기법을 집중 분석합니다.
+
+📄 전체 대본 보기: https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/script.html
+
+챕터 타임스탬프:
+00:00 인트로
+00:02 1. 오프닝 &amp; 모바일 헤드라인: 안드로이드 18 첫 베타 공개
+01:54 2. 코어 안드로이드·코틀린·컴포즈 딥다이브
+08:16 3. 생태계·툴링·온디바이스 AI &amp; 커뮤니티 반응
+14:56 4. 단신 라운드업 &amp; 클로징
+
+참고 기사:
+- Kotlin 2.5.0 Released (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/
+- How to Direct AI Coding Agents Like a Tech Lead in Modern Android Development (ProAndroidDev): https://proandroiddev.com/how-to-direct-ai-coding-agents-like-a-tech-lead-in-modern-android-development-a8c5596c6069?source=rss----c72404660798---4
+- The first beta of Android 18 (Android Developers Blog): https://developer.android.com/blog/posts/the-first-beta-of-android-18
+- A2UI for Android: Let AI Agents Build Native Jetpack Compose Interfaces (ProAndroidDev): https://proandroiddev.com/a2ui-for-android-let-ai-agents-build-native-jetpack-compose-interfaces-e87ded9633a2?source=rss----c72404660798---4
+- CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거 (GeekNews): https://news.hada.io/topic?id=38386&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+- Value classes in Kotlin 2.5.0 and beyond (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/
+- AppFunctions 1.0 Is Stable: Turning Your Android App Into a Tool for AI Agents (ProAndroidDev): https://proandroiddev.com/appfunctions-1-0-is-stable-turning-your-android-app-into-a-tool-for-ai-agents-ad3bad998f4d?source=rss----c72404660798---4
+- Smart Recomposition in Jetpack Compose: Computed State and Deferred Reads (ProAndroidDev): https://proandroiddev.com/jetpack-compose-state-read-optimization-64e9fcbc4ca0?source=rss----c72404660798---4
+- Compose Multiplatform 1.13.0 Released (Kotlin Blog): https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/</description>
+      <itunes:summary>안드로이드 18 첫 번째 공식 베타 출시 소식과 함께 Wasm 정식 지원 및 Valhalla 연계 가치 클래스를 선보인 Kotlin 2.5.0 핵심 변경점을 살펴봅니다. 또한 안정화된 AppFunctions 1.0과 챗봇을 네이티브 컴포즈 뷰로 렌더링하는 A2UI 기술, 그리고 컴포즈 리컴포지션 최적화 기법을 집중 분석합니다.</itunes:summary>
+      <itunes:duration>1094</itunes:duration>
+      <content:encoded>&lt;p&gt;안드로이드 18 첫 번째 공식 베타 출시 소식과 함께 Wasm 정식 지원 및 Valhalla 연계 가치 클래스를 선보인 Kotlin 2.5.0 핵심 변경점을 살펴봅니다. 또한 안정화된 AppFunctions 1.0과 챗봇을 네이티브 컴포즈 뷰로 렌더링하는 A2UI 기술, 그리고 컴포즈 리컴포지션 최적화 기법을 집중 분석합니다.&lt;/p&gt;&lt;p&gt;&lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/script.html"&gt;📄 전체 대본 보기&lt;/a&gt; · &lt;a href="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.txt"&gt;YouTube 자막용 텍스트(.txt)&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;챕터 타임스탬프&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;00:00&lt;/code&gt; &lt;strong&gt;인트로&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;00:02&lt;/code&gt; &lt;strong&gt;1. 오프닝 &amp;amp; 모바일 헤드라인: 안드로이드 18 첫 베타 공개&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;01:54&lt;/code&gt; &lt;strong&gt;2. 코어 안드로이드·코틀린·컴포즈 딥다이브&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;08:16&lt;/code&gt; &lt;strong&gt;3. 생태계·툴링·온디바이스 AI &amp;amp; 커뮤니티 반응&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;14:56&lt;/code&gt; &lt;strong&gt;4. 단신 라운드업 &amp;amp; 클로징&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;참고 기사&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/"&gt;Kotlin 2.5.0 Released&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/how-to-direct-ai-coding-agents-like-a-tech-lead-in-modern-android-development-a8c5596c6069?source=rss----c72404660798---4"&gt;How to Direct AI Coding Agents Like a Tech Lead in Modern Android Development&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/the-first-beta-of-android-18"&gt;The first beta of Android 18&lt;/a&gt; (Android Developers Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/a2ui-for-android-let-ai-agents-build-native-jetpack-compose-interfaces-e87ded9633a2?source=rss----c72404660798---4"&gt;A2UI for Android: Let AI Agents Build Native Jetpack Compose Interfaces&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.hada.io/topic?id=38386&amp;amp;utm_source=geeknews&amp;amp;utm_medium=rss&amp;amp;utm_campaign=news"&gt;CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거&lt;/a&gt; (GeekNews)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/"&gt;Value classes in Kotlin 2.5.0 and beyond&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/appfunctions-1-0-is-stable-turning-your-android-app-into-a-tool-for-ai-agents-ad3bad998f4d?source=rss----c72404660798---4"&gt;AppFunctions 1.0 Is Stable: Turning Your Android App Into a Tool for AI Agents&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://proandroiddev.com/jetpack-compose-state-read-optimization-64e9fcbc4ca0?source=rss----c72404660798---4"&gt;Smart Recomposition in Jetpack Compose: Computed State and Deferred Reads&lt;/a&gt; (ProAndroidDev)&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/"&gt;Compose Multiplatform 1.13.0 Released&lt;/a&gt; (Kotlin Blog)&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <enclosure url="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-05/android-2026-12-05-v2.mp3" length="17563892" type="audio/mpeg" />
+      <podcast:transcript url="https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.vtt" type="text/vtt" language="ko" rel="captions" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,68 @@
+{
+  "topic": "android",
+  "date": "2026-12-16",
+  "episode_title": "[안드로이드 데일리 브리프] 젯팩 컴포즈 성능 최적화부터 새로운 생체 인증 라이브러리 및 AI 코딩 트렌드까지",
+  "episode_summary": "최신 안드로이드 개발 소식을 깊이 있게 다루는 이번 에피소드에서는 젯팩 컴포즈 성능 개선과 AI 에이전트 활용법, 새로워진 AndroidX Biometric Compose 라이브러리, 그리고 안드로이드 CLI 툴링 및 코틀린 개발자들의 AI 활용 실태를 집중 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-16/android-2026-12-16.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-16/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-16/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-16/transcript.txt",
+  "audio_size_bytes": 11949905,
+  "duration_seconds": 744.99,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "AndroidX Biometric 1.4.0 and Jetpack Compose",
+      "start_seconds": 1.95,
+      "duration_seconds": 106.13
+    },
+    {
+      "chapter_index": 2,
+      "title": "Jetpack Compose 성능 최적화와 새로운 Biometric 라이브러리",
+      "start_seconds": 109.68,
+      "duration_seconds": 209.72
+    },
+    {
+      "chapter_index": 3,
+      "title": "안드로이드 CLI의 에이전트 대격변과 코틀린 개발자의 AI 실무",
+      "start_seconds": 321.0,
+      "duration_seconds": 312.58
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 & 클로징",
+      "start_seconds": 635.18,
+      "duration_seconds": 108.03
+    }
+  ],
+  "articles": [
+    {
+      "id": "0c4bd22be4a5",
+      "title": "Catching Jetpack Compose performance gotchas with your AI coding agent",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "de04ca7ffdc4",
+      "title": "Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android",
+      "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "2608d939647a",
+      "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
+      "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "c36026d9d77c",
+      "title": "How Kotlin developers are using AI today",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
+      "source": "Kotlin Blog"
+    }
+  ],
+  "created_at": "2026-12-16T07:18:28.933591Z"
+}

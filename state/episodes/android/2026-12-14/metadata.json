@@ -1,0 +1,80 @@
+{
+  "topic": "android",
+  "date": "2026-12-14",
+  "episode_title": "안드로이드 18 베타 1 첫인상과 오프라인 퍼스트 앱의 데이터 유실 방지법",
+  "episode_summary": "안드로이드 18 베타 1의 런타임 변경사항과 오프라인 퍼스트 환경에서 Room 쓰기 유실을 막는 아웃박스 패턴을 딥다이브합니다. 아울러 일회성 온보딩 플로우 검증 노하우, 구형 기기를 개발 대시보드로 바꾸는 PhoneBox와 스냅드래곤 태블릿의 macOS 네이티브 구동 등 다채로운 생태계 소식을 전해드립니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-14/android-2026-12-14.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-14/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-14/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-14/transcript.txt",
+  "audio_size_bytes": 15705681,
+  "duration_seconds": 979.49,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 모바일 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 86.14
+    },
+    {
+      "chapter_index": 2,
+      "title": "코어 안드로이드·코틀린·컴포즈 딥다이브: Room 아웃박스 패턴과 온보딩 테스팅",
+      "start_seconds": 89.69,
+      "duration_seconds": 455.2
+    },
+    {
+      "chapter_index": 3,
+      "title": "서랍 속 공기계의 화려한 변신 PhoneBox와 스냅드래곤 태블릿의 네이티브 macOS 구동",
+      "start_seconds": 546.49,
+      "duration_seconds": 289.52
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 & 클로징",
+      "start_seconds": 837.61,
+      "duration_seconds": 140.1
+    }
+  ],
+  "articles": [
+    {
+      "id": "cda75d9386d6",
+      "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
+      "url": "https://news.hada.io/topic?id=38967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "9d7d323504bf",
+      "title": "PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로",
+      "url": "https://news.hada.io/topic?id=38944&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "33740f647c0c",
+      "title": "Every app has a “first time” problem. Here’s how I test mine",
+      "url": "https://proandroiddev.com/every-app-has-a-first-time-problem-heres-how-i-test-mine-7352468bd3ef?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "d4e626682d93",
+      "title": "Android 18 Beta 1: What Changed and What You Need to Do",
+      "url": "https://proandroiddev.com/android-18-beta-1-what-changed-and-what-you-need-to-do-c9e58d7f73fe?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "2327a783562d",
+      "title": "Why Offline-First Android Apps Still Lose User Writes",
+      "url": "https://proandroiddev.com/why-offline-first-android-apps-still-lose-user-writes-7a83e3e7c3c9?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "3b2ebfed6513",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "source": "The Verge"
+    }
+  ],
+  "created_at": "2026-12-14T07:22:26.350102Z"
+}
