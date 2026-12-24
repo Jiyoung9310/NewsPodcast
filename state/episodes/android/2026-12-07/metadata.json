@@ -1,0 +1,91 @@
+{
+  "topic": "android",
+  "date": "2026-12-07",
+  "episode_title": "안드로이드 17 QPR2 AOSP 공개부터 툴링 보안, Spring AI Agent까지 핵심 업데이트 총정리",
+  "episode_summary": "이번 에피소드에서는 최신 안드로이드 플랫폼 변화와 AOSP 소식, 코틀린 생태계 보안 다이제스트, 그리고 제트브레인과 스프링의 협업으로 탄생한 Spring AI Agent 소식을 깊이 있게 살펴봅니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-07/android-2026-12-07.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-07/transcript.txt",
+  "audio_size_bytes": 11232308,
+  "duration_seconds": 700.19,
+  "tts_engine": "gemini",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "Android 17 QPR2 AOSP 공개와 App Memory Budgets",
+      "start_seconds": 1.95,
+      "duration_seconds": 80.54
+    },
+    {
+      "chapter_index": 2,
+      "title": "안드로이드 코어 심화: Vulkan, 보안 패치, 그리고 컴포즈 테스트 팁",
+      "start_seconds": 84.09,
+      "duration_seconds": 269.18
+    },
+    {
+      "chapter_index": 3,
+      "title": "Koog와 Spring AI Agent의 결합 그리고 코틀린 라운드업",
+      "start_seconds": 354.87,
+      "duration_seconds": 230.22
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 & 클로징",
+      "start_seconds": 586.69,
+      "duration_seconds": 111.7
+    }
+  ],
+  "articles": [
+    {
+      "id": "14c4671ee207",
+      "title": "Android 17 QPR2 is live in AOSP",
+      "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "36f9e85efec6",
+      "title": "Vulkan: The Essential Standard for High-Performance Android Gaming",
+      "url": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "b1525ede6658",
+      "title": "Kotlin Ecosystem Security Digest #1",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "7b9bfcd209f4",
+      "title": "Four ways an Android library release breaks the apps that use it",
+      "url": "https://proandroiddev.com/four-ways-an-android-library-release-breaks-the-apps-that-use-it-ea3942a058dd?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "12ba82926c6f",
+      "title": "Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "7d880c711f0c",
+      "title": "What Spring AI Agent Means for Koog Users",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "7f314c8f6f9b",
+      "title": "Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "3a08cdc95500",
+      "title": "Test Internal state in Compose Screenshot validation using CompositionLocal",
+      "url": "https://proandroiddev.com/test-internal-state-in-compose-screenshot-validation-using-compositionlocal-f085146785e1?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    }
+  ],
+  "created_at": "2026-12-07T01:50:15.037540Z"
+}

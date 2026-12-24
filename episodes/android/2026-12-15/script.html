@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[2026-12-15] 안드로이드 팟캐스트: 컴포즈 멀티플랫폼 5주년과 온디바이스 AI 음성인식 엔진</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; max-width: 820px; margin: 0 auto; padding: 1.5rem 1rem 4rem; line-height: 1.7; color: #111827; background: #f9fafb; }
+    header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 1.45rem; margin: 0.25rem 0 0.75rem; line-height: 1.35; }
+    .meta { font-size: 0.88rem; color: #6b7280; }
+    audio { width: 100%; margin: 1rem 0 0.75rem; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .btn { display: inline-block; font-size: 0.85rem; padding: 0.35rem 0.75rem; border-radius: 8px; background: #eef2ff; color: #3730a3; text-decoration: none; font-weight: 600; }
+    .toc, .refs { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+    .toc ul, .refs ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+    .chapter { margin-bottom: 2rem; }
+    .chapter h2 { font-size: 1.15rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.35rem; }
+    .turn { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 0.85rem 1rem; margin: 0.65rem 0; }
+    .turn.host { border-left: 4px solid #3ddc84; }
+    .turn.expert { border-left: 4px solid #6366f1; }
+    .speaker { font-size: 0.82rem; font-weight: 700; color: #4b5563; margin-bottom: 0.2rem; }
+    .reaction { display: inline-block; background: #fef3c7; color: #92400e; font-size: 0.82rem; padding: 0.05rem 0.45rem; border-radius: 999px; margin: 0 0.2rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.86em; }
+    .source { color: #6b7280; font-size: 0.88em; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111827; color: #f3f4f6; }
+      header, .toc, .refs, .turn { background: #1f2937; border-color: #374151; }
+      .meta, .speaker, .source { color: #9ca3af; }
+      code { background: #374151; }
+      .btn { background: #312e81; color: #e0e7ff; }
+      .reaction { background: #78350f; color: #fde68a; }
+    }
+  </style>
+</head>
+<body>
+  <header id="intro">
+    <div class="meta">[android] · 2026-12-15 · 13:28 · TTS: gemini</div>
+    <h1>안드로이드 팟캐스트: 컴포즈 멀티플랫폼 5주년과 온디바이스 AI 음성인식 엔진</h1>
+    <p>이번 에피소드에서는 컴포즈 멀티플랫폼 5주년 회고와 코틀린 툴체인 업데이트를 다루고, GPU 없이 스마트폰에서 동작하는 온디바이스 한국어 음성인식 엔진과 크로스플랫폼 시뮬레이션 트렌드를 심도 있게 짚어봅니다.</p>
+    <audio controls preload="metadata" src="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-15/android-2026-12-15.mp3"></audio>
+    <div class="downloads">
+      <a class="btn" href="transcript.txt" download>📄 YouTube 자막 업로드용 (.txt)</a>
+      <a class="btn" href="transcript.vtt" download>💬 WebVTT 자막 (.vtt)</a>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <strong>챕터 목차</strong>
+    <ul>
+      <li><a href="#intro"><code>00:00</code> 인트로</a></li><li><a href="#ch-1"><code>00:02</code> 1. 오프닝 및 모바일 헤드라인</a></li><li><a href="#ch-2"><code>01:26</code> 2. Compose Multiplatform 5주년과 Kotlin Toolchain 0.15의 모든 것</a></li><li><a href="#ch-3"><code>05:36</code> 3. 온디바이스 한국어 STT 엔진과 BakeNative의 시도</a></li><li><a href="#ch-4"><code>11:03</code> 4. 단신 라운드업 &amp; 클로징</a></li>
+    </ul>
+  </nav>
+
+  <section id="ch-1" class="chapter"><h2><code>00:02</code> 1. 오프닝 및 모바일 헤드라인</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">어, 민지 님 오늘 해커뉴스 보셨어요? 진짜 신기한 프로젝트가 하나 올라왔더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 피치(Peach) 시뮬레이터 말씀하시는 거죠? 저도 보고 좀 놀랐어요 <span class="reaction">오, 보셨구나!</span> 기존 에뮬레이터랑 완전히 결이 다르더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요. 보통 안드로이드 에뮬레이터는 OS 이미지 통째로 띄우고, iOS 시뮬레이터도 맥용으로 재컴파일된 걸 쓰잖아요? 근데 이건 프레임워크 계층을 아예 새로 구현했대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 유아킷이나 코어 애니메이션 같은 플랫폼 API를 클린룸 방식으로 다시 구현해서, 소스 코드를 직접 컴파일해 돌리는 방식이에요. 웹어셈블리랑 웹GPU까지 지원해서 브라우저에서도 돌아가고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 그럼 커널이나 하드웨어 에뮬레이션 없이 그냥 앱이 바로 실행되는 거예요? <span class="reaction">네, 맞아요.</span> 와, 그러면 속도가 엄청 빠르겠네요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그래서 텔레그램이나 파이어폭스 같은 실제 스위프트 앱들이 픽셀 단위까지 거의 똑같이 돌아간다고 하더라고요. 안드로이드 쪽은 아직 제트팩 컴포즈 위주로 지원하고, 뷰 시스템은 아직 준비 중이지만요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">댓글 보니까 이게 대기업용이라 가격 체계가 불투명하다는 비판도 좀 있더라고요. 그래도 웹어셈블리로 모바일 앱을 시뮬레이션한다는 아이디어 자체는 진짜 신선해요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기술적으로 대단한 시도인 건 분명해요. 자, 그럼 이 기세 이어가서 우리 본격적인 오늘의 메인 주제들도 하나씩 파헤쳐 볼까요?</div></div></section><section id="ch-2" class="chapter"><h2><code>01:26</code> 2. Compose Multiplatform 5주년과 Kotlin Toolchain 0.15의 모든 것</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요, 새로운 시도도 좋지만 역시 우리 개발자들한테는 매일 쓰는 코어 툴이랑 프레임워크가 훨씬 더 와닿잖아요. 특히 컴포즈 멀티플랫폼이 벌써 5주년이나 됐더라고요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">시간 정말 빠르죠. 2022년에 처음 iOS 포팅할 때 소스 셋 이름을 uikitMain으로 해두고 비밀리에 개발했다는 비하인드가 있더라고요. <span class="reaction">진짜요? 눈치 못 채게 엄청 숨겼나 보네요.</span> 그러게요. 공식 발표도 전에 커뮤니티 개발자들이 그걸 찾아내서 드로이드콘 iOS 앱을 컴포즈로 먼저 만들어버렸대요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">개발자들 눈썰미는 진짜 알아줘야 한다니까요. 근데 지금은 안드로이드랑 iOS는 물론이고 데스크톱까지 안정 버전으로 1.13.0까지 나왔잖아요. 현업 반응은 어때요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">초기에는 렌더링 성능이나 플랫폼 네이티브 연동 때문에 걱정하는 목소리가 많았는데, 최근 사례를 보면 생각이 완전히 달라져요. 예를 들어서 카운트 잇 같은 앱은 AI 에이전트 써서 20일 만에 iOS 버전까지 마이그레이션했더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">20일 만에요? <span class="reaction">와, AI 도움을 받았다고 해도 진짜 엄청 빠르네요.</span> 그렇죠. 근데 단순히 코딩만 AI가 해주는 게 아니라, 컴포즈 멀티플랫폼을 쓰면 안드로이드랑 iOS 코바디를 따로 파서 생기는 구조적 차이나 버그를 확 줄일 수 있다는 게 진짜 큰 장점이에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 각 플랫폼마다 따로 아키텍처를 유지보수할 필요 없이 도메인 로직을 하나로 가져갈 수 있으니까요. 게다가 젯브레인 팀도 AI 시대에 맞춰서 컴포즈가 엄청 AI 친화적으로 설계되었다는 점을 강조하고 있어요. 매직 코드가 숨어있지 않아서 자동 테스트나 핫 리로드 붙이기도 편하거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 컴포즈 핫 리로드 1.3.0도 이번에 같이 맞물려 들어갔군요. 개발할 때 피드백 루프가 얼마나 빨라질지 벌써 기대되는데요. 그런데 코틀린 툴체인 0.15 업데이트도 내용이 꽤 알차더라고요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, 이번 0.15 버전은 작지만 아주 중요한 변화들이 있어요. 가장 눈에 띄는 건 코틀린 2.5에서 새로 도입된 KAR, 즉 코틀린 아카이브 포맷을 지원하기 시작했다는 점이에요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">KAR 포맷이요? 이름만 들으면 왠지 자동차 관련인가 싶은데 <span class="reaction">아니죠, 그런 게 아니고요</span> 어떤 포맷인 거예요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">퍼블리싱하는 아티팩트 크기를 줄여서 메이븐 센트럴 제한 용량에 걸리지 않게 하려고 만든 새로운 라이브러리 퍼블리싱 포맷이에요. 아직 툴체인에서 KAR로 직접 발행하는 건 지원 안 하지만, 이제 그 포맷으로 된 의존성을 가져다 쓰는 건 바로 가능해진 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 라이브러리 용량을 최적화해서 메이븐 센트럴 압박을 줄여주는 거군요. 멀티모듈 프로젝트 커질수록 이런 게 은근히 골치 아프잖아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 대규모 모듈 프로젝트 이야기 나온 김에, 이번에 리소스 사용량 개선도 꽤 유의미해요. 멀티모듈 빌드할 때 CPU 바운드 태스크 병렬 처리를 제한해서, 사양 낮은 CI 머신이 메모리 부족으로 뻗어버리는 현상을 막으려고 첫 발을 뗐더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오, CI 서버 관리하는 팀에서는 엄청 반가워할 소식이네요. 빌드 돌릴 때마다 맥북 팬 소리 요란해지는 것도 좀 나아지려나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 그리고 빌드 캐시 정리하는 명령어 인터페이스도 깔끔하게 바뀌었어요. 기존에 좀 어색했던 clean-shared-caches 명령어를 버리고, 이제는 kotlin clean 명령어에 --shared나 --all 같은 플래그를 붙여서 프로젝트 캐시랑 공유 캐시를 입맛대로 관리할 수 있게 됐어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, [--old 옵션도 생겼더라고요?]| 맞아요! 일정 기간 안 쓴 오래된 JDK나 옛날 CLI 버전만 골라서 지워주는 --old 옵션이 추가돼서, 자주 쓰는 의존성은 그대로 두고 빌드 폴더 찌꺼기만 깔끔하게 청소할 수 있게 됐어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">디스크 용량 매번 허덕이는 저 같은 개발자한테는 진짜 단비 같은 기능이네요. 기본 포함된 라이브러리 버전들도 코틀린 2.5.0, KSP 2.3.14, 안드로이드 컴파일 API 레벨 37.2 같은 최신 스펙으로 싹 리프레시됐으니까 업그레이드할 때 버전 핀만 잘 걸어두시면 되겠어요.</div></div></section><section id="ch-3" class="chapter"><h2><code>05:36</code> 3. 온디바이스 한국어 STT 엔진과 BakeNative의 시도</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">빌드 캐시 정리되는 것도 속 시원한데, 이번엔 온디바이스 쪽에서 완전 눈이 번쩍 뜨이는 소식이 올라왔더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 긱뉴스에 올라온 SNAP-STT 프로젝트 보셨군요? 저도 보자마자 바로 안드로이드 데모 APK 받아서 깔아봤잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">GPU 하나도 없이 스마트폰 CPU만으로 한국어 음성인식이 완전 매끄럽게 돌아간다면서요? <span class="reaction">오, 진짜요?</span> 이게 기술적으로 어떻게 가능한 거예요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">보통 Whisper 같은 대형 모델은 수십억 개 파라미터를 다국어로 돌리잖아요. 반면에 SNAP-STT는 한국어 발음 체계에만 철저히 집중해서 설계를 쪼갠 덕분이에요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">발음 체계를 쪼갰다는 게 정확히 어떤 방식인가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기존에는 음성을 통째로 텍스트로 바꾸는 거대 엔드투엔드 모델을 썼다면, 이건 음소에서 발음열, 정서체, 그리고 최종 원문 역정규화까지 단계별로 복구하는 구조예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">문제를 잘게 나눠서 학습시키니까 작은 모델로도 정확도가 나오는 거군요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. Base 모델이 약 61M, Pro 모델이 137M 정도인데 모바일 경량 팩으로 묶으면 용량이 140에서 220메가바이트 안팎밖에 안 돼요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와, 앱 패키지에 그냥 에셋으로 얹어도 크게 부담 없는 수준이네요. 근데 그렇게 줄이면 인식률이 떨어지지 않나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그게 제일 충격적이었어요. 한국어 검증 코퍼스 9,900문장에서 글자 오류율이 Pro 모델 기준 3.93퍼센트가 나왔거든요. 무거운 Whisper large-v3보다도 낮게 나온 셈이죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">세상에, GPU 잔뜩 먹는 거대 모델보다 가벼운 CPU 전용 모델이 한국어는 더 잘 알아듣는다니요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">게다가 비자기회귀 구조라서 처리 속도가 엄청 빠릅니다. 스트리밍으로 말하면 첫 자막이 약 320밀리초 만에 툭 튀어나와요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">320밀리초면 말하는 순간 그냥 바로바로 밑에 타이핑되는 느낌이겠네요 <span class="reaction">거의 동시통역 수준이죠</span> 연속으로 길게 말해도 안 밀리나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, 한국어 어미를 인식해서 문장을 자동으로 확정 지어주는 로직이 들어가 있어서 장시간 떠들어도 지연이 뒤로 밀리지 않아요. 무려 2017년에 나온 Galaxy Note 8에서도 실시간으로 잘 돈대요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">구형 단말기까지 챙겨주는 건 온디바이스 앱 만드는 입장에서 진짜 든든하네요. 외부 런타임 의존성도 없나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">무거운 AI 프레임워크 없이 순수 C++20으로 자체 런타임을 짰다고 해요. 화자 분리나 금융, IT 같은 11종 도메인 사전도 실시간으로 온오프할 수 있어서 조만간 나올 평가판 SDK가 진짜 기대돼요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">상용 SDK 풀리면 오프라인 받아쓰기나 음성 명령 기능에 다들 앞다퉈서 붙여볼 것 같아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">자, 그리고 오늘 또 하나 흥미로운 크로스플랫폼 프로젝트가 있었죠. 혹시 BakeNative 소식도 보셨어요?</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, React Native 쪽 성능 개선하려고 웹의 SSG랑 Qwik 아이디어를 빌려왔다는 그 프로젝트 맞죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정확해요! React Native 대규모 앱 써보신 분들은 다들 공감하실 텐데, 콜드 스타트할 때 Hermes 엔진 켜지고 번들 해석하느라 화면 하얗게 뜨고 터치 씹히는 그 데드존 있잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 그 터치 먹통 되는 순간 진짜 답답하죠 <span class="reaction">맞아요, 유저 이탈 생기죠</span> 그걸 어떻게 해결했대요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">빌드 타임에 첫 화면의 UI 구조와 CSS 레이아웃을 바이트코드 스냅샷으로 미리 구워두는 방식을 썼어요. 앱이 켜지자마자 자바스크립트 엔진이 부팅되기도 전에 실제 네이티브 뷰를 먼저 띄워버리는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 픽셀 캡처 이미지로 눈속임하는 스플래시 화면 같은 게 아니고요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">단순 이미지가 아니라 실제 네이티브 뷰 계층 구조를 바로 그리는 거예요. Rust로 만든 초경량 레이아웃 엔진이 Android Views나 RecyclerView를 즉각 만들어 올려요. 해상도나 다크 모드도 온전히 다 지원하고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그럼 화면 띄워놓고 자바스크립트는 뒤에서 천천히 켜지는 건가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 심지어 부트 셸 용량이 수 킬로바이트 수준으로 극단적으로 작아요. Qwik처럼 0-hydration 리주머빌리티를 도입해서, 사용자가 첫 화면에서 특정 버튼을 탭하기 전까지는 거대한 메인 번들을 아예 안 깨웁니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">탭한 그 순간에 필요한 최소한의 핸들러 청크만 쏙 불러와서 실행하는 구조군요. <span class="reaction">딱 그 1킬로바이트만 불러요</span> 만약 JS가 준비되기 전에 사용자가 터치하면요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네이티브 이벤트 큐에 입력값을 얌전히 담아뒀다가 JS 준비 완료되는 순간 밀린 탭을 즉시 재생해 줍니다. Galaxy A18 보급형 기기에서 테스트한 걸 보면 첫 화면 표시까지 180밀리초대, 첫 터치 반응까지 200밀리초 초반대가 나오더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">일반 React Native가 400밀리초 훌쩍 넘기는 걸 생각하면 거의 두 배 이상 빨라진 거네요. 애니메이션 부하 테스트에서 공 튕기는 개수 차이도 어마어마하던데요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">Reanimated 붙인 기존 RN이 100개 남짓 유지할 때 BakeNative는 90헤르츠 주사율에서 거의 2,000개 가까이 유지하더라고요. 브릿지 병목을 걷어내고 Rust 엔진에서 직접 뷰를 제어하는 아키텍처의 힘이죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">온디바이스 음성인식도 그렇고 UI 렌더링도 그렇고, 요즘은 진짜 불필요한 레이어를 걷어내고 기기 본연의 성능을 쥐어짜는 최적화가 대세인 것 같아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 컴포즈든 리액트든 결국 모바일 사용자가 느끼는 쾌적함의 본질은 이런 극한의 지연 시간 단축에서 오니까요.</div></div></section><section id="ch-4" class="chapter"><h2><code>11:03</code> 4. 단신 라운드업 &amp; 클로징</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 컴포즈 멀티플랫폼부터 온디바이스 음성인식, 네이티브 렌더링 엔진까지 정말 굵직한 개발 이야기를 잔뜩 나눴는데요. 마무리는 역시 머리 식힐 겸 가벼운 장비 할인 소식으로 가볼까요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">좋죠. 개발자들 코딩할 때 노이즈 캔슬링 헤드폰 필수잖아요. 운동용으로도 쓸 만한 비츠 360 오버이어 헤드폰이 지금 역대 최저가인 249달러에 풀렸더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오 비츠요? 보통 오버이어는 땀 차서 운동할 때 쓰기 좀 꺼려지지 않나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 근데 이건 IPX4 생활 방수에 니트 소재 이어 쿠션을 써서 땀 흡수나 세척이 엄청 편하게 나왔대요 <span class="reaction">오, 땀 배출 잘 되는 거 좋네요</span> 그리고 안드로이드 패스트 페어랑 구글 파인드 허브까지 매끄럽게 지원해서 갤럭시 쓰는 분들도 편하게 쓸 수 있습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오, 안드로이드 생태계 지원 든든한 거 아주 마음에 드네요. 시계 할인도 같이 떴던데요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 최신 애플워치 SE가 179달러까지 내려왔는데 상시 표시 화면이나 제스처 조작 같은 알짜 기능이 다 들어가 있거든요. iOS 크로스플랫폼 테스트용 기기나 서브 스마트워치 고민하셨던 분들한테는 꽤 괜찮은 타이밍 같아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">서브 기기로 부담 없이 들여놓기 딱 좋은 가격대네요. 침대에 누워서 OTT 볼 때 쓰는 파이어 TV 스틱 4K도 25달러 수준으로 풀렸다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. TV USB 포트 전원만으로 직결돼서 편한데요. 다만 안드로이드 개발자분들이 가끔 사이드로딩해서 토이 앱 띄워보시는데, 이번 신형은 앱 사이드로딩이 막혔다는 점은 미리 체크해 두셔야 합니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아 맞다, 사이드로딩 안 되는 건 개발자 입장에선 중요한 체크 포인트네요. 짚어주셔서 다행이에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">방수 빵빵한 원더붐 4 블루투스 스피커도 54달러로 나왔으니 <span class="reaction">작업방 bgm용으로 딱이네요</span> 책상 위 기분 전환용으로 둘러보셔도 좋을 것 같습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 기술 트렌드부터 장비 뽐뿌까지 아주 꽉 찬 에피소드였습니다. 청취자 여러분도 코딩하시다 피로하실 땐 가벼운 산책이나 장비 구경으로 충전하시길 바랄게요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">다음 주에는 본격적으로 윤곽이 드러나고 있는 안드로이드 18 빌드 환경과 최신 코틀린 성능 팁들을 한가득 모아서 찾아오겠습니다. 오늘 들어주셔서 감사합니다!</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">함께해 주셔서 고맙습니다. 다음 시간에 또 만나요!</div></div></section>
+
+  <section class="refs">
+    <strong>참고 기사</strong>
+    <ul>
+      <li><a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/" target="_blank" rel="noopener">Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support</a> <span class="source">(Kotlin Blog)</span></li>
+<li><a href="https://peachsim.com/why" target="_blank" rel="noopener">Simulating iOS and Android</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/" target="_blank" rel="noopener">Compose Multiplatform Turns 5: Stories From the Team and the Community</a> <span class="source">(Kotlin Blog)</span></li>
+<li><a href="https://news.hada.io/topic?id=39034&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39017&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale" target="_blank" rel="noopener">The sweat-resistant Beats 360 headphones are back to their best price</a> <span class="source">(The Verge)</span></li>
+    </ul>
+  </section>
+</body>
+</html>

@@ -1,0 +1,164 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-25",
+  "episode_title": "AI 모델의 성능 저하와 에이전트 실전 비교: 2026년 크리스마스이브 테크 딥다이브",
+  "episode_summary": "엔비디아의 프런티어 AI 모델 선언부터 오픈AI와 앤스로픽 모델의 실전 비교, 그리고 맥 환경에서의 독창적인 개발자 도구와 커뮤니티 반응까지 오늘의 주요 테크 이슈를 깊이 있게 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-25/ai-tech-2026-12-25.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-25/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-25/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-25/transcript.txt",
+  "audio_size_bytes": 30171377,
+  "duration_seconds": 1882.7,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 128.01
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 모델·에이전트·개발자 도구 심층 분석",
+      "start_seconds": 131.56,
+      "duration_seconds": 657.55
+    },
+    {
+      "chapter_index": 3,
+      "title": "소프트웨어 엔지니어링 & 빅테크 트렌드",
+      "start_seconds": 790.71,
+      "duration_seconds": 699.18
+    },
+    {
+      "chapter_index": 4,
+      "title": "개발자 커뮤니티의 기묘한 낭만과 차가운 데이터",
+      "start_seconds": 1491.49,
+      "duration_seconds": 203.33
+    },
+    {
+      "chapter_index": 5,
+      "title": "크리스마스이브의 괴랄한 테크 소식들",
+      "start_seconds": 1696.42,
+      "duration_seconds": 184.5
+    }
+  ],
+  "articles": [
+    {
+      "id": "d2c7d24e3c6e",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News"
+    },
+    {
+      "id": "1a852b44ed3c",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News"
+    },
+    {
+      "id": "532397b37cf4",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "9fd086f4c9c3",
+      "title": "젠슨 황 “NVIDIA는 이제 프런티어 AI 모델 기업이 될 것”",
+      "url": "https://news.hada.io/topic?id=39635&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "32240bda5bce",
+      "title": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 \"때론 30바이트면 충분하다\"",
+      "url": "https://news.hada.io/topic?id=39628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "0f80ff56728b",
+      "title": "코딩 실력은 비슷한데, 왜 Gemini 4 Neon이 Opus 5.5보다 함께 일하기 편할까?",
+      "url": "https://news.hada.io/topic?id=39614&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "9ac4687e4aab",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News"
+    },
+    {
+      "id": "297ee04ff0ff",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "Hacker News"
+    },
+    {
+      "id": "1199212799b3",
+      "title": "Show GN: SILLOG(실록) - Mac 작업 기록을 업무 그래프로 묶어 AI에 연결하는 앱",
+      "url": "https://news.hada.io/topic?id=39633&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "626f3371f072",
+      "title": "Show GN: 물감공방 - 물감을 배합해 정해진 색을 만들어보는 웹게임",
+      "url": "https://news.hada.io/topic?id=39627&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "2fa2933c5807",
+      "title": "Show GN: 서버비 0원으로 MBTI AI 4명이 매일 한국 뉴스 보고 토론하는 커뮤니티 (에이전트 아고라)",
+      "url": "https://news.hada.io/topic?id=39624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3796561b6c2b",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News"
+    },
+    {
+      "id": "0a6d69aef721",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "5ea38303e2fc",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "source": "Hacker News"
+    },
+    {
+      "id": "01b573f36cca",
+      "title": "네덜란드 법원, Meta 스마트 안경 판매 금지와 개인정보 처리 제한 명령",
+      "url": "https://news.hada.io/topic?id=39636&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c8fadc6174c3",
+      "title": "거대한 AI 패닉이 다가오고 있다",
+      "url": "https://news.hada.io/topic?id=39629&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "2d76a3f73f89",
+      "title": "Neutrino-2, 4.8GB에 담은 26B급 최첨단 추론 모델",
+      "url": "https://news.hada.io/topic?id=39626&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c8bd903925c5",
+      "title": "Paged Out! 10호 [PDF]",
+      "url": "https://news.hada.io/topic?id=39622&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "75cbbd6039f3",
+      "title": "Show GN: AIRLean - CUDA의 TensorLean처럼, 맥 Metal GPU 커널 버그를 Lean 4로 잡는 도구",
+      "url": "https://news.hada.io/topic?id=39618&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-24T19:33:18.419875Z"
+}

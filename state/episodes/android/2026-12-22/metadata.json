@@ -1,0 +1,104 @@
+{
+  "topic": "android",
+  "date": "2026-12-22",
+  "episode_title": "안드로이드 데일리 브리프: KMP 성능 혁신부터 온디바이스 AI, Jetpack Compose 심화까지",
+  "episode_summary": "이번 에피소드에서는 React Native에서 KMP로 전환하여 성능을 획기적으로 개선한 사례와 모바일 개발 툴링의 변화, 그리고 온디바이스 AI와 젯팩 컴포즈의 최신 동향을 깊이 있게 다룹니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-22/android-2026-12-22.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-22/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-22/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-22/transcript.txt",
+  "audio_size_bytes": 12344343,
+  "duration_seconds": 769.62,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 모바일 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 105.37
+    },
+    {
+      "chapter_index": 2,
+      "title": "코어 안드로이드·코틀린·컴포즈 딥다이브",
+      "start_seconds": 108.92,
+      "duration_seconds": 357.79
+    },
+    {
+      "chapter_index": 3,
+      "title": "최신 안드로이드 개발 트렌드 대토론",
+      "start_seconds": 468.31,
+      "duration_seconds": 202.96
+    },
+    {
+      "chapter_index": 4,
+      "title": "안드로이드 스튜디오 업데이트와 플레이 콘솔 정책",
+      "start_seconds": 672.87,
+      "duration_seconds": 94.95
+    }
+  ],
+  "articles": [
+    {
+      "id": "3984d0df07eb",
+      "title": "From 12 Seconds to Under 1: Rewriting Our React Native App in Kotlin Multiplatform",
+      "url": "https://proandroiddev.com/from-12-seconds-to-under-1-rewriting-our-react-native-app-in-kotlin-multiplatform-2f45f1e6c8f3?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "69393f90f767",
+      "title": "Show GN: OpenPeach – VM 없이 브라우저에서 RN/Expo·SwiftUI·Capacitor·Flutter 앱을 실행하는 오픈소스 런타임",
+      "url": "https://news.hada.io/topic?id=39426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "59d40fecb71f",
+      "title": "What to Expect From a Baseline Profile in a Small App",
+      "url": "https://proandroiddev.com/what-to-expect-from-a-baseline-profile-in-a-small-app-dad2fa8898be?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "57e0cedc9a52",
+      "title": "Keeping live video playing on a bad connection",
+      "url": "https://proandroiddev.com/keeping-live-video-playing-on-a-bad-connection-24b3e30087a3?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "7325953124e5",
+      "title": "That App Idea You’ve Been Putting Off?",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "91cf62c4078a",
+      "title": "Debugging Android performance with Perfetto and Coroutines: Start with the trace",
+      "url": "https://proandroiddev.com/debugging-android-performance-with-perfetto-and-coroutines-start-with-the-trace-9f56194c7289?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "217a984a62e7",
+      "title": "Your Phone Can Now Make Split-Second Decisions, Without Writing a Single Word",
+      "url": "https://proandroiddev.com/your-phone-can-now-make-split-second-decisions-without-writing-a-single-word-d23ed4820d7e?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "43a3160eb801",
+      "title": "Biometric Compose 1.4.0 Is Stable: Zero-Boilerplate Auth Tested on Android",
+      "url": "https://proandroiddev.com/biometric-compose-1-4-0-is-stable-zero-boilerplate-auth-tested-on-android-eb6eec13c1a9?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "d8c186d21f97",
+      "title": "Jetpack Compose Lifecycle: Enter, Recompose, Leave",
+      "url": "https://proandroiddev.com/jetpack-compose-lifecycle-enter-recompose-leave-91f40d49fe08?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "7555f34698a2",
+      "title": "Compose State Just Left the UI: Jetpack AppState",
+      "url": "https://proandroiddev.com/compose-state-just-left-the-ui-jetpack-appstate-4b319e765c41?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    }
+  ],
+  "created_at": "2026-12-21T19:24:02.985153Z"
+}

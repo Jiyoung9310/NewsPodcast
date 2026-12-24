@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[2026-12-17] [안드로이드 데일리 브리프] 코틀린 LTS 도입부터 부트로더 잠금 해제 시민운동까지</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; max-width: 820px; margin: 0 auto; padding: 1.5rem 1rem 4rem; line-height: 1.7; color: #111827; background: #f9fafb; }
+    header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 1.45rem; margin: 0.25rem 0 0.75rem; line-height: 1.35; }
+    .meta { font-size: 0.88rem; color: #6b7280; }
+    audio { width: 100%; margin: 1rem 0 0.75rem; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .btn { display: inline-block; font-size: 0.85rem; padding: 0.35rem 0.75rem; border-radius: 8px; background: #eef2ff; color: #3730a3; text-decoration: none; font-weight: 600; }
+    .toc, .refs { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+    .toc ul, .refs ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+    .chapter { margin-bottom: 2rem; }
+    .chapter h2 { font-size: 1.15rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.35rem; }
+    .turn { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 0.85rem 1rem; margin: 0.65rem 0; }
+    .turn.host { border-left: 4px solid #3ddc84; }
+    .turn.expert { border-left: 4px solid #6366f1; }
+    .speaker { font-size: 0.82rem; font-weight: 700; color: #4b5563; margin-bottom: 0.2rem; }
+    .reaction { display: inline-block; background: #fef3c7; color: #92400e; font-size: 0.82rem; padding: 0.05rem 0.45rem; border-radius: 999px; margin: 0 0.2rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.86em; }
+    .source { color: #6b7280; font-size: 0.88em; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111827; color: #f3f4f6; }
+      header, .toc, .refs, .turn { background: #1f2937; border-color: #374151; }
+      .meta, .speaker, .source { color: #9ca3af; }
+      code { background: #374151; }
+      .btn { background: #312e81; color: #e0e7ff; }
+      .reaction { background: #78350f; color: #fde68a; }
+    }
+  </style>
+</head>
+<body>
+  <header id="intro">
+    <div class="meta">[android] · 2026-12-17 · 12:21 · TTS: gemini</div>
+    <h1>[안드로이드 데일리 브리프] 코틀린 LTS 도입부터 부트로더 잠금 해제 시민운동까지</h1>
+    <p>이번 에피소드에서는 코틀린의 새로운 유료 보안 지원 프로그램인 LTS 도입 소식과 구글 플레이 2026 결산, 그리고 스마트폰 운영체제 선택권을 요구하는 &#x27;Own Your Phone&#x27; 시민운동의 의미를 심층 분석합니다.</p>
+    <audio controls preload="metadata" src="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-17/android-2026-12-17.mp3"></audio>
+    <div class="downloads">
+      <a class="btn" href="transcript.txt" download>📄 YouTube 자막 업로드용 (.txt)</a>
+      <a class="btn" href="transcript.vtt" download>💬 WebVTT 자막 (.vtt)</a>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <strong>챕터 목차</strong>
+    <ul>
+      <li><a href="#intro"><code>00:00</code> 인트로</a></li><li><a href="#ch-1"><code>00:02</code> 1. 오프닝 &amp; 모바일 헤드라인</a></li><li><a href="#ch-2"><code>01:18</code> 2. JetBrains의 Kotlin Long-Term Security Support 발표와 엔터프라이즈의 현실</a></li><li><a href="#ch-3"><code>07:42</code> 3. Own Your Phone: 스마트폰 부트로더 잠금 해제 시민운동</a></li><li><a href="#ch-4"><code>10:25</code> 4. 아마존 포토에 들어간 알렉사 AI 검색과 모바일 UX의 변화</a></li>
+    </ul>
+  </nav>
+
+  <section id="ch-1" class="chapter"><h2><code>00:02</code> 1. 오프닝 &amp; 모바일 헤드라인</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">준호 님, 오늘 구글 플레이 2026 연말 결산 리포트 올라온 거 보셨어요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아 네, 아침에 커피 마시면서 봤죠. 글로벌 활성 사용자 수가 벌써 30억 명을 넘겼더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">30억 명이요? <span class="reaction">진짜 어마어마하네요</span> 숫자도 놀라운데, 저는 스토어 안에서 앱을 찾는 방식이 완전 바뀐 게 더 눈에 띄더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 이제 단순 키워드 검색이 아니라 Ask Play라는 대화형 AI 탐색이 기본이 됐잖아요. 사용자가 자기 상황을 자연어로 설명하면 딱 맞는 앱을 찾아주니까요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">거기에 세로형 숏폼 영상인 Play Shorts까지 들어갔잖아요. <span class="reaction">맞아요, 틱톡 느낌으로</span> 우리 개발자들도 이제 스토어 등록 정보나 스크린샷만 신경 쓸 게 아니라 숏폼 비디오 에셋까지 필수로 챙겨야겠더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 게다가 Gemini 앱 안에서 바로 앱 콘텐츠가 디스커버리되거나, 스마트폰을 넘어 Android XR이랑 차량용 OS까지 폼팩터 확장이 엄청 빨라졌어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">진짜 모바일 화면 하나에만 갇혀 있으면 안 되는 시대가 온 것 같아요. 오늘 다룰 내용들도 이 생태계 변화랑 아주 깊게 엮여 있죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그럼요. 코틀린의 새로운 LTS 유료 지원 모델부터 스마트폰 부트로더 잠금 해제 권리를 둘러싼 뜨거운 이슈까지 오늘 하나씩 제대로 풀어보시죠.</div></div></section><section id="ch-2" class="chapter"><h2><code>01:18</code> 2. JetBrains의 Kotlin Long-Term Security Support 발표와 엔터프라이즈의 현실</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">자, 그럼 두 번째 이야기로 넘어가볼게요. 이번에 JetBrains에서 Kotlin LTS, 그러니까 Long-Term Security Support라는 유료 구독 모델을 새로 발표했더라고요. <span class="reaction">어, 이거 보셨어요?</span></div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, 당연히 봤죠. 솔직히 소식 처음 접했을 때는 오 드디어 올 게 왔구나 싶었어요. Java 진영에서 Oracle JDK나 Red Hat OpenJDK 쓰듯이, Kotlin도 이제 완벽하게 엔터프라이즈 시장을 겨냥하는 비즈니스 모델을 가동하기 시작한 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요. 사실 우리 모바일 앱이나 백엔드 개발하다 보면 새 버전 나올 때마다 바로바로 올리고 싶지만 현실은 전혀 안 그렇잖아요. 그 이유를 JetBrains 공식 블로그에서도 아주 정확하게 짚었더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그쵸. 대규모 프로덕션 프로젝트에서는 Kotlin 버전 하나 올리는 게 절대 단순한 숫자 범프업이 아니거든요. <span class="reaction">아 맞다, 진짜 고생하죠.</span> Kotlin을 올리려면 Gradle 버전도 같이 올려야 하고, Android Gradle Plugin이나 Compose Compiler 호환성까지 싹 다 맞춰야 하잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요. 게다가 트랜시티브 디펜던시, 즉 간접 의존성들도 다 엮여 있어서 빌드 스크립트 조금만 건드려도 사방에서 컴파일 에러가 터지곤 하죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">거기서 안 끝나죠. 내부 라이브러리들 바이너리 호환성 체크해야 하고, 멀티모듈 프로젝트 전체에 걸쳐서 회귀 테스트를 처음부터 끝까지 다 돌려야 하니까요. 팀 리소스가 순식간에 몇 주씩 증발해버립니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">게다가 결제나 뱅킹, 핀테크나 의료처럼 규제 심한 도메인은 버전 하나 바꾸는 것 자체가 재앙이잖아요. 코드 변경점이 생기면 보안 감사나 정부 인증을 아예 처음부터 다시 받아야 할 수도 있으니까요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정확한 지적입니다. 심각한 CVE 보안 취약점이 터져서 패치는 당장 해야 하는데, 그걸 고치자고 대규모 마이그레이션 프로젝트를 몇 달 동안 띄울 수는 없는 노릇이잖아요. 그런 팀들을 위해 나온 게 바로 이번 Kotlin LTS 유료 구독인 거예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 그럼 이 유료 구독을 쓰면 실제로 개발팀은 패치를 어떤 방식으로 받게 되는 건가요? 기존 저장소랑 다른가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">구독자 전용 프라이빗 리포지토리가 따로 제공돼요. 거기를 통해서 팀이 현재 사용 중인 구버전 Kotlin 스택 그대로, 딱 필요한 보안 취약점만 백포팅된 타겟 패치를 받아볼 수 있는 구조입니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오, 백포팅이 핵심이군요. 지원되는 범위도 컴파일러 수준에서 끝나는 건가요, 아니면 다른 라이브러리들도 포함되나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">범위가 생각보다 훨씬 넓더라고요. Kotlin 컴파일러랑 플러그인, 표준 라이브러리는 기본이고요. kotlinx 라이브러리군, 서버 쪽 Ktor, ORM인 Exposed, 심지어 모바일과 데스크톱을 아우르는 Compose Multiplatform까지 지원 범위에 들어갑니다. <span class="reaction">오, Compose Multiplatform까지요?</span></div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와, KMP나 Ktor로 풀스택 엔터프라이즈를 구축해둔 팀들한테는 진짜 실질적인 방패막이가 되어주겠네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. Ktor나 Compose Multiplatform 같은 최신 멀티플랫폼 스택을 회사 핵심 서비스에 도입하고 싶어도, 장기 지원 정책이 불안해서 망설이던 대기업 아키텍트들이 많았거든요. 이번 지원 발표로 그런 불안감이 꽤 해소될 것 같아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그런데 개발자 입장에서 살짝 걱정되는 부분도 있어요. 이렇게 유료 지원이 생기면, 원래 무료로 주던 일반적인 보안 지원을 줄여버리는 건 아닌가 싶기도 하거든요. 설마 그런 건 아니겠죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 부분은 JetBrains에서도 굉장히 명확하게 선을 그어줬어요. 무료 공개 보안 지원은 전혀 축소되지 않고 그대로 유지됩니다. JVM용 Kotlin 표준 라이브러리의 경우, Kotlin 2.4 버전을 시작으로 각 릴리스 라인마다 18개월간의 보안 지원 윈도우를 공식 보장한다고 못 박았거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">각 메이저 마이너 라인마다 1년 반 동안 무료 보안 지원이 유지되는 거네요? 그럼 일반적인 앱 서비스 팀들은 굳이 구독을 고려할 필요가 전혀 없겠군요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, 맞습니다. 6개월이나 1년 주기로 정기 스프린트 잡아서 Kotlin 버전업하고 라이브러리 최신 안정 버전으로 잘 따라가고 있는 팀이라면 무료 지원으로도 충분하고 넘칩니다. 돈 낼 필요가 아예 없어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그렇군요. 그럼 실제로 패치가 릴리스되는 시나리오를 예로 들면 어떤 느낌인가요? 마이그레이션 부담이 정말 제로에 가까운가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">예를 들어 팀의 메인 서비스가 Kotlin 2.2.20 버전에 묶여 있는데 치명적인 보안 이슈가 발견됐다고 쳐보죠. 원래대로라면 상위 메이저 버전인 2.3이나 2.4로 코드를 갈아엎어야만 수정본을 받을 수 있잖아요? <span class="reaction">아 그렇죠, 보통은 새 버전 써야 하죠.</span></div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요, 오픈소스 생태계는 항상 최신 버전으로 마이그레이션하라고 하니까요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">하지만 Kotlin LTS 구독 팀에게는 2.2.20 베이스에 딱 그 보안 패치만 적용된 2.2.21 형태의 호환 패치 릴리스가 전용 저장소로 내려옵니다. 빌드 파일에서 패치 번호 딱 하나만 올리면 끝나는 거예요. API 브레이킹 체인지나 동작 변경에 대한 두려움 없이 안전하게 취약점만 막을 수 있는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">진짜 실무자 입장에서는 야근을 수십 시간 아껴주는 보험 같은 거네요. 그럼 이 구독 프로그램은 정해진 가격표를 보고 바로 결제하는 방식인가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아닙니다. 지금은 초기 단계라 SaaS 결제처럼 바로 카드로 긁는 방식은 아니고요. 개별 팀과의 1:1 상담과 무료 스택 진단 프로세스로 진행돼요. 팀의 기술 스택, 종속성 현황, 릴리스 주기 같은 걸 JetBrains 팀과 먼저 면밀하게 분석하고 나서 맞춤형으로 계약을 맺는 형태더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 철저하게 엔터프라이즈 컨설팅 방식으로 접근하는 거군요. JetBrains도 Kotlin 생태계를 거대한 기업 환경에 안착시키기 위해 공을 많이 들이는 게 느껴지네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 이제 Kotlin이 가볍고 모던한 안드로이드 언어를 넘어서서, 수십 년간 엔터프라이즈를 지배해 온 Java의 영역을 기술적으로나 비즈니스적으로 완전히 대체할 만큼 성숙했다는 상징적인 신호라고 봅니다. 일반 개발자분들은 무료 보안 뉴스레터 구독해두고 CVE 공지만 잘 챙겨보셔도 충분할 것 같네요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">좋은 정리네요! 대규모 레거시를 운영하시는 엔터프라이즈 시니어 분들은 한 번쯤 스택 진단 받아보셔도 좋을 것 같습니다. 자, 그럼 다음 흥미진진한 개발 소식으로 계속 가볼까요? <span class="reaction">오 네, 다음 이야기로 가시죠!</span></div></div></section><section id="ch-3" class="chapter"><h2><code>07:42</code> 3. Own Your Phone: 스마트폰 부트로더 잠금 해제 시민운동</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 다음 소식은 진짜 개발자들 사이에서도 호불호가 엄청 갈리면서도, 동시에 꼭 한번은 짚고 넘어가야 할 거 같아요. 바로 Own Your Phone 시민운동 이야기인데요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 이게 단순히 하드웨어 덕후들만의 움직임이 아니라, 유럽에서 정식으로 유럽시민발의를 준비하고 있는 법적 운동이거든요. 핵심은 우리가 돈 주고 산 스마트폰인데 왜 부트로더가 잠겨 있냐는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">솔직히 스마트폰 살 때 완충 장치나 보안 때문에 당연히 잠겨 있는 거 아닌가 생각했는데, <span class="reaction">아 그게 기업의 의도도 섞여 있는 거죠</span> 이게 소비자 주권이랑 직접 연결된다는 거예요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 제조사가 공식 업데이트를 끊어버리면 하드웨어는 멀쩡한데 기기를 버려야 하잖아요. 이걸 막으려면 커스텀롬이나 대체 OS를 깔아야 하는데, 요즘은 부트로더 자체를 아예 못 열게 막아두거나 열어도 개판이 되니까요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 그럼 구글 플레이 인테그리티 같은 하드웨어 증명 기술도 문제라는 거네요? <span class="reaction">오 정확해요</span> 은행 앱이나 공공 서비스 쓰려면 공식 펌웨어만 써야 하니까 우회로가 아예 막히는 거잖아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">바로 그거예요. 보안이라는 명목 아래서 사실상 사용자가 자기 기기를 통째로 소유하지 못하고 임차해서 쓰는 꼴이 되는 거죠. 그래서 이번 운동에서는 제조사 허가 없이도 보증 유지하면서 부트로더를 열 수 있게 법으로 강제하자고 요구하는 겁니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">환경 문제 측면에서도 이게 엄청 의미가 있겠어요. 매년 멀쩡한 폰들이 소프트웨어 지원 끝났다고 쓰레기통으로 향하는 거 생각하면... <span class="reaction">정말 대단한 전자폐기물이죠</span> 수리할 권리가 이제는 소프트웨어 영역까지 확장되어야 한다는 주장에 완전 공감돼요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">개발자 입장에서도 이런 폐쇄적인 환경은 타이니언스나 오픈소스 생태계에 큰 타격이에요. 대형 하드웨어 기업들이 독점하는 구조 속에서 독창적인 대체 OS나 독립 개발자들이 설 자리가 점점 사라지고 있으니까요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">실무적으로 커스텀롬 올릴 때 가끔 와이드바인 L1 풀리면서 넷플릭스 화질 떨어지는 문제도 그렇고, 이런 제약들이 사용자 경험을 묘하게 갉아먹는단 말이죠. 사용자 지정 키로 다시 잠글 수 있게 해준다면 보안이랑 개방성을 동시에 잡을 수도 있지 않을까요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 제안서 내용도 무조건 다 풀어라는 게 아니라 사용자가 직접 생성한 키로 부트로더를 다시 잠그고 검증할 수 있게 하자는 거거든요. 그렇게 되면 보안성도 어느 정도 챙기면서 오픈소스 생태계도 살릴 수 있는 접점이 생기는 셈이죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">유럽연합에서 이 청원이 100만 명 서명 모아서 정식 입법화까지 간다면 안드로이드 생태계 전체에 진짜 거대한 지각변동이 일어나겠네요. 앞으로 어떻게 진행되는지 우리도 계속 지켜봐야겠어요!</div></div></section><section id="ch-4" class="chapter"><h2><code>10:25</code> 4. 아마존 포토에 들어간 알렉사 AI 검색과 모바일 UX의 변화</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">자, 오늘 마지막으로 가볍게 짚어볼 소식이 하나 더 있죠 <span class="reaction">어떤 거요?</span> 아마존 포토 앱에 알렉사가 들어온대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 알렉사 포토 프레임에 들어갔던 AI 검색 기능이 모바일 앱으로 확장되는 거군요 <span class="reaction">맞아요</span> 사진 수천 장 중에서 수동으로 찾을 필요 없이 그냥 말로 시키면 찾아준다고 하더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">자연어 처리로 검색이 가능한 건데, 예를 들어서 작년에 눈싸움하던 사진 보여줘 하면 알아서 흔들린 거나 중복된 거 걸러내고 제일 잘 나온 것만 골라준대요 <span class="reaction">와, 그거 진짜 편하겠네요</span> 메타데이터 분석해서 작년 가을에 하이킹 갔던 데가 어디지? 하고 물어보면 위치 정보 기반으로 대답도 해준다는 거예요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">이런 걸 보면 요즘 모바일 앱 UX 트렌드가 진짜 빠르게 바뀌고 있다는 게 확 느껴져요. 단순한 버튼 인터페이스에서 이제는 대화형 AI 비서가 앱의 코어 기능을 자연스럽게 감싸는 형태로 진화하고 있잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">안드로이드 앱 개발하는 입장에서도 우리 앱에 저런 대화형 인터페이스나 온디바이스 AI 검색을 어떻게 녹여내야 할지 고민이 참 많아질 것 같아요. 그냥 기능만 나열하는 시대는 정말 끝난 것 같죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 사용자가 굳이 UI를 헤매지 않고 자연스럽게 대화하면서 원하는 결과물을 툭 뽑아내게 만드는 게 앞으로의 UX 경쟁력이 될 겁니다. 특히 이런 기능을 구현할 때 네트워크 지연을 줄이려고 온디바이스 모델과 클라우드 연동을 어떻게 섞을지가 실무에서 정말 중요한 트레이드오프 포인트예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 클라우드로 다 보내면 비용도 문제고 프라이버시 이슈도 있을 테니까요. 오늘 코틀린 LTS부터 알렉사 연동까지 트렌드가 아주 알찼네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">내년에도 굵직한 변화들이 많을 테니까 우리 계속 눈여겨봐야겠어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 준비한 소식들은 여기까지고요, 저희는 다음에는 더 깊이 있고 쓸모 있는 안드로이드 이야기로 찾아오겠습니다. 다들 고생 많으셨고 안녕히 계세요!</div></div></section>
+
+  <section class="refs">
+    <strong>참고 기사</strong>
+    <ul>
+      <li><a href="https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/" target="_blank" rel="noopener">Introducing Kotlin Long-Term Security Support</a> <span class="source">(Kotlin Blog)</span></li>
+<li><a href="https://developer.android.com/blog/posts/notes-from-google-play-2026" target="_blank" rel="noopener">Notes from Google Play 2026: Broader reach, smarter tools, lasting growth</a> <span class="source">(Android Developers Blog)</span></li>
+<li><a href="https://news.hada.io/topic?id=39139&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Own Your Phone - 스마트폰 부트로더 잠금 해제와 운영체제 선택권을 요구하는 시민운동</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search" target="_blank" rel="noopener">Alexa is coming to the Amazon Photos app</a> <span class="source">(The Verge)</span></li>
+    </ul>
+  </section>
+</body>
+</html>
