@@ -1,0 +1,176 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-22",
+  "episode_title": "[AI 데일리 딥다이브] 앤트로픽의 사전학습 연구 제한 논란과 오픈소스 개발자의 선택",
+  "episode_summary": "본 회차에서는 앤트로픽의 모델 사전학습 제한 정책을 둘러싼 업계의 거센 반발과 깃허브 기록 경신 소식을 다루며, 오픈AI의 미공개 모델 GPT-Ada 및 자율 목표 추구 에이전트 실험 이슈를 심층 분석합니다. 또한 타입스크립트 기반 통합 네이티브 언어 Vok와 양자 내성 SSH 키를 지원하는 yubikey-agent 등 개발자 커뮤니티의 뜨거운 화제를 함께 전달합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-22/ai-tech-2026-12-22.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-22/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-22/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-22/transcript.txt",
+  "audio_size_bytes": 14724260,
+  "duration_seconds": 918.2,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 106.91
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 모델 생태계의 거센 지진, 연구 제한과 아키텍처 혁신",
+      "start_seconds": 110.46,
+      "duration_seconds": 208.11
+    },
+    {
+      "chapter_index": 3,
+      "title": "Vok의 충격적인 등장과 에이전트 시대의 보안 이슈",
+      "start_seconds": 320.17,
+      "duration_seconds": 214.2
+    },
+    {
+      "chapter_index": 4,
+      "title": "앤트로픽 반발과 AI 순수과학 혁신",
+      "start_seconds": 535.97,
+      "duration_seconds": 178.68
+    },
+    {
+      "chapter_index": 5,
+      "title": "대규모 AI 인프라와 보안 격변, 그리고 플랫폼 규제의 실제",
+      "start_seconds": 716.25,
+      "duration_seconds": 200.17
+    }
+  ],
+  "articles": [
+    {
+      "id": "8aeb1adae082",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ee4a14d11b68",
+      "title": "OpenAI Voyager 발표 - 기업과 연구기관의 난제 해결에 최신 AI 모델을 활용하는 협력 프로그램",
+      "url": "https://news.hada.io/topic?id=39437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "410a6aecfea5",
+      "title": "Mistral AI CEO, Anthropic의 LLM 사전학습 연구 지원 제한에 “남에게 배운 걸 갚는 방식치곤 별로다”",
+      "url": "https://news.hada.io/topic?id=39427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "5243aef73d70",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ab228bac130d",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "8853ab8e0b61",
+      "title": "Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입",
+      "url": "https://news.hada.io/topic?id=39447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "91633f517f75",
+      "title": "Anthropic은 인류가 누려 온 행운에 종지부를 찍으려 한다",
+      "url": "https://news.hada.io/topic?id=39441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d89bd898a0b4",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News"
+    },
+    {
+      "id": "994b9b733bbf",
+      "title": "Not a great way for paying back what you learned from others",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "source": "Hacker News"
+    },
+    {
+      "id": "087f404ae792",
+      "title": "Show GN: Vok - TypeScript 문법으로 컴파일러·libc·DB·GPU 커널까지 하나로 통합한 네이티브 언어 (Apache-2.0)",
+      "url": "https://news.hada.io/topic?id=39435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "2b633fe67f85",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "e27dc9f11e74",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge"
+    },
+    {
+      "id": "ff4a64a7a2f8",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge"
+    },
+    {
+      "id": "f85bda2df27f",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "Hacker News"
+    },
+    {
+      "id": "f366bde7ebde",
+      "title": "Pi Roam - 에이전트 앱을 함께 만들고 사용하는 공유 작업 공간",
+      "url": "https://news.hada.io/topic?id=39446&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "4c0aca9205ed",
+      "title": "물리학자들, GPT-Ada의 도움으로 수십 년 묵은 난제 해결에 진전",
+      "url": "https://news.hada.io/topic?id=39444&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e8c52165b1a9",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "Hacker News"
+    },
+    {
+      "id": "f550c31e5935",
+      "title": "yubikey-agent, 이제 양자 내성 SSH 키 지원",
+      "url": "https://news.hada.io/topic?id=39439&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "8a26566b32da",
+      "title": "Meta, 사용자가 Muse와 나눈 대화를 엿본다",
+      "url": "https://news.hada.io/topic?id=39438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "9d734ece6570",
+      "title": "Mixture-of-Loops Transformer(MoLT) - 루프 간 KV 메모리를 재사용해 추론 효율을 높이는 트랜스포머",
+      "url": "https://news.hada.io/topic?id=39431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "662dd5da9069",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "source": "Hacker News"
+    }
+  ],
+  "created_at": "2026-12-21T19:33:07.186495Z"
+}

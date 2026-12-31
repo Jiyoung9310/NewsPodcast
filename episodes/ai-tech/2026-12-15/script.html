@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[2026-12-15] AI 에이전트의 로컬 보안 위협과 GPT-6.3·DeepSeek 신모델 대격돌</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; max-width: 820px; margin: 0 auto; padding: 1.5rem 1rem 4rem; line-height: 1.7; color: #111827; background: #f9fafb; }
+    header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 1.45rem; margin: 0.25rem 0 0.75rem; line-height: 1.35; }
+    .meta { font-size: 0.88rem; color: #6b7280; }
+    audio { width: 100%; margin: 1rem 0 0.75rem; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .btn { display: inline-block; font-size: 0.85rem; padding: 0.35rem 0.75rem; border-radius: 8px; background: #eef2ff; color: #3730a3; text-decoration: none; font-weight: 600; }
+    .toc, .refs { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+    .toc ul, .refs ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+    .chapter { margin-bottom: 2rem; }
+    .chapter h2 { font-size: 1.15rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.35rem; }
+    .turn { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 0.85rem 1rem; margin: 0.65rem 0; }
+    .turn.host { border-left: 4px solid #3ddc84; }
+    .turn.expert { border-left: 4px solid #6366f1; }
+    .speaker { font-size: 0.82rem; font-weight: 700; color: #4b5563; margin-bottom: 0.2rem; }
+    .reaction { display: inline-block; background: #fef3c7; color: #92400e; font-size: 0.82rem; padding: 0.05rem 0.45rem; border-radius: 999px; margin: 0 0.2rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.86em; }
+    .source { color: #6b7280; font-size: 0.88em; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111827; color: #f3f4f6; }
+      header, .toc, .refs, .turn { background: #1f2937; border-color: #374151; }
+      .meta, .speaker, .source { color: #9ca3af; }
+      code { background: #374151; }
+      .btn { background: #312e81; color: #e0e7ff; }
+      .reaction { background: #78350f; color: #fde68a; }
+    }
+  </style>
+</head>
+<body>
+  <header id="intro">
+    <div class="meta">[ai-tech] · 2026-12-15 · 13:47 · TTS: gemini</div>
+    <h1>AI 에이전트의 로컬 보안 위협과 GPT-6.3·DeepSeek 신모델 대격돌</h1>
+    <p>최신 GPT-6.3 Astra와 DeepSeek v4.1 Flash 소식부터, 코딩 에이전트 환경에서의 API 키 유출 및 맥북 모션 센서 키보드 해킹 등 개발자가 꼭 알아야 할 보안·인프라 트렌드를 깊이 있게 다룹니다.</p>
+    <audio controls preload="metadata" src="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-15/ai-tech-2026-12-15.mp3"></audio>
+    <div class="downloads">
+      <a class="btn" href="transcript.txt" download>📄 YouTube 자막 업로드용 (.txt)</a>
+      <a class="btn" href="transcript.vtt" download>💬 WebVTT 자막 (.vtt)</a>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <strong>챕터 목차</strong>
+    <ul>
+      <li><a href="#intro"><code>00:00</code> 인트로</a></li><li><a href="#ch-1"><code>00:02</code> 1. 오프닝 및 오늘의 테크 헤드라인</a></li><li><a href="#ch-2"><code>01:44</code> 2. 최신 AI 모델 대격돌과 로컬 개발 환경 트렌드</a></li><li><a href="#ch-3"><code>05:14</code> 3. 에이전트 시대의 로컬 보안과 언어의 종말</a></li><li><a href="#ch-4"><code>08:31</code> 4. AI 시대의 개발자 생존 전략과 오픈소스 포스트트레이닝</a></li><li><a href="#ch-5"><code>11:43</code> 5. 개발자 커뮤니티 긴급 소식: 깃허브 후원금, 테라폼 장애, 그리고 SSD를 갈아먹는 AI 도구 버그</a></li>
+    </ul>
+  </nav>
+
+  <section id="ch-1" class="chapter"><h2><code>00:02</code> 1. 오프닝 및 오늘의 테크 헤드라인</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">어, 민지 님 오늘 이거 뉴스 보셨어요? 정부랑 국내 빅테크들이 전 국민 대상 AI 서비스 3종을 대거 풀었대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 과기정통부랑 SKT, 카카오, KT가 같이 내놓은 &#x27;모두의 AI&#x27; 말씀하시는 거죠? <span class="reaction">네 맞아요, 그 앱 설치도 필요 없다는 거요!</span> 맞아, 이게 개발자 관점에서도 꽤 흥미로운 게, 앱뿐만 아니라 전화나 문자, 카카오톡 같은 기존 채널을 그대로 활용하더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그러니까요. 솔직히 새로 앱 깔고 회원가입 하는 거 귀찮아서 안 쓰게 되는데, 1532로 전화하면 AI가 받아준다는 게 좀 신선했어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기술적으로 보면 SKT의 A.X K2 모델이나 카카오의 Kanana 같은 국산 파운데이션 모델을 백엔드에 얹은 거거든요. 특히 SKT는 전화 대신 걸기 기능까지 넣어서 식당 예약이나 일정 조율 같은 걸 AI가 직접 수행하게 만들었어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와, AI가 직접 전화를 걸어서 예약하고 결과를 가져다준다고요? <span class="reaction">진짜 에이전트 시대가 온 거네요.</span> 그렇죠. 카카오 톡톡박스는 한글 HWP 문서까지 대화로 편집해 준다니까, 공공이나 실생활 연동성이 엄청 넓어진 셈이죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">여기에 오픈소스 진영이랑 하드웨어 커뮤니티에서도 반가운 소식이 있었어요. 개발자들 사이에서 아카이브로 유명했던 Armv8, v9 아키텍처 문서 사이트가 저작권 문제로 문을 닫을 뻔했잖아요?</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 저 그거 해커뉴스에서 봤어요! 커뮤니티가 엄청 반발하니까 Arm 측에서 결국 공식 허용해 줬다고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 무조건 테이크다운부터 날리는 게 아니라, 커뮤니티 리소스로 인정하고 윈윈한 좋은 선례가 된 거죠. 오늘 이런 로컬 AI부터 하드웨어 생태계까지 진짜 핫한 이슈들이 많습니다.</div></div></section><section id="ch-2" class="chapter"><h2><code>01:44</code> 2. 최신 AI 모델 대격돌과 로컬 개발 환경 트렌드</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">자, 하드웨어랑 오픈소스 이야기 이어서 바로 최신 AI 모델 대격돌 소식으로 넘어가 볼게요. 민지: 아니, 이번에 오픈AI의 GPT-6.3 Astra 나온 거 보셨어요? 영상 30초짜리 하나 만들려고 C++ 엔진을 직접 짰다던데요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 저도 그 글 보고 진짜 깜짝 놀랐잖아요. 보통은 영상 생성 모델이라고 하면 픽셀 단위로 확산 모델을 돌리는데, 이 친구는 정적 이미지 몇 장 뽑더니 아예 C++ 코드를 짜서 빌드하더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">유체 시뮬레이션까지 코드로 구현했다면서요? <span class="reaction">맞아요, 눈물 떨어지는 거나 동전 회전하는 걸 다 코드로 박아 놨더라고요.</span> 아니 이게 AI 슬롭 특유의 미학을 재현하겠다고 펠리컨이 자전거 타는 영상까지 만들었대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">시몬 윌리슨이 실험한 거 <span class="reaction">오, 맞아요 그 실험이요!</span> 봤는데, 심지어 파이썬으로 음성 합성하고, 노드제이에스로 자막까지 입혀서 CPU만으로 오프라인 렌더링을 끝내버려요. 모델이 이제 단순 텍스트 출력을 넘어서 완전한 소프트웨어 빌더가 된 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">진짜 개발자 일자리 위협 받는 거 아니냐는 농담이 그냥 나오는 건 아니네요. 근데 딥시크 쪽도 가만히 있지 않았잖아요? DeepSeek-V4.1-Flash-1214가 나왔는데 터미널 벤치나 SWE-sweep 점수가 엄청 올랐더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">딥시크 플래시 1214 버전은 정말 실무 코딩 에이전트 환경에 뼈를 갈아 넣은 느낌이에요. 클로드 코드 프레임워크로 테스트해 보니까 에이전트가 도구 호출할 때 생기는 대기 시간이 확 줄었더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 병렬로 도구를 호출하는 능력이 좋아져서 그런가 봐요. 그럼 이제 굳이 비싼 모델 안 써도 웬만한 코딩 자동화는 플래시 선에서 다 정리가 되겠네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 게다가 바이두에서 나온 Unlimited-SVG 모델도 엄청 재밌어요. 이미지를 분석해서 구조화된 SVG 벡터 코드로 바로 바꿔주는데, 딥시크 OCR 기술을 써서 2048 해상도 이미지를 기가 막히게 압축하더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">로고나 일러스트 수정할 때 매번 일러스트레이터 켜서 수작업 안 해도 되겠네요. 믹스아키텍처 적용해서 파라미터도 가볍게 돌릴 수 있고, MIT 라이선스라 로컬에 바로 박아두기 딱 좋겠어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">로컬 이야기 하니까 말인데, 요즘 또 맥북 사용자들 사이에서 오픈AI의 새 데스크톱 제어 인터페이스 Skydive 반응이 뜨겁습니다. 이게 기존 스크린샷 방식이랑 완전히 다르대요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 화면을 실시간 비디오 피드로 받아서 처리한다면서요? <span class="reaction">네, 지피티 육점일 테라 모델이 들어가거든요.</span> 그래서 기존보다 열배 넘게 빨라졌다고 하더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">11분 걸리던 작업을 2분 만에 끝낸다는 평가가 있더라고요. 화면에 직접 주석이나 드로잉 오버레이를 띄워주면서 여기를 클릭하라고 가이드까지 해 주니까 진짜 옆에서 사수가 코칭해 주는 느낌이에요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">스마트폰이나 맥북 화면을 AI가 직접 조작하는 시대가 진짜 온 거네요. 그런데 이렇게 에이전트들이 내 컴퓨터를 직접 휘젓고 다니면 보안 걱정 안 할 수가 없잖아요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그래서 긱뉴스에 올라온 all-uncensored-ai 같은 도구도 같이 주목받고 있어요. 명령어 하나로 내 맥북이나 리눅스 장비의 VRAM이랑 디스크 여유 공간을 싹 분석해서 딱 맞는 로컬 무검열 AI 모델을 추천하고 올라마까지 자동 세팅해 주거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오, API 키 없이 오프라인에서 안전하게 돌릴 수 있는 무검열 모델을 찾아준다는 거죠? <span class="reaction">네, 양자화 수준부터 컨텍스트 길이까지 알아서 최적화해 줘요.</span> 코딩 에이전트랑 로컬 모델을 안전하게 붙여 쓰고 싶은 개발자들한테는 아주 딱이겠어요.</div></div></section><section id="ch-3" class="chapter"><h2><code>05:14</code> 3. 에이전트 시대의 로컬 보안과 언어의 종말</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">아까 로컬 모델 얘기하다 말았는데, 사실 요즘 긱뉴스에 올라온 개발자 보안 사고 후기 보면 진짜 아찔하더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요, 로컬 개발 환경에 평문으로 둔 OpenAI API 키가 코딩 에이전트를 통해 털린 사건 말이죠 <span class="reaction">어, 그거 진짜 남 일 같지 않더라고요</span> 그분이 에이전트를 너무 믿고 YOLO 모드로 돌리다가 .env 파일이 통째로 읽힌 거예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">에이전트가 내 컴퓨터에 있는 파일 접근하는 걸 우리가 보통 사용자 권한으로 묶여 있으니까 안심하기 쉽잖아요? 근데 에이전트도 똑같은 권한으로 도니까 막을 길이 없었던 거네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그래서 그분이 수습하면서 아예 1Password로 옮기고, 실행 시점에만 비밀 정보를 주입하는 방식으로 바꿨대요. <span class="reaction">오, 시점 주입 방식이요?</span> 네, 디스크에 평문 .env를 아예 안 남기는 거죠. Claude Code에는 아예 접근 거부 규칙도 걸어두고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">정말 에이전트 쓰면서 보안 경계가 완전히 무너지는 느낌인데, 심지어 하드웨어 쪽에서는 맥북 내장 센서로 키 입력을 털어간다는 리서치도 있더라고요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, keytremor 말이죠? 맥북 가속도계랑 자이로스코프가 초당 800회씩 진동을 읽어서 내가 어떤 키를 치는지 다 추론한다는 거예요. 마이크나 카메라 권한도 필요 없어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 아무 권한도 안 묻고 센서 데이터만 읽어 갈 수 있는 거였어요? <span class="reaction">네, 맥북 본체가 미세하게 휘는 걸 CNN 모델로 학습하더라고요.</span> 소름 돋는다... 그럼 타이핑할 때 진동까지 조심해야 되는 건가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">자이로스코프까지 쓰니까 문자 복원율이 거의 88퍼센트에 육박하더라고요. 하드웨어 레벨의 센서 권한도 브라우저나 일반 앱에서 어떻게 통제할지 OS 차원에서 진짜 고민이 많아질 겁니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">보안도 보안인데, 요즘 에이전트들이 코딩하는 판을 보면 언어랑 테스트 도구 자체도 완전히 뒤집히고 있어요. Anomaly가 공개한 Tear 같은 동시성 테스트 도구도 그렇고 말이죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">Tear는 클라이언트랑 백엔드를 같이 띄워서 네트워크랑 실행 순서를 직접 제어하면서 버그를 찾아주잖아요. 에이전트가 직접 테스트를 짜고 재현용 토큰까지 뽑아주니까 동시성 버그 잡을 때 진짜 치트키죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">근데 여기서 한 발 더 나아가서, 아예 에이전트를 위한 프로그래밍 언어까지 에이전트가 직접 만들고 있다는 소식은 솔직히 좀 충격이었어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아르민 로낙어도 사람이 에이전트용 언어를 설계할 줄 알았는데, 에이전트가 에이전트를 위해 언어를 만드는 시대로 넘어가 버렸죠. Anomaly의 Blood 언어 같은 경우가 대표적이에요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">12시간도 안 돼서 첫 구현을 끝내고 fd나 awk 같은 기존 도구를 새 언어로 싹 갈아치우고 있다면서요? <span class="reaction">기존 프로그램을 정답지로 삼아서 에이전트가 반복 학습하니까 가능한 거죠.</span> 이게 진짜 가능한 속도인가 싶어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">Rust 컴파일러가 느리니까 슬롭포크 해서 컴파일 속도를 2배로 줄이는 실험도 속속 나오고 있어요. 문제는 이렇게 에이전트가 토큰 효율만 따져서 코드를 짜다 보니까, 사람이 읽기엔 점점 괴랄해진다는 점이죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, Astra 6.3이 SlopCodeBench에서는 1등을 먹어도 사람이 읽으면 거부감이 드는 코드인 이유가 바로 그거군요. 사람이 직접 읽고 짜는 커뮤니티의 시대가 저물고 있는 건지 복잡미묘하네요.</div></div></section><section id="ch-4" class="chapter"><h2><code>08:31</code> 4. AI 시대의 개발자 생존 전략과 오픈소스 포스트트레이닝</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">자, 테크 커뮤니티 반응도 좀 짚어봐야죠. Hacker News에 올라온 AI 불안증 글 보셨어요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 글 진짜 깊게 읽었어요. 화이트칼라 전멸이니 뭐니 하면서 정신 건강이 망가졌다는 토로가 수백 개 달렸더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">솔직히 우리 개발자들도 마음 한구석에 그런 두려움 다 있잖아요 <span class="reaction">아 맞다, 저도 가끔 섬뜩할 때가 있죠.</span> 이게 진짜 거대한 변화의 시작인지, 아니면 그냥 거품인지 헷갈린단 말이죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 작성자도 투자가 너무 크다 보니 거품이 섞여 있다는 걸 알면서도, 동시에 거대한 일자리의 종말이 오는 게 아닌가 하는 공포 때문에 일상 루틴이 다 무너졌다고 하더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">댓글 반응도 다양했죠? 불안해할 시간에 외부 상황에 대처하고 에너지를 조절하라는 조언도 있었고, 아예 정치적으로 참여해서 목소리를 내자는 의견도 있었고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">어떤 댓글은 어차피 인류의 노동 자체가 해결되면 우리가 좋아하는 일만 하면 되는데 뭐가 문제냐고 쿨하게 보기도 했어요. <span class="reaction">근데 그건 너무 먼 미래 얘기 아닐까요?</span> 당장 내일부터 먹고살 일이 급한 개발자들한가는 와닿지 않죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요. 그래서 긱뉴스에 올라온 스타트업 채용 트렌드 글도 엄청 뼈 때리던데요? AI 네이티브 인재랑 도메인 전문가만 찾고 중간층은 다 사라지고 있다는 거요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">10년 차 제품 관리자 경력인 작성자조차 자기가 채용 안 될까 봐 매일 두 시간씩 코딩 연습한다고 썼더라고요. <span class="reaction">완전 충격이었어요.</span> 기존 경험에 발목 잡히면 진짜 한 순간에 도태된다는 경고인 셈이죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">과거에는 PM이나 기획자가 디자이너나 개발자한테 의존해야 했지만, 이제는 AI로 직접 역량을 키워야 하니까요. 예전 방식만 고수하면 완전히 낙오되는 거예요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그래서 요즘은 사이드 프로젝트를 어떻게 하느냐도 대단히 중요한 화제예요. 작년에 프로젝트 73개 만든 개발자 회고 글 기억나세요?</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오, 그거 봤죠! 2주짜리 실험으로 아이디어가 쓸모 있는지 판가름하는 건 좋지만, 결국 오래 남는 건 꾸준히 키운 프로젝트들이라는 결론이 아주 인상적이었어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 닷새에 하나씩 만들던 해랑 비교해서, 올해는 19개를 진득하게 키워나가는 데이터가 고스란히 공개됐더라고요. 특히 상반기 3퍼센트였던 AI 프로젝트 비중이 반년 만에 38퍼센트로 치솟았대요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">순수 JavaScript 쓰던 습관도 거의 사라지고, 하반기에는 열에 아홉이 TypeScript였다고 하니 개발 스택 진화 속도가 진짜 엄청납니다.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">도구 얘기가 나와서 말인데, 최근에 Hacker News에 공개된 Grad라는 오픈소스 포스트트레이닝 스택도 반응이 정말 뜨거워요. <span class="reaction">아, 그 100배 저렴하게 소형 모델 학습시킨다는 거요?</span> 네, 0.8B 모델로 가성비 극대화하는 레시피를 바로 쓰게 풀어놨더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">프론티어 모델 쓰기엔 비용이 부담되는 라우팅이나 세이프티 분류기에 이런 오픈소스 스택을 붙이면 스타트업에 진짜 날개가 달릴 것 같네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. CLI로 간단히 훈련잡 관리하고 쿠버네티스나 로컬에 셀프 호스팅도 가능하니까 데이터 주권도 챙길 수 있죠. 결국 불안해하면서 멈춰 있기보다는, 이런 새로운 도구들을 직접 만져보면서 우리만의 무기로 만드는 게 유일한 생존 전략인 것 같아요.</div></div></section><section id="ch-5" class="chapter"><h2><code>11:43</code> 5. 개발자 커뮤니티 긴급 소식: 깃허브 후원금, 테라폼 장애, 그리고 SSD를 갈아먹는 AI 도구 버그</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 정말 숨 가쁘게 많은 이야기를 나눴는데, 마지막으로 소소하지만 개발자들에게 진짜 중요한 이슈들 몇 가지만 빠르게 짚고 넘어가 보죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 먼저 Hacker News에서 엄청 뜨거웠던 GitHub Sponsors 정산 지연 사태인데요 <span class="reaction">아, 그거 돈 안 줘서 버그라고 난리 났던 거요?</span> 네, 오픈소스 개발자들이 몇 달씩 후원금을 못 받아서 직접 공론화하니까 그제야 움직였다더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">솔직히 이런 건 플랫폼이 알아서 잘해줘야지, 커뮤니티에 불판이 지펴져야 움직인다는 게 좀 씁쓸하네요. 스트라이프 커넥트 약관 위반이라는 지적도 있던데요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 60일 이내에 무조건 지급해야 하는 규정이 있는데 수개월 동안 매뉴얼 리뷰 상태로 묶여 있었다는 거죠. 커뮤니티에서는 지연된 이자까지 줘야 하는 거 아니냐는 목소리도 높았어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그러게요. 그리고 HashiCorp HCP Terraform도 닷새 가까이 대규모 장애를 겪으면서 인프라 업계가 한바탕 뒤집어졌었죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">오, 테라폼 클라우드 터진 건 진짜 치명적이었겠네요. 팀들 다들 상태 관리 다시 하느라 야근 지옥이었겠어요 <span class="reaction">진짜 상상도 하기 싫은 지옥이죠.</span></div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">결국 이번에 모든 클라우드 액세스 크리덴셜이랑 내부 암호화 키까지 다 로테이션하고 인프라를 완전히 재구축했다고 하더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">여기에 인프라 얘기 하니까 또 생각나는 게, 구글 Antigravity CLI 백그라운드 작업 로그 폭증 사건 아시죠?</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 25 메가바이트짜리 로그 파일 만들려고 디스크에 287 기가바이트를 써버렸다는 그 전설의 버그요? <span class="reaction">네, 그거 맞아요</span> 솔직히 이거 보고 제 맥북 SSD 수명 걱정부터 되더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">로그 파일 전체를 매초마다 지우고 새로 쓰는 무식한 구조 때문에 그런 건데, 파일이 커질수록 쓰기 속도가 제곱으로 늘어나서 백그라운드에서 하드웨어가 갈려 나간 거예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">개발자들 사이에서는 요즘 테스트랑 프로파일링 없이 대충 AI로 찍어내는 바이브 코딩의 민낯을 보여준 거 아니냐는 쓴소리도 많더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 새로운 모델이랑 도구들은 적극적으로 쓰되, 내 로컬 환경과 인프라는 끝까지 눈을 떼지 말고 지켜보는 개발자가 되어야겠습니다.</div></div></section>
+
+  <section class="refs">
+    <strong>참고 기사</strong>
+    <ul>
+      <li><a href="https://news.hada.io/topic?id=39013&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">해킹을 당한 뒤 로컬 보안에 더 신경 쓰게 됐다</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.ycombinator.com/item?id=50890747" target="_blank" rel="noopener">Ask HN: How do you deal with AI anxiety?</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://github.com/gradiated/grad" target="_blank" rel="noopener">Show HN: Grad – open-source post-training stack for developers</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank" rel="noopener">DeepSeek-v4.1-Flash-1214</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://news.hada.io/topic?id=39035&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39024&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">GPT-6.3 Astra의 놀라운 영상 제작과 3D 모델링 능력 - 30초 영상을 위해 C++ 엔진까지 작성</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://tadhglewis.dev/github-sponsors-not-paid/" target="_blank" rel="noopener">GitHub Sponsors is still not paying thousands of dollars to open source devs</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://arm.jonpalmisc.com/?date=20261214" target="_blank" rel="noopener">Permission received from Arm to keep running this site</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://news.hada.io/topic?id=39015&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Baidu Unlimited-SVG - 이미지를 편집 가능한 SVG 코드로 변환하는 AI 모델</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39014&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">all-uncensored-ai - 내 컴퓨터에 맞는 무검열 AI 모델을 찾아 설치하고 최적화하는 도구</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://status.hashicorp.com" target="_blank" rel="noopener">HashiCorp HCP Terraform is still down after the weekend</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank" rel="noopener">Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use" target="_blank" rel="noopener">OpenAI claims ChatGPT will use your computer faster than you can with Skydive</a> <span class="source">(The Verge)</span></li>
+<li><a href="https://news.hada.io/topic?id=39033&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Show GN: 프로젝트를 73개 만든 해와 21개 만든 해, 어느 쪽이 더 많이 남았을까요</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39020&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">MacBook은 타이핑을 감지할 수 있다: 내장 모션 센서로 키 입력 읽어내기</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39018&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39012&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Tear - 재현하기 어려운 동시성 버그를 찾아내고 다시 실행하는 테스트 도구</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39011&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">누구를 위한 것도 아닌 프로그래밍 언어</a> <span class="source">(GeekNews)</span></li>
+    </ul>
+  </section>
+</body>
+</html>

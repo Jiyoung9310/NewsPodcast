@@ -1,0 +1,164 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-28",
+  "episode_title": "AI 시대의 명암: 규라레루부터 EUV 반도체 전쟁, 그리고 오픈소스 AI 인프라까지",
+  "episode_summary": "일본의 올해의 신조어 '규라레루'로 조명된 AI 고용 불안과 규제 동향부터, 엔비디아의 EUV 칩 독점 현황, Qwen3-32B의 버퍼 오버플로 뉴런 분석, 그리고 오픈소스 AI 생태계를 지키기 위한 조합원 중심의 셀프 호스팅 움직임까지 심층적으로 다룹니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-28/ai-tech-2026-12-28.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-28/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-28/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-28/transcript.txt",
+  "audio_size_bytes": 17463250,
+  "duration_seconds": 1089.23,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 116.57
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 모델 내부 해부학과 로컬 개발 도구, 그리고 암호화 규제 트렌드",
+      "start_seconds": 120.12,
+      "duration_seconds": 292.16
+    },
+    {
+      "chapter_index": 3,
+      "title": "EUV 하드웨어 병목과 개발자들의 셀프 호스팅 반란",
+      "start_seconds": 413.88,
+      "duration_seconds": 238.63
+    },
+    {
+      "chapter_index": 4,
+      "title": "Obsidian 2026 설문 조사와 크리에이티브 코딩 언어 Dither",
+      "start_seconds": 654.11,
+      "duration_seconds": 235.51
+    },
+    {
+      "chapter_index": 5,
+      "title": "퀵 라운드업 & 클로징",
+      "start_seconds": 891.22,
+      "duration_seconds": 196.23
+    }
+  ],
+  "articles": [
+    {
+      "id": "6c459b8e1c85",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News"
+    },
+    {
+      "id": "057cf5e360ec",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News"
+    },
+    {
+      "id": "e5ef769feac5",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "1ca1e00b05b5",
+      "title": "OSAI Defense - 나를 통제하는 AI가 아닌 내가 통제하는 AI",
+      "url": "https://news.hada.io/topic?id=39797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "28c997a4ce3b",
+      "title": "CosyAI, 조합원이 GPU 서버를 공동 소유하는 AI 셀프 호스팅",
+      "url": "https://news.hada.io/topic?id=39796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "4a6fa29a0233",
+      "title": "Show GN: ImageWorker – Python 없이 실행하는 로컬 AI 이미지·동영상 생성 도구",
+      "url": "https://news.hada.io/topic?id=39793&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "106d30ab895e",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News"
+    },
+    {
+      "id": "10a5c9276645",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "c9ddb7f606a9",
+      "title": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
+      "url": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6880b7f1dd09",
+      "title": "AI에 밀리다? 일본 산세이도가 뽑은 올해의 신조어 ‘규라레루’",
+      "url": "https://news.hada.io/topic?id=39790&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "914a01f3fe2f",
+      "title": "Obsidian 2026 설문, 응답자 절반이 노트 협업에 관심",
+      "url": "https://news.hada.io/topic?id=39788&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "f3fa97c69a18",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "source": "Hacker News"
+    },
+    {
+      "id": "bd0f9bb7dc06",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "c520d849ce45",
+      "title": "Qwen3-32B의 버퍼 오버플로 탐지는 뉴런 56개에 집중돼 있을까?",
+      "url": "https://news.hada.io/topic?id=39780&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c18ff4c91d60",
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "02a3bd807f4a",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News"
+    },
+    {
+      "id": "86864214d04f",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ddb215879aa2",
+      "title": "Ask HN: 깊이 있거나 우아하거나 아름다운 설명 중 가장 좋아하는 건 무엇인가요?",
+      "url": "https://news.hada.io/topic?id=39801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d09d1d9d71a0",
+      "title": "Dither - 셰이더로도 컴파일할 수 있는 크리에이티브 코딩 언어",
+      "url": "https://news.hada.io/topic?id=39799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-27T19:28:34.058127Z"
+}

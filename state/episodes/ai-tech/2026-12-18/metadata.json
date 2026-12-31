@@ -1,0 +1,140 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-18",
+  "episode_title": "AI 에이전트의 과학적 가설 검증과 미스트랄 신모델 딥다이브: 개발자가 주목해야 할 2026 테크 트렌드",
+  "episode_summary": "Anthropic의 생물학 가설 검증 프로젝트부터 미스트랄의 초소형 오픈 웨이트 모델, 그리고 개발 현장에서 마주한 AI 안전성 및 인프라 정지 사태까지 최신 AI와 테크 생태계의 핵심 이슈를 깊이 있게 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-18/ai-tech-2026-12-18.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-18/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-18/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-18/transcript.txt",
+  "audio_size_bytes": 16861597,
+  "duration_seconds": 1051.66,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "클로드의 생물학 가설과 미스트랄 신모델",
+      "start_seconds": 1.95,
+      "duration_seconds": 136.44
+    },
+    {
+      "chapter_index": 2,
+      "title": "에이전트가 과학을 하고 시계를 읽으며 문서까지 맞추는 시대",
+      "start_seconds": 139.99,
+      "duration_seconds": 265.99
+    },
+    {
+      "chapter_index": 3,
+      "title": "에이전트 시대의 인프라 공포부터 폰트 커스텀, 그리고 Go 1.28까지",
+      "start_seconds": 407.58,
+      "duration_seconds": 284.92
+    },
+    {
+      "chapter_index": 4,
+      "title": "화웨이 GPU 필터링 해프닝부터 구글 계정 소실 공포, 그리고 캐나다 C-22 법안까지",
+      "start_seconds": 694.1,
+      "duration_seconds": 216.43
+    },
+    {
+      "chapter_index": 5,
+      "title": "1Password 취약점과 브라우저 확장 프로그램의 구조적 보안 리스크",
+      "start_seconds": 912.13,
+      "duration_seconds": 137.74
+    }
+  ],
+  "articles": [
+    {
+      "id": "7d1dc7877205",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News"
+    },
+    {
+      "id": "b19baf9bb12b",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "source": "Hacker News"
+    },
+    {
+      "id": "47b5efd2ded7",
+      "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+      "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "cdea46f8a102",
+      "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+      "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "db8efbb1d883",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "Hacker News"
+    },
+    {
+      "id": "281665a11573",
+      "title": "난시에 맞춰 코딩 폰트 진화시키기",
+      "url": "https://news.hada.io/topic?id=39211&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "8a4d6e53a5bf",
+      "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+      "url": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "bbe6d5e6ee1f",
+      "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
+      "url": "https://news.hada.io/topic?id=39195&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "18fbd1e7c411",
+      "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+      "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d186a1628d6b",
+      "title": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
+      "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "300ee815829e",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News"
+    },
+    {
+      "id": "842499eaec47",
+      "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
+      "url": "https://news.hada.io/topic?id=39199&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d0a1d6cf44c1",
+      "title": "Go 1.28 Release Candidate is released",
+      "url": "https://go.dev/doc/go1.28",
+      "source": "Hacker News"
+    },
+    {
+      "id": "eeeb007f8125",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "afe71fb34d27",
+      "title": "USB LiDAR - 6축 IMU를 통합한 소형 USB-C 라이다 보드",
+      "url": "https://news.hada.io/topic?id=39210&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-18T07:42:20.221047Z"
+}

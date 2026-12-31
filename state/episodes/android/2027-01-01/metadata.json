@@ -1,0 +1,68 @@
+{
+  "topic": "android",
+  "date": "2027-01-01",
+  "episode_title": "안드로이드 개발자를 위한 CMP 전환 전략 및 제로탭 로그인 가이드",
+  "episode_summary": "최신 안드로이드 생태계의 핵심 화두인 Compose Multiplatform 마이그레이션 방법론부터 제로탭 로그인 복원 가이드, 그리고 오픈소스 크롬 브라우저 배포 이슈까지 깊이 있게 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2027-01-01/android-2027-01-01.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2027-01-01/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2027-01-01/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2027-01-01/transcript.txt",
+  "audio_size_bytes": 11316768,
+  "duration_seconds": 705.46,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 F-Droid의 Chromium 직접 빌드 이슈",
+      "start_seconds": 1.95,
+      "duration_seconds": 82.19
+    },
+    {
+      "chapter_index": 2,
+      "title": "CMP 마이그레이션과 제로탭 로그인",
+      "start_seconds": 85.74,
+      "duration_seconds": 299.59
+    },
+    {
+      "chapter_index": 3,
+      "title": "앱 초기화 무한 크래시 방어 전략과 실무 가이드",
+      "start_seconds": 386.93,
+      "duration_seconds": 203.28
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 및 클로징",
+      "start_seconds": 591.81,
+      "duration_seconds": 111.86
+    }
+  ],
+  "articles": [
+    {
+      "id": "2a4698f24b63",
+      "title": "F-Droid가 안드로이드용 Chromium을 직접 빌드해 배포",
+      "url": "https://news.hada.io/topic?id=40083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6aa5206beff4",
+      "title": "Migrating Android to Compose Multiplatform",
+      "url": "https://proandroiddev.com/migrating-android-to-compose-multiplatform-f53c58e8ba06?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "98f3c3c61d23",
+      "title": "Zero-Tap Sign-In Restoration: A Complete Guide for Android Developers",
+      "url": "https://proandroiddev.com/zero-tap-sign-in-restoration-a-complete-guide-for-android-developers-c9cdd7ad6739?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "6d15d547cf79",
+      "title": "The Startup Crashes Your Kill Switch Never Sees",
+      "url": "https://proandroiddev.com/the-startup-crashes-your-kill-switch-never-sees-77d004413932?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    }
+  ],
+  "created_at": "2026-12-31T19:14:00.089047Z"
+}

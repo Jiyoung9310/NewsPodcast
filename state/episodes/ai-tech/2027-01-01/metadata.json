@@ -1,0 +1,152 @@
+{
+  "topic": "ai-tech",
+  "date": "2027-01-01",
+  "episode_title": "[AI 데일리 딥다이브] Claude 데스크톱 프라이버시 논란부터 AI 성능 엔지니어링까지",
+  "episode_summary": "최근 불거진 앤트로픽 Claude Desktop의 프라이버시 침해 및 외부 전송 논란과 챗GPT 데스크톱의 로컬 코드 전송 문제를 집중 분석하고, 성능 엔지니어링을 혁신하는 AI 프롬프트와 커뮤니티의 흥미로운 가십들을 살펴봅니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2027-01-01/ai-tech-2027-01-01.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2027-01-01/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2027-01-01/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2027-01-01/transcript.txt",
+  "audio_size_bytes": 14548808,
+  "duration_seconds": 907.26,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "New Year Tech Trends and SpaceX AI Controversy",
+      "start_seconds": 1.95,
+      "duration_seconds": 118.7
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 에이전트와 실무 개발 도구의 진화",
+      "start_seconds": 122.25,
+      "duration_seconds": 222.75
+    },
+    {
+      "chapter_index": 3,
+      "title": "AI 데스크톱 앱의 배신과 빅테크 리더들의 거침없는 발언들",
+      "start_seconds": 346.6,
+      "duration_seconds": 169.71
+    },
+    {
+      "chapter_index": 4,
+      "title": "AI 스팸봇의 피싱 피습부터 캘리포니아 규제 지옥까지",
+      "start_seconds": 517.91,
+      "duration_seconds": 175.93
+    },
+    {
+      "chapter_index": 5,
+      "title": "암호화 패러다임 전환과 인터넷 서브컬처의 거대한 변화",
+      "start_seconds": 695.44,
+      "duration_seconds": 210.04
+    }
+  ],
+  "articles": [
+    {
+      "id": "7a965c76829d",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "5a1039f1e4c7",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News"
+    },
+    {
+      "id": "b898c8d23654",
+      "title": "프롬프트 두 번으로 성능 분석부터 최적화 PR까지",
+      "url": "https://news.hada.io/topic?id=40086&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "077b97c191b2",
+      "title": "Show GN: Agent Dog - Claude Code, Codex 사용량과 한도를 보여주는 앱",
+      "url": "https://news.hada.io/topic?id=40066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a1c598a183e1",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News"
+    },
+    {
+      "id": "73876b3bbb02",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News"
+    },
+    {
+      "id": "52b2a2f44411",
+      "title": "캘리포니아, 숨은 워터마크를 넣지 않는 무료 AI 도구도 배포 금지",
+      "url": "https://news.hada.io/topic?id=40087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "003051b74f19",
+      "title": "방금 lemmy.1095.me 스팸봇을 속여 960달러를 훔쳤다",
+      "url": "https://news.hada.io/topic?id=40084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a3a4c7ebd9ca",
+      "title": "Anthropic이 Claude Desktop으로 고객 PC를 무단 검사했다며 집단소송 제기",
+      "url": "https://news.hada.io/topic?id=40080&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3adf22657753",
+      "title": "tgk - 터미널과 코딩 에이전트에 대화형 그래픽을 띄우는 도구",
+      "url": "https://news.hada.io/topic?id=40077&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "5be2e8ff65f0",
+      "title": "Claude Desktop이 개인 대화 제목을 외부 사기 탐지 업체에 전송한 기록 발견",
+      "url": "https://news.hada.io/topic?id=40071&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3627a49a7382",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News"
+    },
+    {
+      "id": "6aaf863ea7ab",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "source": "Hacker News"
+    },
+    {
+      "id": "c4bf874b64dc",
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "source": "Hacker News"
+    },
+    {
+      "id": "64160290c486",
+      "title": "메타 AI 총괄이 “우린 저능아”라며 AI가 인간을 대체할 것이라 말해",
+      "url": "https://news.hada.io/topic?id=40085&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "97293cd7a490",
+      "title": "스리랑카 학원에서 수백 명이 영국을 겨냥한 AI 혐오 영상 제작을 배운다",
+      "url": "https://news.hada.io/topic?id=40073&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c6a468c856a0",
+      "title": "Computer, please - SSH 키 하나로 쓰는 개인용 리눅스 컴퓨터",
+      "url": "https://news.hada.io/topic?id=40067&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-31T19:20:42.373149Z"
+}

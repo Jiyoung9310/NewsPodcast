@@ -1,0 +1,134 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-09",
+  "episode_title": "에이전트가 주도하는 코딩 생태계와 AI 보안 규제의 딜레마",
+  "episode_summary": "Copilot Fusion과 OpenRouter 통계로 살펴본 에이전트 중심의 소프트웨어 개발 패러다임 변화를 짚어봅니다. 동시에 AI 취약점 탐지와 암호학 연구 제한을 둘러싼 빅테크의 규제 논쟁, 그리고 격변의 시대를 살아가는 개발자들의 번아웃과 회고를 깊이 있게 다룹니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-09/ai-tech-2026-12-09.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-09/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-09/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-09/transcript.txt",
+  "audio_size_bytes": 29385315,
+  "duration_seconds": 1833.61,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 115.13
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 모델·에이전트·개발자 도구 심층 분석",
+      "start_seconds": 118.68,
+      "duration_seconds": 635.88
+    },
+    {
+      "chapter_index": 3,
+      "title": "소프트웨어 엔지니어링 & 빅테크 트렌드",
+      "start_seconds": 756.16,
+      "duration_seconds": 549.1
+    },
+    {
+      "chapter_index": 4,
+      "title": "GeekNews & Hacker News 커뮤니티 화제와 댓글 인사이트",
+      "start_seconds": 1306.86,
+      "duration_seconds": 394.05
+    },
+    {
+      "chapter_index": 5,
+      "title": "시큐리티 이슈와 오픈소스의 대전환",
+      "start_seconds": 1702.51,
+      "duration_seconds": 129.32
+    }
+  ],
+  "articles": [
+    {
+      "id": "5c75a4f5deff",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "Hacker News"
+    },
+    {
+      "id": "4d5c0d95dc9d",
+      "title": "Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트",
+      "url": "https://news.hada.io/topic?id=38623&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "fffcdf5e83d1",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News"
+    },
+    {
+      "id": "e3e5d9bf09ae",
+      "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
+      "url": "https://news.hada.io/topic?id=38624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "dec3337abfe6",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News"
+    },
+    {
+      "id": "bfc5c7815a20",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "Hacker News"
+    },
+    {
+      "id": "e71fc6fee747",
+      "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
+      "url": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "efd6c759b2a2",
+      "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
+      "url": "https://news.hada.io/topic?id=38642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "9f85edde3b44",
+      "title": "Vega - 영상으로 3D 공간을 재구성하고 카메라 위치를 찾는 물리 AI 기반 모델",
+      "url": "https://news.hada.io/topic?id=38625&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d5907c1767f9",
+      "title": "Record number of downloads and donations for LibreOffice",
+      "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "044381088b12",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "a6b82907da2f",
+      "title": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
+      "url": "https://news.hada.io/topic?id=38633&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "04f001b4b325",
+      "title": "로컬 LLM으로 개발할 시대가 왔나?",
+      "url": "https://news.hada.io/topic?id=38628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "18227d1c9c0c",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica"
+    }
+  ],
+  "created_at": "2026-12-09T02:57:15.280502Z"
+}

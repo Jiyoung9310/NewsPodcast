@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[2026-12-28] [안드로이드 브리프] Claude Code 실무 세팅부터 OkHttp HttpEngine, 온디바이스 AI 가드레일, 샤잠 알고리즘까지</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; max-width: 820px; margin: 0 auto; padding: 1.5rem 1rem 4rem; line-height: 1.7; color: #111827; background: #f9fafb; }
+    header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 1.45rem; margin: 0.25rem 0 0.75rem; line-height: 1.35; }
+    .meta { font-size: 0.88rem; color: #6b7280; }
+    audio { width: 100%; margin: 1rem 0 0.75rem; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .btn { display: inline-block; font-size: 0.85rem; padding: 0.35rem 0.75rem; border-radius: 8px; background: #eef2ff; color: #3730a3; text-decoration: none; font-weight: 600; }
+    .toc, .refs { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+    .toc ul, .refs ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+    .chapter { margin-bottom: 2rem; }
+    .chapter h2 { font-size: 1.15rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.35rem; }
+    .turn { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 0.85rem 1rem; margin: 0.65rem 0; }
+    .turn.host { border-left: 4px solid #3ddc84; }
+    .turn.expert { border-left: 4px solid #6366f1; }
+    .speaker { font-size: 0.82rem; font-weight: 700; color: #4b5563; margin-bottom: 0.2rem; }
+    .reaction { display: inline-block; background: #fef3c7; color: #92400e; font-size: 0.82rem; padding: 0.05rem 0.45rem; border-radius: 999px; margin: 0 0.2rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.86em; }
+    .source { color: #6b7280; font-size: 0.88em; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111827; color: #f3f4f6; }
+      header, .toc, .refs, .turn { background: #1f2937; border-color: #374151; }
+      .meta, .speaker, .source { color: #9ca3af; }
+      code { background: #374151; }
+      .btn { background: #312e81; color: #e0e7ff; }
+      .reaction { background: #78350f; color: #fde68a; }
+    }
+  </style>
+</head>
+<body>
+  <header id="intro">
+    <div class="meta">[android] · 2026-12-28 · 10:03 · TTS: gemini</div>
+    <h1>[안드로이드 브리프] Claude Code 실무 세팅부터 OkHttp HttpEngine, 온디바이스 AI 가드레일, 샤잠 알고리즘까지</h1>
+    <p>최신 안드로이드 개발 트렌드를 짚어봅니다. Claude Code CLI 실무 연동 팁, OkHttp-HttpEngine 알파 버전의 네트워크 폴백 분석, 코틀린 기반 모바일 AI 에이전트 보안 가드레일, 그리고 샤잠의 오디오 핑거프린팅 원리를 Kotlin으로 구현하는 심층 아키텍처를 다룹니다.</p>
+    <audio controls preload="metadata" src="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-28/android-2026-12-28.mp3"></audio>
+    <div class="downloads">
+      <a class="btn" href="transcript.txt" download>📄 YouTube 자막 업로드용 (.txt)</a>
+      <a class="btn" href="transcript.vtt" download>💬 WebVTT 자막 (.vtt)</a>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <strong>챕터 목차</strong>
+    <ul>
+      <li><a href="#intro"><code>00:00</code> 인트로</a></li><li><a href="#ch-1"><code>00:02</code> 1. 오프닝 및 모바일 네트워크 생태계 동향</a></li><li><a href="#ch-2"><code>01:42</code> 2. OkHttp-HttpEngine 알파 버전의 명암과 실무 마이그레이션 전략</a></li><li><a href="#ch-3"><code>04:48</code> 3. 안드로이드 AI 개발의 현실: CLI 에이전트부터 오디오 핑거프린팅까지</a></li><li><a href="#ch-4"><code>08:21</code> 4. 오늘의 테크 토크 마무리와 실무 인사이트</a></li>
+    </ul>
+  </nav>
+
+  <section id="ch-1" class="chapter"><h2><code>00:02</code> 1. 오프닝 및 모바일 네트워크 생태계 동향</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">어, 준호님 오늘 기사 보셨어요? 구글 메이븐에 완전 새로운 라이브러리가 떴더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 네. `okhttp-httpengine` 알파 버전 말씀하시는 거죠? <span class="reaction">네 맞아요!</span> 저도 보자마자 속으로 헐 했잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">솔직히 레트로핏이랑 옥http 처음 쓸 때부터 네트워크 계층 건드리는 건 정말 일이었잖아요. 이게 정확히 어떤 물건인가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">쉽게 말해서 안드로이드 플랫폼 자체의 `HttpEngine` API랑 기존 옥http를 이어주는 다리예요. 기존 코드는 그대로 두고 통신만 시스템 엔진 태우는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아니 그러면 <span class="reaction">잠깐만요,</span> 레트로핏 인터페이스나 코루틴 콜백 코드들을 다 뜯어고칠 필요가 전혀 없다는 뜻이에요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정답입니다. 옥http 클라이언트의 마지막 애플리케이션 인터셉터로 쏙 들어가거든요. 기존에 쓰던 인증 리프레시나 로깅 인터셉터가 그대로 다 살아남아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오 이거 진짜 실무 개발자들 환장할 소식이네요. 근데 이름이 왜 알파01인가 했더니 역시 조심해서 써야겠군요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 이게 살짝 무서운 게, 옥http에 캐시나 커스텀 DNS가 붙어 있으면 요청이 플랫폼 HttpEngine으로 안 가고 그냥 조용히 기존 옥http로 폴백돼버려요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">어머, 에러 로그도 없이 그냥 조용히요? <span class="reaction">네, 완전히 사일런트게요.</span> 와 그러면 예기치 않게 트래픽 경로가 바뀔 수도 있겠네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그래서 `OnInterceptCallback`으로 지원 안 되는 이유 열네 가지 케이스를 철저히 감시해야 합니다. API 34 이상이나 최신 익스텐션에서 실험적으로만 건드려봐야죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">역시 구글이 주는 신기술은 늘 달콤하지만 껍질을 잘 까봐야 해요. 그럼 우리 잠시 숨 고르고 다음 주제로 넘어가볼까요?</div></div></section><section id="ch-2" class="chapter"><h2><code>01:42</code> 2. OkHttp-HttpEngine 알파 버전의 명암과 실무 마이그레이션 전략</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">자, 그럼 본격적으로 오늘 두 번째 주제로 달료볼까요? 아까 살짝 맛보기로 언급했던 OkHttp-HttpEngine 알파 버전 이거 아주 흥미롭더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 구글 메이븐에 갑자기 툭 튀어나온 아티팩트인데 <span class="reaction">오, 진짜요?</span> 레트로핏이나 기존 오케이http 스택을 통째로 갈아엎지 않고도 안드로이드 플랫폼의 HttpEngine을 쓸 수 있게 만들어주는 브리지예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 기존에 쓰던 인증 인터셉터나 재시도 로직, 로깅 훅들을 그대로 놔둘 수 있다는 거잖아요? <span class="reaction">그렇죠, 그게 핵심이에요.</span> 그럼 개발자 입장에선 마이그레이션 비용이 확 줄어들겠네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 보통 플랫폼 네트워크 API로 넘어가려면 콜백 기반으로 구조를 싹 뜯어고쳐야 하니까 엄두가 안 나거든요. 이건 그냥 애플리케이션 인터셉터 체인의 맨 마지막에 툭 얹기만 하면 됩니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">디펜던시도 보니까 com.google.net 그룹으로 새로 파였더라고요. 근데 아까 우리가 짚고 넘어간 그 사일런트 폴백 문제가 생각보다 엄청 심각해 보여요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">솔직히 그게 제일 무서운 지점이에요. 오케이http 클라이언트에 기존 캐시나 커스텀 DNS, 혹은 CertificatePinner가 설정되어 있으면요 <span class="reaction">어, 어떻게 되는데요?</span> 플랫폼 HttpEngine으로 안 가고 그냥 원래 쓰던 표준 오케이http 트랜스포트로 조용히 빠져버려요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">에러 로그도 없이 말이죠? 와 그러면 우리는 플랫폼 네트워킹 최적화가 적용된 줄 알고 배포했는데, 실상은 그냥 옛날 방식 그대로 돌고 있었던 거네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정답입니다. 그래서 이걸 실무에 그냥 턱 하니 올리면 절대 안 되고, OnInterceptCallback을 붙여서 왜 폴백됐는지 그 이유를 철저하게 감시해야 해요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그 지원 안 되는 이유가 무려 열네 가지나 된다고 하셨잖아요? 어떤 케이스들이 주로 걸리나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">대표적으로 아까 말한 커스텀 DNS나 인증서 피닝 외에도, 특정 요청 헤더나 프록시 설정, 혹은 HTTP 버전 제약 같은 것들이 있어요. 플랫폼 엔진이 처리하기 까다로운 조건이 걸리면 무조건 기각되는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아 그러면 이 열네 가지 UnsupportedReason 케이스를 잡아서 텔레메트리로 전송하는 코드를 필수로 짜야겠네요. 그냥 믿고 맡겼다간 트래픽 프로파일링 데이터가 아주 난리 나겠어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정말 그렇습니다. 그래서 지금 단계에서는 API 34 이상이나 최신 S 익스텐션이 들어간 기기에서만 실험적으로 열어두고, 내부 모니터링 툴과 연동해서 폴백 비율을 꼭 추적해야 해요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">툴체인 덤프도 조심해야죠? 샘플 모듈 보니까 오케이http 안드로이드 버전 5점 5점 영으로 올리면서 빌드 한번 꼬일 뻔했거든요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">오, 그 디테일 캐치하셨네요. 맞아요. OkHttp-HttpEngine 알파01 쓰려면 내부적으로 오케이http 5점대 의존성 맞추는 과정에서 Gradle 싱크가 한 번 출렁할 수 있으니까 사이드 프로젝트나 사내 모듈에서 먼저 충분히 테스트해봐야 합니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">역시 신기술은 겉보기만 번지르르한지 속살까지 꼼꼼히 뜯어봐야 한다는 교훈을 또 얻어가네요. 좋습니다, 그럼 이 기세 이어가서 다음 챕터로 빠르게 넘어가 볼까요?</div></div></section><section id="ch-3" class="chapter"><h2><code>04:48</code> 3. 안드로이드 AI 개발의 현실: CLI 에이전트부터 오디오 핑거프린팅까지</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">좋습니다, 그럼 이 기세 이어가서 다음 챕터로 빠르게 넘어가 볼까요? 최근에 Claude Code CLI랑 구글 안드로이드 CLI를 엮어서 쓰는 개발기들이 보이더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 프로안드로이드데브에 올라온 리콜앱 샌드박스 글 말씀이시죠? <span class="reaction">네 맞아요!</span> 젯팩 컴포즈 프로젝트에 클로드 코드를 15분 만에 세팅하는 가이드였는데, 실무에서 놓치기 쉬운 함정이 꽤 있더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">15분 컷이라니 솔직히 귀가 솔깃했는데, 역시 뭔가 허점이 있었나 보네요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">첫 번째가 바로 하드웨어 체크예요. 삼성 갤럭시 S24 FE 같은 기기 쓰면서 은근히 갤러시 AI 되니까 제미나이 나노도 당연히 되겠지 하잖아요? <span class="reaction">아, 착각하기 딱 좋네요.</span> 막상 칩셋 사양이나 OS 제약 때문에 온디바이스 모델 구동 범위가 달라서 조기 검증 안 하면 나중에 뼈 아픕니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요, 마케팅 문구만 믿고 덜컥 개발 들어갔다간 큰일 나죠. 게다가 안드로이드 스킬들도 40개가 넘는데 이걸 다 깔면 안 된다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">필요한 거 딱 두 개만 골라 써야 지저분하게 파일이 안 흩어집니다. 그리고 CLAUDE.md 규칙 파일도 깃에 야무지게 체크인해둬야 AI 에이전트가 엉뚱한 소스 건드리는 걸 막을 수 있어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">AI 코딩 툴 쓰는 것도 실무 감각이 엄청 필요하군요. 자, 그런데 이렇게 AI를 앱 안에 실제로 넣기 시작하면 보안이나 프라이버시 문제도 골치 아파지잖아요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그래서 커머스나 헬스케어 앱에 LLM 넣을 때 꼭 짚어야 하는 게 두 가지가 있어요. 외부 API로 주민번호나 처방전 번호 같은 민감 정보가 나가는 PII 누출이랑, 사용자가 화면 보고 있는 사이에 장바구니가 바뀌거나 재시도가 일어나는 툴 펜싱 문제죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 그럼 외부 LLM 의존성 없이 코틀린 코루틴이나 메시지 디제스트 같은 순수 코틀린 로직만으로 이걸 디펜더블하게 막을 수 있다는 건가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정답입니다. 베리싱크 프로젝트의 에이전트 가드 모듈 참고해보시면 가관인데요, 온디바이스에서 텍스트 프롬프트 나가기 전에 정규식이나 해시 기반으로 민감 정보를 철저하게 마스킹해버려요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와, 서버 안 거치고 기기 안에서 자체적으로 가드레일을 세우니까 보안 팀에서 훨씬 좋아하겠네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 그리고 또 하나 흥미로운 아티클이 있었는데, 혹시 카페에서 노래 흘러나올 때 샤잠 켜본 적 있으시죠?</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아 당연하죠! 노래가 이미 한참 진행됐는데 내가 중간에 폰을 꺼내서 늑장 부려도 기가 막히게 찾아내더라고요. 그게 도대체 어떻게 가능한 거예요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">에이버리 왕의 2003년 논문 기반으로 오디오 핑거프린팅 원리를 코틀린 코드로 구현한 글인데요. 핵심은 단순 단순 투표 수 카운팅이 아니라 타이밍 오프셋 매칭입니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">타이밍 오프셋이요? 클립 시작점이랑 원본 곡 위치가 다를 텐데요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 예를 들어 내 클립에서 사운드 랜드마크가 2초, 5초, 9초에 찍혔고 원본 트랙 A에서는 102초, 105초, 109초에 찍혔다면요? 단순 횟수만 세면 동점이 나지만, 트랙 위치에서 클립 위치를 각각 빼보면 전부 정확하게 100이라는 오프셋이 나와요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오! 그러니까 오프셋을 빼서 일치하는 숫자가 쫙 몰리는 걸 찾아내면, 원곡의 어느 타이밍에 캡처된 건지 기가 막히게 알아낼 수 있다는 거네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">바로 그거죠. 이걸 코틀린으로 아주 간결하게 짜둔 거라 오디오 처리나 신호 처리 알고리즘에 관심 있는 분들이라면 주말에 가볍게 구현해보기 딱 좋습니다.</div></div></section><section id="ch-4" class="chapter"><h2><code>08:21</code> 4. 오늘의 테크 토크 마무리와 실무 인사이트</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 정말 알차게 달렸네요 <span class="reaction">진짜요</span> Claude Code부터 OkHttp HttpEngine이랑 온디바이스 AI까지 완전 풀코스로 배운 느낌이에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 사실 오늘 다룬 주제들 다 실무에서 바로 써먹거나 아키텍처 고민할 때 엄청 도움 되는 내용들이거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">개인적으로는 Claude Code로 터미널에서 코틀린 코드 짜는 게 제일 신선했어요. 프롬프트 쓸 때 컨텍스트 관리 잘하는 게 요령이라는 거 꼭 기억해둬야겠어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, 터미널 작업 좋아하시는 분들이라면 생산성 확 올라갈 겁니다. 특히 대규모 멀티 모듈 프로젝트에서 의존성 스크립트 수정할 때 엄청 편하더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아 그니까요, 저도 리팩토링할 때 써봤는데 빌드 파일 건드릴 때 실수를 확실히 줄여주더라고요 <span class="reaction">맞죠</span> 그리고 OkHttp HttpEngine 알파 버전도 앞으로 네트워크 계층 커스텀할 때 꼭 주시해야 하죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 플랫폼 기본 네트워크 스택과의 통합이 훨씬 유연해져서, 저수준 소켓 제어나 특수한 로깅 레이어 넣을 때 트레이드오프를 많이 줄여줄 겁니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">온디바이스 AI 에이전트 가드레일도 정말 중요하죠. 앱이 혼자 폭주해서 이상한 짓 안 하도록 방어막 치는 거, 앞으로 필수 개발 역량이 될 것 같아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정답입니다. 사용자 프라이버시를 지키면서도 모델이 엉뚱한 결정을 내리지 않도록 레이턴시와 정확도 사이에서 균형을 잡는 게 요즘 시니어들의 큰 숙제예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 방송 들으시면서 궁금했던 점이나 다뤄줬으면 하는 주제 있으시면 언제든지 커뮤니티 피드백 남겨주시고요 <span class="reaction">꼭 남겨주세요</span> 그럼 저희는 다음 주에도 더 딥하고 실용적인 안드로이드 이야기로 찾아오겠습니다.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, 개발하시다가 막히는 코루틴 이슈나 토론하고 싶은 아키텍처 있으면 언제든 환영입니다. 다들 코딩 즐겁게 하세요!</div></div></section>
+
+  <section class="refs">
+    <strong>참고 기사</strong>
+    <ul>
+      <li><a href="https://proandroiddev.com/setting-up-claude-code-cli-for-android-3-real-gotchas-nobody-mentions-78f0ff2b101b?source=rss----c72404660798---4" target="_blank" rel="noopener">Setting Up Claude Code CLI for Android: 3 Real Gotchas Nobody Mentions</a> <span class="source">(ProAndroidDev)</span></li>
+<li><a href="https://proandroiddev.com/guardrailing-mobile-ai-agents-in-kotlin-pii-redaction-and-tool-fencing-0d432d7eeffd?source=rss----c72404660798---4" target="_blank" rel="noopener">Guardrailing Mobile AI Agents in Kotlin: PII Redaction and Tool Fencing</a> <span class="source">(ProAndroidDev)</span></li>
+<li><a href="https://proandroiddev.com/how-can-shazam-recognize-a-song-when-you-missed-the-beginning-f0b89ad64bf7?source=rss----c72404660798---4" target="_blank" rel="noopener">How Can Shazam Recognize a Song When You Missed the Beginning?</a> <span class="source">(ProAndroidDev)</span></li>
+<li><a href="https://proandroiddev.com/okhttp-httpengine-alpha01-catch-silent-okhttp-fallbacks-23522ec813fc?source=rss----c72404660798---4" target="_blank" rel="noopener">okhttp-httpengine alpha01: Catch Silent OkHttp Fallbacks</a> <span class="source">(ProAndroidDev)</span></li>
+    </ul>
+  </section>
+</body>
+</html>

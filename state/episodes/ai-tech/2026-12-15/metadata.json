@@ -1,0 +1,158 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-15",
+  "episode_title": "AI 에이전트의 로컬 보안 위협과 GPT-6.3·DeepSeek 신모델 대격돌",
+  "episode_summary": "최신 GPT-6.3 Astra와 DeepSeek v4.1 Flash 소식부터, 코딩 에이전트 환경에서의 API 키 유출 및 맥북 모션 센서 키보드 해킹 등 개발자가 꼭 알아야 할 보안·인프라 트렌드를 깊이 있게 다룹니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-15/ai-tech-2026-12-15.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-15/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-15/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-15/transcript.txt",
+  "audio_size_bytes": 13257254,
+  "duration_seconds": 826.62,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 100.12
+    },
+    {
+      "chapter_index": 2,
+      "title": "최신 AI 모델 대격돌과 로컬 개발 환경 트렌드",
+      "start_seconds": 103.67,
+      "duration_seconds": 208.65
+    },
+    {
+      "chapter_index": 3,
+      "title": "에이전트 시대의 로컬 보안과 언어의 종말",
+      "start_seconds": 313.92,
+      "duration_seconds": 195.86
+    },
+    {
+      "chapter_index": 4,
+      "title": "AI 시대의 개발자 생존 전략과 오픈소스 포스트트레이닝",
+      "start_seconds": 511.38,
+      "duration_seconds": 189.68
+    },
+    {
+      "chapter_index": 5,
+      "title": "개발자 커뮤니티 긴급 소식: 깃허브 후원금, 테라폼 장애, 그리고 SSD를 갈아먹는 AI 도구 버그",
+      "start_seconds": 702.66,
+      "duration_seconds": 122.16
+    }
+  ],
+  "articles": [
+    {
+      "id": "9b32a235e9ff",
+      "title": "해킹을 당한 뒤 로컬 보안에 더 신경 쓰게 됐다",
+      "url": "https://news.hada.io/topic?id=39013&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "9f9058b099db",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "source": "Hacker News"
+    },
+    {
+      "id": "d7c9c59550fd",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Hacker News"
+    },
+    {
+      "id": "fd64ef88b499",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "5e9160064704",
+      "title": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능",
+      "url": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6cc024d4d053",
+      "title": "GPT-6.3 Astra의 놀라운 영상 제작과 3D 모델링 능력 - 30초 영상을 위해 C++ 엔진까지 작성",
+      "url": "https://news.hada.io/topic?id=39024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c49ba2ff34ed",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "321ea6204adc",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "source": "Hacker News"
+    },
+    {
+      "id": "66b3f019c382",
+      "title": "Baidu Unlimited-SVG - 이미지를 편집 가능한 SVG 코드로 변환하는 AI 모델",
+      "url": "https://news.hada.io/topic?id=39015&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "ceea3bba5343",
+      "title": "all-uncensored-ai - 내 컴퓨터에 맞는 무검열 AI 모델을 찾아 설치하고 최적화하는 도구",
+      "url": "https://news.hada.io/topic?id=39014&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "986dfed91d90",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "source": "Hacker News"
+    },
+    {
+      "id": "f0dbbce7e2f3",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "source": "Hacker News"
+    },
+    {
+      "id": "1bc9e78a2ce5",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge"
+    },
+    {
+      "id": "2ccef798b9f8",
+      "title": "Show GN: 프로젝트를 73개 만든 해와 21개 만든 해, 어느 쪽이 더 많이 남았을까요",
+      "url": "https://news.hada.io/topic?id=39033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "89c74b489d7a",
+      "title": "MacBook은 타이핑을 감지할 수 있다: 내장 모션 센서로 키 입력 읽어내기",
+      "url": "https://news.hada.io/topic?id=39020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c61853d8cc01",
+      "title": "AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층",
+      "url": "https://news.hada.io/topic?id=39018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "822a59c86517",
+      "title": "Tear - 재현하기 어려운 동시성 버그를 찾아내고 다시 실행하는 테스트 도구",
+      "url": "https://news.hada.io/topic?id=39012&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "7229b030adcd",
+      "title": "누구를 위한 것도 아닌 프로그래밍 언어",
+      "url": "https://news.hada.io/topic?id=39011&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-15T07:37:41.515448Z"
+}

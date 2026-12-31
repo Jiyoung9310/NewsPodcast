@@ -1,0 +1,92 @@
+{
+  "topic": "android",
+  "date": "2026-12-30",
+  "episode_title": "안드로이드 팟캐스트: 양자 보안부터 젯팩 컴포즈 AI 에이전트와 MVI 테스트까지",
+  "episode_summary": "본 에피소드에서는 안드로이드 네트워크 스택의 양자 시대 대비 보안 업그레이드와 젯팩 컴포즈 기반의 AI 에이전트 화면 렌더링(A2UI), 그리고 현업 개발자들의 큰 골칫거리인 프래그먼트 마이그레이션 부채와 MVI 테스트 전략을 심도 있게 다룹니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-30/android-2026-12-30.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-30/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-30/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-30/transcript.txt",
+  "audio_size_bytes": 10344116,
+  "duration_seconds": 644.73,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 모바일 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 115.36
+    },
+    {
+      "chapter_index": 2,
+      "title": "Jetpack Compose, AI Agents, and Migration Debt",
+      "start_seconds": 118.91,
+      "duration_seconds": 224.78
+    },
+    {
+      "chapter_index": 3,
+      "title": "수직 동영상 UX 구현과 PC-스마트폰 부팅 구조의 비밀",
+      "start_seconds": 345.29,
+      "duration_seconds": 157.14
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 & 클로징",
+      "start_seconds": 504.03,
+      "duration_seconds": 138.91
+    }
+  ],
+  "articles": [
+    {
+      "id": "918444a5b172",
+      "title": "Securing Android's network connections for the quantum era",
+      "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "abeef83ad25e",
+      "title": "Your Agent Wants to Draw the Screen. Keep the Crayons.",
+      "url": "https://proandroiddev.com/your-agent-wants-to-draw-the-screen-keep-the-crayons-8150c5779c63?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "06403e0ba9c5",
+      "title": "스마트폰에선 왜 PC처럼 새 OS를 바로 쓸 수 없을까?",
+      "url": "https://news.hada.io/topic?id=39928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "770a58a0d83f",
+      "title": "Show GN: 로그인 없이 쓰는 일상 웹 도구와 1인 개발 앱을 모은 SBOX (skizo.dev)",
+      "url": "https://news.hada.io/topic?id=39927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a7976bb1682f",
+      "title": "Which Video Should Play When You Stop Halfway Through a Swipe?",
+      "url": "https://proandroiddev.com/which-video-should-play-when-you-stop-halfway-through-a-swipe-bf87bbd27a72?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "2cae4dfa5bb1",
+      "title": "Testing the Recipe: Unit Testing MVI & Compose",
+      "url": "https://proandroiddev.com/testing-the-recipe-unit-testing-mvi-compose-bf09f34b5add?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "6448f28dd233",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": "c3a6a3df2b4a",
+      "title": "Migration Debt: From Fragments/Views to Compose",
+      "url": "https://proandroiddev.com/migration-debt-from-fragments-views-to-compose-241d85d29d7e?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    }
+  ],
+  "created_at": "2026-12-29T19:20:04.535771Z"
+}

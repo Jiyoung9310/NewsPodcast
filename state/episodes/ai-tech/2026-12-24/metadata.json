@@ -1,0 +1,200 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-24",
+  "episode_title": "[AI 데일리 딥다이브] 앤스로픽 Claude 5.6 논란과 에이전트 개발 트렌드",
+  "episode_summary": "앤스로픽 Claude 5.6의 과도한 가이드라인과 JSON 스키마 보장 철회 논란부터 제트브레인의 차세대 IDE Focus 발표, 그리고 오픈소스 및 하드웨어 가속기 트렌드까지 개발자 관점에서 깊이 있게 살펴봅니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-24/ai-tech-2026-12-24.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-24/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-24/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-24/transcript.txt",
+  "audio_size_bytes": 14690193,
+  "duration_seconds": 916.09,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "스타십 더블 캐치와 개발자 생태계의 대변화",
+      "start_seconds": 1.95,
+      "duration_seconds": 125.17
+    },
+    {
+      "chapter_index": 2,
+      "title": "Anthropic의 Claude 5.6 논란과 개발자 커뮤니티의 반발",
+      "start_seconds": 128.72,
+      "duration_seconds": 161.51
+    },
+    {
+      "chapter_index": 3,
+      "title": "에이전트 하네스의 거품, IDE 생태계의 지각변동, 그리고 빅테크 데이터 정책의 명암",
+      "start_seconds": 291.83,
+      "duration_seconds": 223.13
+    },
+    {
+      "chapter_index": 4,
+      "title": "개발자 커뮤니티 화제작 털어보기",
+      "start_seconds": 516.56,
+      "duration_seconds": 199.26
+    },
+    {
+      "chapter_index": 5,
+      "title": "클로드 크립토 노트와 Kimi K3.2 Flash로 보는 실무 AI 트렌드",
+      "start_seconds": 717.42,
+      "duration_seconds": 196.89
+    }
+  ],
+  "articles": [
+    {
+      "id": "6bf543d27664",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "source": "Hacker News"
+    },
+    {
+      "id": "62b6203bad9f",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News"
+    },
+    {
+      "id": "335aa815294a",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News"
+    },
+    {
+      "id": "78722ec689e1",
+      "title": "‘쓰라린 교훈’은 지금도 계속된다",
+      "url": "https://news.hada.io/topic?id=39567&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a8158fdfeadc",
+      "title": "Show GN: ops-harness - 여러 프로젝트를 한곳에서 관리하고, AI 에이전트가 맞는 프로젝트를 찾아 작업을 이어 ...",
+      "url": "https://news.hada.io/topic?id=39555&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b57f63988420",
+      "title": "Mistral, 월 74.99달러에 Vibe 사용량을 Pro의 5배로 늘린 Max 요금제 출시",
+      "url": "https://news.hada.io/topic?id=39554&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "0a8e94fb923f",
+      "title": "Cloudflare, Responsible AI 페이지에서 고객 데이터를 LLM 학습에 쓰지 않는다는 문구 삭제",
+      "url": "https://news.hada.io/topic?id=39548&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3daecc3ca799",
+      "title": "JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 IDE CLI 발표",
+      "url": "https://news.hada.io/topic?id=39547&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "4ddd08875b24",
+      "title": "Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기",
+      "url": "https://news.hada.io/topic?id=39545&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e4f546fa1d6f",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Hacker News"
+    },
+    {
+      "id": "3437bab1e2a0",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "30a7b3457e50",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News"
+    },
+    {
+      "id": "3c3b94b55ebf",
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "0980402b7d42",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News"
+    },
+    {
+      "id": "2a218b766734",
+      "title": "Anthropic, Claude 5.6부터 JSON 스키마 준수를 보장하지 않고 실패한 응답에도 과금한다고 발표",
+      "url": "https://news.hada.io/topic?id=39572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d2cb8ddf7035",
+      "title": "Tell HN: Claude가 내가 하는 일을 모조리 가로막는다",
+      "url": "https://news.hada.io/topic?id=39559&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "055d20918ad2",
+      "title": "Show GN: Rotoscoper - 웹사이트의 모션까지 측정해서 재현하는 에이전트 스킬 (오픈소스)",
+      "url": "https://news.hada.io/topic?id=39551&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3be39d0870ef",
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "source": "Hacker News"
+    },
+    {
+      "id": "125063b8f64b",
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "source": "Hacker News"
+    },
+    {
+      "id": "b1d6b1a24a07",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "Hacker News"
+    },
+    {
+      "id": "70f97ceaeef6",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "61dc622c0ff4",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge"
+    },
+    {
+      "id": "9e29252be150",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "source": "Hacker News"
+    },
+    {
+      "id": "3f3dce6b99cf",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hacker News"
+    },
+    {
+      "id": "c8777de4a9bb",
+      "title": "The bitter lesson is still upon us",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "source": "Hacker News"
+    }
+  ],
+  "created_at": "2026-12-23T19:18:51.667467Z"
+}

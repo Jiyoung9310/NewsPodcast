@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[2026-12-18] AI 에이전트의 과학적 가설 검증과 미스트랄 신모델 딥다이브: 개발자가 주목해야 할 2026 테크 트렌드</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; max-width: 820px; margin: 0 auto; padding: 1.5rem 1rem 4rem; line-height: 1.7; color: #111827; background: #f9fafb; }
+    header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 1.45rem; margin: 0.25rem 0 0.75rem; line-height: 1.35; }
+    .meta { font-size: 0.88rem; color: #6b7280; }
+    audio { width: 100%; margin: 1rem 0 0.75rem; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .btn { display: inline-block; font-size: 0.85rem; padding: 0.35rem 0.75rem; border-radius: 8px; background: #eef2ff; color: #3730a3; text-decoration: none; font-weight: 600; }
+    .toc, .refs { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+    .toc ul, .refs ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+    .chapter { margin-bottom: 2rem; }
+    .chapter h2 { font-size: 1.15rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.35rem; }
+    .turn { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 0.85rem 1rem; margin: 0.65rem 0; }
+    .turn.host { border-left: 4px solid #3ddc84; }
+    .turn.expert { border-left: 4px solid #6366f1; }
+    .speaker { font-size: 0.82rem; font-weight: 700; color: #4b5563; margin-bottom: 0.2rem; }
+    .reaction { display: inline-block; background: #fef3c7; color: #92400e; font-size: 0.82rem; padding: 0.05rem 0.45rem; border-radius: 999px; margin: 0 0.2rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.86em; }
+    .source { color: #6b7280; font-size: 0.88em; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111827; color: #f3f4f6; }
+      header, .toc, .refs, .turn { background: #1f2937; border-color: #374151; }
+      .meta, .speaker, .source { color: #9ca3af; }
+      code { background: #374151; }
+      .btn { background: #312e81; color: #e0e7ff; }
+      .reaction { background: #78350f; color: #fde68a; }
+    }
+  </style>
+</head>
+<body>
+  <header id="intro">
+    <div class="meta">[ai-tech] · 2026-12-18 · 17:32 · TTS: gemini</div>
+    <h1>AI 에이전트의 과학적 가설 검증과 미스트랄 신모델 딥다이브: 개발자가 주목해야 할 2026 테크 트렌드</h1>
+    <p>Anthropic의 생물학 가설 검증 프로젝트부터 미스트랄의 초소형 오픈 웨이트 모델, 그리고 개발 현장에서 마주한 AI 안전성 및 인프라 정지 사태까지 최신 AI와 테크 생태계의 핵심 이슈를 깊이 있게 분석합니다.</p>
+    <audio controls preload="metadata" src="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-18/ai-tech-2026-12-18.mp3"></audio>
+    <div class="downloads">
+      <a class="btn" href="transcript.txt" download>📄 YouTube 자막 업로드용 (.txt)</a>
+      <a class="btn" href="transcript.vtt" download>💬 WebVTT 자막 (.vtt)</a>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <strong>챕터 목차</strong>
+    <ul>
+      <li><a href="#intro"><code>00:00</code> 인트로</a></li><li><a href="#ch-1"><code>00:02</code> 1. 클로드의 생물학 가설과 미스트랄 신모델</a></li><li><a href="#ch-2"><code>02:20</code> 2. 에이전트가 과학을 하고 시계를 읽으며 문서까지 맞추는 시대</a></li><li><a href="#ch-3"><code>06:48</code> 3. 에이전트 시대의 인프라 공포부터 폰트 커스텀, 그리고 Go 1.28까지</a></li><li><a href="#ch-4"><code>11:34</code> 4. 화웨이 GPU 필터링 해프닝부터 구글 계정 소실 공포, 그리고 캐나다 C-22 법안까지</a></li><li><a href="#ch-5"><code>15:12</code> 5. 1Password 취약점과 브라우저 확장 프로그램의 구조적 보안 리스크</a></li>
+    </ul>
+  </nav>
+
+  <section id="ch-1" class="chapter"><h2><code>00:02</code> 1. 클로드의 생물학 가설과 미스트랄 신모델</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">어, 준호님 오늘 올라온 테크 뉴스들 보셨어요? 아침부터 커뮤니티가 아주 뜨겁던데요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 앤트로픽이랑 미스트랄 쪽 대형 발표 말씀하시는 거죠? <span class="reaction">네 맞아요!</span> 저도 보고 솔직히 좀 놀랐습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아니 클로드가 생물학 가설을 직접 세워서 공개했다면서요? 게다가 검증 비용으로 최대 1억 달러까지 쏜대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. Claude Conjectures라고, 에이전트 수천 개를 돌려서 유전체 데이터에서 논문감 단서 270개를 뽑아냈더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 에이전트가 직접 가설을 세웠다는 게 정확히 어떤 구조예요? 그냥 대충 찍어낸 건 아닐 거 아니에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그게 단순한 챗봇 수준이 아니에요. 수천 개의 Claude 에이전트가 역할을 나눠서 유전체 데이터를 밤하늘 별자리 찾듯 뒤졌거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오 <span class="reaction">대박이네요</span> 서로 검토까지 했다는 거죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 한쪽 에이전트가 단서를 찾으면 다른 에이전트들이 문헌과 대조하고 반론도 제기하면서 깎아 다듬은 거죠. 최종적으로 인간 과학자들이 검증할 만한 것만 골라낸 겁니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">실제로 상어 후각 수용체나 단백질 같은 곳에서 새로운 단서들을 찾았더라고요. 실무 연구진 반응도 엄청 좋을 것 같아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">시카고대나 존스홉킨스대 연구진도 이미 검토에 들어갔대요. 앤트로픽이 실험 검증에 연구비랑 크레딧을 아낌없이 지원하니까 바이오 분야 오픈사이언스에 엄청난 기폭제가 될 겁니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그리고 미스트랄 신모델도 장난 아니던데요? GPU 한 장으로 돌아가는 오픈 웨이트 모델이 나왔다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">오, 캐치하셨네요. Mistral 5 Nano랑 Flash인데, 엔비디아랑 같이 만들어서 성능이 아주 쏠쏠합니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">Nano는 H100이나 H200 단 한 장에서 돌릴 수 있다면서요? 온프레미스 환경 쓰는 기업들한테는 진짜 단비 같은 소식인데요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그쵸. MoE 구조로 파라미터를 효율화해서 속도가 엄청납니다. 특히 Flash 모델은 코딩 벤치마크에서 자사 플래그십보다 더 높은 점수를 찍었어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">3D CAD 도면 분석이나 사이버 방어 성능도 뛰어나다고 하던데, 개발자들 실무 워크플로우에 바로 녹여내기 좋겠어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 100만 토큰 컨텍스트도 지원하니까 모노레포 전체를 던져주고 코드 리뷰나 패치 작성 시키기에 아주 딱입니다.</div></div></section><section id="ch-2" class="chapter"><h2><code>02:20</code> 2. 에이전트가 과학을 하고 시계를 읽으며 문서까지 맞추는 시대</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">아 맞다 준호님, 아까 미스트랄 이야기하다가 말았는데 이번에 앤스로픽이 내놓은 Claude Conjectures 이거 정말 충격적이더라고요. AI가 직접 생물학 가설을 세운대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그게 단순 챗봇 수준이 아니라, 수천 개의 Claude 에이전트가 공개 유전체 데이터를 뒤져서 가설 270건을 뽑아낸 거예요. <span class="reaction">오, 진짜요?</span> 심지어 상어 후각 수용체나 새로운 단백질 구조 같은 단서들을 찾아냈더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">밤하늘의 별에서 별자리를 찾는 거에 비유했던데, 에이전트들이 스스로 역할을 나눠서 토론까지 했다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 한 그룹은 조사하고, 다른 그룹은 기존 문헌이랑 대조해서 반박하고, 마지막으로 인간 과학자들이 검증하는 구조예요. 앤스로픽이 여기에 실험 검증 비용으로 최대 1억 달러까지 지원한다고 하니까, 진짜 AI 기반 과학 연구의 서막이 열린 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와, 연구원들 뼈 빠지게 하던 일들을 에이전트들이 초고속으로 해내는 거네요. 솔직히 이 규모면 데이터 파이프라인부터 엄청났을 것 같아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기술 논문 보니까 에이전트가 찾은 중복 없는 단서만 230만 건이 넘었대요. 그중에서 33만 건 이상을 서로 교차 검증하고, 최종적으로 과학자 포럼을 거쳐서 270건을 고른 거라 신뢰도가 생각보다 높더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">단순히 허황된 소리를 하는 게 아니라 실제 문헌 대조랑 재현까지 거친 거군요. 근데 모델 쪽도 신기한 게 잔뜩 나왔잖아요. 아마존이 내놓은 Chronos-3는 시계열 예측인데 자연어로 소통이 된다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그거 진짜 물건이에요. 과거 매출이나 서버 부하 데이터만 넣는 게 아니라, 텍스트로 앞으로 일어날 일을 알려줄 수 있어요. 예를 들어 다른 리전 트래픽이 1월 31일 정오부터 복귀할 예정이야라고 자연어로 입력하면 LLM이 이걸 변환해서 예측에 반영하거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">대박이네요. 그냥 숫자만 덜렁 넣는 게 아니라 인과관계를 텍스트로 찔러줄 수 있으니까 인프라 엔지니어들 부하 예측할 때 엄청 편해지겠어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">게다가 제일 작은 모델은 49MB밖에 안 돼서 엣지 기기나 CPU에서도 돌릴 수 있어요. 아파치 투 제로 라이선스니까 깃허브에서 바로 가져다 쓰기에도 부담 없고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">음성 쪽도 엄청 고도화됐던데요. Fish Audio의 Realtime1-Mini는 상대가 맞장구치는 거랑 진짜로 말을 끊고 들어오는 걸 구분한다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그게 진짜 신기해요. 320밀리초마다 상대방이 말을 끝냈는지 판단하는데, 상대가 네네 하고 맞장구치면 그냥 듣고, 질문하려고 끼어들면 바로 멈추거든요. 한국어 발화 종료 감지 F1 점수도 90퍼센트가 넘더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">전화 통화로 예약이나 주문 조회할 때 뚝뚝 끊기는 느낌 없이 엄청 자연스럽겠어요. 오픈AI 리얼타임 API랑도 호환된다니까 바로 테스트해보고 싶네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">실제로 독립 평가에서 병원 예약이나 상담 시나리오 돌려봤더니 응답 시간 중앙값이 1.5초대였다고 해요. 도구 호출이랑 연결하면 상담원 업무 대체에 바로 쓸 수 있을 정도예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그리고 멀티모달 에이전트의 끝판왕 같은 뉴스도 있었어요. FBI가 엡스타인 섬에서 수거한 파쇄 문서 109쪽을 GPT-6.3 Astra로 복원했는데, 복원 성공률이 무려 89.7퍼센트나 나왔대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">잠깐만요, 파쇄된 종이를 1만 7천 조각 넘게 쪼갠 다음에 앞뒷면 짝을 맞추고 에이전트들이 분업해서 맞춘 거잖아요. 인간이 하려면 몇 년 걸렸을 일인데...</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요. 심지어 직함이 똑같은 카펜터 조각 두 개의 위치가 헷갈릴 때, 뒷면의 미세한 선을 대조해서 정렬 오차를 436픽셀에서 3픽셀로 줄였다니까요. 에이전트가 디테일한 시각적 추론이랑 논리 검증까지 완벽하게 해낸 셈이죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기존에 FBI가 쓰던 소프트웨어는 24퍼센트 정도밖에 못 맞췄다는데, 에이전트들이 수천 장의 조각을 서로 대조하고 검증하니까 이런 정밀한 결과가 나오는 거죠. 이제 단순히 코딩하는 걸 넘어 물리적인 복원이나 과학적 탐구까지 에이전트의 영토가 된 것 같아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 이야기 나눈 것들만 봐도 AI가 단순 텍스트 생성 수준을 넘어서서 생물학 가설 검증하고, 시계열 예측하고, 파쇄 문서까지 복원하는 진짜 에이전트의 시대로 완전히 진입한 것 같네요.</div></div></section><section id="ch-3" class="chapter"><h2><code>06:48</code> 3. 에이전트 시대의 인프라 공포부터 폰트 커스텀, 그리고 Go 1.28까지</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">앞서서 에이전트가 과학 연구나 복원 작업 같은 고차원적인 일까지 하는 걸 살펴봤잖아요? 그런데 막상 개발 현장으로 돌아와 보면 인프라나 도구 때문에 당황스러운 순간들도 꽤 많단 말이죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요, 특히 최근에 커뮤니티를 들썩이게 했던 사건이 하나 있었죠. 발트 3국에서 주차장 차단기나 음성 응대 에이전트를 운영하는 개발자 얘기인데요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아, 그 구글 클라우드 GCP 프로젝트 전체가 한밤중에 정지됐다는 사연이요 <span class="reaction">어, 진짜 대박이었죠</span> 솔직히 이거 기사 보고 좀 아찔하더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">구체적인 위반 사유도 모른 채 Gemini 서비스 약관 위반 의심이라는 메일 하나만 날아오고 데이터베이스랑 로그인, 비밀 키까지 전부 차단된 거예요. 새벽 1시 57분에 터진 일이라 바로 대응도 못 하고 주차장 차단기 앞 운전자들이 막 줄을 섰다잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">생각해 보면 백업이 아예 없었던 것도 아닌데, 클라우드 제공자가 계정 접근 자체를 막아버리니까 사내 백업이나 시점 복구 기능도 그냥 무용지물이 된 거네요 <span class="reaction">맞아요, 이게 함정이죠</span> 진짜 시스템 장애랑은 결이 완전히 다른 공포예요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">다행히 평소에 테스트용이나 비상용으로 쓰던 Azure 환경이 실제로 일부 트래픽을 처리하고 있어서 72분 만에 전화 서비스를 살려내긴 했어요. 만약 단일 클라우드만 믿고 있었다면 회사가 문을 닫았을지도 모를 일이죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">클라우드 멀티 호스팅이나 오프사이트 백업이 왜 필수인지 온몸으로 증명한 셈이네요. 그런데 이렇게 백엔드랑 인프라가 긴장감 넘치는 사이에도, 개발자들은 또 소소하게 자기만의 도구를 직접 만드는 재미를 놓지 않더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">오, 난시에 맞춰서 코딩 폰트를 직접 개발한 사례 말씀하시는 거죠? 소파에 옆으로 누워서 안경을 벗고 코딩하다가 눈이 너무 피로하니까 아예 AI 에이전트랑 폰트를 새로 만들어버렸대요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">안경을 벗었을 때 글자가 세로로 번져 보이는 현상을 수학적으로 모델링해서 일일이나 영문 아이, 숫자 일 같은 헷갈리는 문자를 기가 막히게 구별하게 폰트를 깎았더라고요 <span class="reaction">클로드 오푸스까지 동원해서 대단하죠</span> 10시간 동안 진화 과정을 돌렸대요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그냥 점수만 맹목적으로 좇는 게 아니라, 중간중간 에이전트가 보내주는 스크린샷을 보고 소문자 d의 기둥 높이나 쉼표 기울기 같은 개인 취향을 직접 음성으로 피드백해서 다듬었다는 게 참 인상적이었어요. 개발자로서 로망이 있는 프로젝트랄까요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">소프트웨어뿐만 아니라 하드웨어 쪽도 요즘 에이전트 시대에 발맞춰서 엄청 힙하게 나오고 있어요. USB-C 포트 하나로 라이다랑 6축 IMU를 통합한 초소형 보드 말이에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 STM32 기반에 세이프티하고 가벼운 34 곱하기 30밀리미터짜리 보드요? 다이렉트 투 플라이트 라이다 센서로 5센티미터부터 8미터 넘게 초당 35프레임으로 거리 측정이 되는데, 웹어셈블리로 브라우저에서 바로 3D 포인트 클라우드를 볼 수 있더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">라알랩스 같은 곳에서는 아이폰 ARKit에 연결해서 아파트 전체를 실시간으로 스캔하는 걸 시연하기도 했죠. 50달러도 안 되는 하드웨어로 이런 딥스 스캐닝이 가능하다니 소형 로보틱스 판이 완전히 뒤집히는 느낌이에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">이런 하드웨어를 제어하고 로보틱스 알고리즘을 돌릴 때 백엔드 언어로 뭘 쓸까 고민하게 되는데, 마침 딱 맞춰서 백엔드 진영의 터주대감 소식이 하나 더 도착했죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">설마 Go 1.28 릴리스 후보 버전 공개된 거 이야기하시는 거예요? 이번에 진짜 역대급으로 알차게 나왔더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 컴파일 속도가 빌드 병렬화 개선이랑 제네릭 최적화 덕분에 20퍼센트나 빨라졌고, 오브젝트 파일 크기도 20퍼센트나 줄어들었어요. 에이전트를 백그라운드에서 수십 개씩 동시에 돌리는 개발 환경에서 디스크나 메모리 압박을 엄청나게 줄여줄 거예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">저는 복합 리터럴 타입 추론 기능 들어간 게 제일 마음에 들더라고요. 이제 할당 문맥에서 타입 유추할 수 있으면 반복되는 타입 이름을 과감하게 생략할 수 있으니까 매일 짜는 에브리데이 코드가 훨씬 깔끔해지겠어요 <span class="reaction">맞아요, 장황한 코드가 싹 정리되죠</span></div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">여기에 패키지 작성자가 직접 커스텀 정적 분석기를 제공할 수 있는 실험적 기능까지 추가됐어요. 다른 개발자가 내 라이브러리를 쓸 때 별도의 린트 도구를 따로 설정할 필요 없이 go test만 돌려도 잘못 쓰는 걸 바로 잡아낼 수 있는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">라이브러리 사용성과 완성도를 한 단계 끌어올리는 아주 강력한 무기가 되겠네요. 시뮬레이터 벡터 가속이나 포스트 퀀텀 크립토그라피 지원까지, Go가 에이전틱 엔지니어링 시대에 맞춰서 정말 영리하게 진화하고 있는 것 같아요.</div></div></section><section id="ch-4" class="chapter"><h2><code>11:34</code> 4. 화웨이 GPU 필터링 해프닝부터 구글 계정 소실 공포, 그리고 캐나다 C-22 법안까지</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">자, 이번에는 개발자 커뮤니티에서 아주 뜨거웠던 이야기들을 좀 털어볼까요? 오늘 해커뉴스 보다가 진짜 황당한 글을 하나 발견했어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 화웨이 GPU 관련해서 클로드 모델이 갑자기 차단 먹었다는 그 글 말씀하시는 거죠? 저도 보고 웃음밖에 안 나오더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그쵸? 아니 화웨이 Atlas 300i로 로컬 모델 돌리려고 드라이버나 스펙 좀 찾아달라고 프롬프트를 넣었을 뿐인데, 이게 프런티어 AI 안전성 검사에 딱 걸려버렸대요 <span class="reaction">진짜 어이없죠</span> 아니 무슨 핵무기 설계도를 물어본 것도 아니고 말이에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 심지어 댓글 보니까 똑같은 질문을 시크릿 모드로 들어가서 물어보니까 아무 문제 없이 칼답을 해줬다더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 그럼 계정 상태나 지역, 히스토리에 따라 필터링 알고리즘이 널뛰기를 한다는 건데 <span class="reaction">서비스 신뢰성에 엄청난 타격이죠</span></div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">완전 그렇,죠. 이게 비단 클로드만의 문제가 아니라 오픈소스나 호스팅 모델을 실무에 쓰는 개발자들한테는 엄청난 리스크예요. 프롬프트가 갑자기 하드 블록을 먹어버리면 업무 프로세스가 통째로 멈추니까요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아니 그리고 계정 정지 관련해서는 이거보다 훨씬 더 무서운 사연도 올라왔더라고요. 구글 빌링 메일 계정이 영문도 모른 채 날아가 버렸다는 사연이요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 복구용 SMS 루프가 깨져서 로그인도 못 하고 고객센터 연결도 안 된다는 그 사건이요? 생각만 해도 식은땀이 나네요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">연결된 모든 구독 서비스가 방치되고 요금은 계속 청구되는 진짜 지옥 같은 상황인 거죠. 댓글 반응 보니까 구글 계정은 한 번 날아가면 절대 복구 못 하니까 그냥 파산하거나 포기해야 한다고 악담이 난무하더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance"><span class="reaction">진짜 무서운 현실이죠</span> 아니 개인 계정으로 중요 비즈니스 메일 쓰지 말라는 교훈을 이렇게 뼈저리게 배우게 될 줄이야.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그래서 해커뉴스 고수들은 차라리 자기 도메인을 빨리 사서 메일러를 따로 파야 한다고 조언하더라고요. 클라우드 인프라에 모든 걸 의존하는 현대 개발 환경의 이면을 아주 뼈 때리게 보여주는 사건이었어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기술적인 인프라 리스크뿐만 아니라 국가 단위의 거대한 규제 이슈도 있었죠. 캐나다에서 통과된 법안 C-22 때문에 현지 개발자들과 프라이버시 옹호 단체들이 완전히 뒤집어졌더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">상하원이 비밀리에 정부의 감시 권한을 대폭 강화하는 법안을 통과시켜 버렸으니까요. 영장 없이 메타데이터를 6개월 동안 보관하게 만들고 암호화까지 위협하는 조항들이 포함돼서, 캐나다가 거의 빅브라더 길로 가고 있다는 비판이 쏟아지고 있어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 메타데이터라는 게 통화 내용 자체는 아니지만 누구와 언제 얼마나 통화했는지, 위치가 어딘지 다 드러나는 거잖아요. 법안 C-22 때문에 제로 데이터 레텐션 같은 제도가 아예 무력화될 수 있다는 우려도 나오고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">인터넷 세상이 점점 더 살벌해지는 것 같아요. 이런 매크로 환경 속에서 긱뉴스에 올라온 현실적인 스타트업 생존 전략 글도 굉장히 인상 깊었거든요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">초기 스타트업이 언제부터 광고비를 써야 하냐는 주제였죠. 무작정 광고 돌리지 말고 PMF를 먼저 찾거나 사용자 인터뷰 모집용으로 명확하게 목적을 분리하라는 조언이 아주 실속 있더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">시리즈 A 단계에서 월 1만에서 5만 달러 정도로 테스트해 보되, 실패해도 감당할 수 있는 범위 내에서 구글 검색 광고나 링크드인으로 좁혀 들어가라는 거요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance"><span class="reaction">맞아요, 맹목적으로 돈 붓지 마라 이건데</span> 개발자 출신 창업자들이 마케팅 삽질 안 하려면 꼭 새겨들어야 할 인사이트 같아요. SEO나 AEO는 시간이 너무 걸리니까 단기 테스트용으로는 유료 광고가 유효하다는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">결국 기술 만드는 것만큼이나 시장 검증과 인프라 리스크 관리도 치밀하게 해야 한다는 걸 이번 커뮤니티 이슈들이 아주 잘 보여주는 것 같아요.</div></div></section><section id="ch-5" class="chapter"><h2><code>15:12</code> 5. 1Password 취약점과 브라우저 확장 프로그램의 구조적 보안 리스크</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 마지막으로 다룰 소식은 개발자들 커뮤니티에서 아주 뜨거웠던 1Password 취약점 이야기인데요. 이거 내용 보고 정말 깜짝 놀랐어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 브라우저 확장 프로그램 자동완성 메뉴의 높이를 측정한 부채 사이드 채널 공격 말이죠? <span class="reaction">맞아요, 진짜 기발하더라고요</span> 이게 메뉴가 닫히는 높이를 보고 어떤 글자가 들어있는지 브루트 포스로 유추해낸 거잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">비밀번호 관리자 익스텐션이 웹페이지라는 거대한 언샌드박스 환경에 직접 주입되는 구조다 보니까 <span class="reaction">구조적인 한계인 셈이죠</span> 이런 허점이 생기는군요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 1Password가 섀도우 루트 안에서 인라인 메뉴를 그렸지만, 공격 페이지가 자바스크립트로 화면의 특정 좌표에 어떤 요소가 있는지 질의해서 메뉴의 높이를 알아낸 거죠. 15초 만에 카드 번호 일부를 털어갔다고 하니 소름 돋지 않나요?</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">아니, 사용자가 아무런 상호작용을 안 했는데도 백그라운드에서 조용히 실행된다는 게 가장 무서운 점 같아요. <span class="reaction">진짜 공포네요</span> 그래서 커뮤니티 반응도 아주 갈렸죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">로컬 KDBX 파일 쓰는 KeePass가 승리자라면서 웃는 사람들도 있고, 브라우저 확장 프로그램 자체를 쓰지 말아야 한다는 극단적인 의견도 나왔어요. 브라우저 확장 프로그램 구조 자체가 언샌드박스 웹페이지에 직접 노출되는 리스크를 안고 간다는 거죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">이메일 주소나 카드 번호 일부가 새 나간다고 하니까 당장 설정에서 제안 기능 꺼두거나 최신 버전으로 업데이트해야겠어요. 그리고 틱톡도 유럽에서 중독성 있는 디자인 때문에 무려 20억 달러라는 엄청난 과징금을 맞았더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">유튜브 쇼츠나 알고리즘 추천 시스템 전체가 도마 위에 올랐다고 볼 수 있죠. 댓글창 보니까 틱톡뿐만 아니라 유튜브 사이드바 추천이나 쇼츠 때문에 더 고생한다는 개발자들도 많더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">과연 이런 거액의 규제가 플랫폼의 근본적인 알고리즘이나 설계 방식을 바꿀 수 있을지 계속 지켜봐야겠어요. 오늘 정말 AI부터 보안, 플랫폼 규제까지 엄청 달렸네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기술의 발전 속도만큼이나 보안과 인프라 리스크, 그리고 사용자 프라이버시를 꼼꼼히 챙겨야 한다는 걸 깊이 실감하는 하루였습니다. 다음 에피소드에서도 더 알차고 깊이 있는 테크 이슈 들고 찾아오겠습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그럼 오늘 방송은 여기서 마칠게요. 여러분, 수고 많으셨습니다!</div></div></section>
+
+  <section class="refs">
+    <strong>참고 기사</strong>
+    <ul>
+      <li><a href="https://news.ycombinator.com/item?id=50933107" target="_blank" rel="noopener">Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://news.ycombinator.com/item?id=50936177" target="_blank" rel="noopener">Ask HN: Google disabled my company&#x27;s billing mail out of the blue</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://news.hada.io/topic?id=39190&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39189&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" target="_blank" rel="noopener">Bill C-22&#x27;s passage is a generational mistake</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://news.hada.io/topic?id=39211&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">난시에 맞춰 코딩 폰트 진화시키기</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39197&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39195&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39192&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">엡스타인 파일 속 파쇄 문서 복원하기</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://news.hada.io/topic?id=39191&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://www.terra.security/blog/1leak-1password-autofill-leak" target="_blank" rel="noopener">1Password autofill leaked name, email and partial card numbers</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://news.hada.io/topic?id=39199&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">초기 스타트업은 언제부터 광고비를 써야 할까?</a> <span class="source">(GeekNews)</span></li>
+<li><a href="https://go.dev/doc/go1.28" target="_blank" rel="noopener">Go 1.28 Release Candidate is released</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html" target="_blank" rel="noopener">TikTok Fined a Record $2B in Europe over &#x27;Addictive Design&#x27;</a> <span class="source">(Hacker News)</span></li>
+<li><a href="https://news.hada.io/topic?id=39210&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">USB LiDAR - 6축 IMU를 통합한 소형 USB-C 라이다 보드</a> <span class="source">(GeekNews)</span></li>
+    </ul>
+  </section>
+</body>
+</html>

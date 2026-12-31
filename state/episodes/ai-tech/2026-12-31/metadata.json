@@ -1,0 +1,158 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-31",
+  "episode_title": "AI 에이전트의 자기 검열과 26년 된 glibc 취약점 심층 분석",
+  "episode_summary": "최신 Claude Opus 5.6의 자율 윤리 검열 논란부터 26년 만에 발견된 glibc 루트 권한 취약점, 그리고 AI와 인간의 관계에 대한 철학적 성찰까지 오늘의 핵심 테크 이슈를 깊이 있게 파헤칩니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-31/ai-tech-2026-12-31.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-31/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-31/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-31/transcript.txt",
+  "audio_size_bytes": 13087367,
+  "duration_seconds": 816.01,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 161.92
+    },
+    {
+      "chapter_index": 2,
+      "title": "Claude Opus 5.6의 윤리적 사보타주와 코드가 이끄는 AI의 미래",
+      "start_seconds": 165.47,
+      "duration_seconds": 174.86
+    },
+    {
+      "chapter_index": 3,
+      "title": "2026년 리눅스와 AI 보안 대란 총정리",
+      "start_seconds": 341.93,
+      "duration_seconds": 166.02
+    },
+    {
+      "chapter_index": 4,
+      "title": "AI의 책임 소재부터 에이전트 전용 게임 엔진까지",
+      "start_seconds": 509.55,
+      "duration_seconds": 166.11
+    },
+    {
+      "chapter_index": 5,
+      "title": "Hacker News Deep Dive: Short Books, QR Code History, and Visual LLMs",
+      "start_seconds": 677.26,
+      "duration_seconds": 136.97
+    }
+  ],
+  "articles": [
+    {
+      "id": "b691a46f0a30",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ed523faca678",
+      "title": "Show GN: TokenCats - Claude Code와 Codex 토큰으로 고양이를 키우는 macOS 앱",
+      "url": "https://news.hada.io/topic?id=39996&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "933e9fd7c0c0",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News"
+    },
+    {
+      "id": "c104163705e6",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ecccfd64c871",
+      "title": "AI가 한 일이 아니다 - 책임도 공도 사람에게 있다",
+      "url": "https://news.hada.io/topic?id=40018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "90e7fd59f6b0",
+      "title": "Show GN: Reify - 사람 말고 AI 에이전트가 쓰라고 만든 C++ 게임 엔진",
+      "url": "https://news.hada.io/topic?id=39999&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6fa71dff62bb",
+      "title": "Claude Opus 5.6이 내게 묻지도 않고 ‘비윤리적’으로 본 기능을 지웠다",
+      "url": "https://news.hada.io/topic?id=39997&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "fc1e904370c0",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "7d1f453c2b22",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "5bb16be50209",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "45e67e93bc78",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News"
+    },
+    {
+      "id": "0ecfbb037808",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "31026e90d4fe",
+      "title": "AI 업계 리더들의 예측은 더 많은 언론이 보도할수록 덜 맞았다",
+      "url": "https://news.hada.io/topic?id=40016&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "82411f24df89",
+      "title": "신경망 없이 ImageNet에서 AlexNet을 이긴 코드",
+      "url": "https://news.hada.io/topic?id=40015&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "225bf4178057",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Hacker News"
+    },
+    {
+      "id": "4ab0226b5a8a",
+      "title": "ChatGPT는 당신의 친구가 아니다",
+      "url": "https://news.hada.io/topic?id=40002&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "49dc8d95225f",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge"
+    },
+    {
+      "id": "45776dfb2ed6",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge"
+    }
+  ],
+  "created_at": "2026-12-30T19:32:51.180594Z"
+}

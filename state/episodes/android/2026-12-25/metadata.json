@@ -1,0 +1,80 @@
+{
+  "topic": "android",
+  "date": "2026-12-25",
+  "episode_title": "안드로이드 테크 브리프: 코틀린 플랫폼 타입의 함정부터 온디바이스 AI, 머테리얼 없는 커스텀 디자인 시스템까지",
+  "episode_summary": "이번 에피소드에서는 코틀린 플랫폼 타입과 널 안전성의 바이트코드 분석, 머테리얼에 의존하지 않는 제트팩 컴포즈 디자인 시스템 구축 방법, 그리고 AI 코딩 에이전트를 위한 MVI 라이브러리와 ML Kit 온디바이스 스마트 리플레이 구현 전략을 깊이 있게 다룹니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-25/android-2026-12-25.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-25/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-25/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-25/transcript.txt",
+  "audio_size_bytes": 10655441,
+  "duration_seconds": 664.16,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 모바일 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 90.65
+    },
+    {
+      "chapter_index": 2,
+      "title": "플랫폼 타입의 함정과 셰이더 기반 UI 아키텍처",
+      "start_seconds": 94.2,
+      "duration_seconds": 262.28
+    },
+    {
+      "chapter_index": 3,
+      "title": "AI 코딩 에이전트와 온디바이스 AI의 실무 방어 전략",
+      "start_seconds": 358.08,
+      "duration_seconds": 193.83
+    },
+    {
+      "chapter_index": 4,
+      "title": "Gradle 9 Preview and Practical Android Dev Tips",
+      "start_seconds": 553.51,
+      "duration_seconds": 108.86
+    }
+  ],
+  "articles": [
+    {
+      "id": "481f1ed5a21f",
+      "title": "I Built an MVI Library My AI Coding Agent Can Debug Live",
+      "url": "https://proandroiddev.com/i-built-an-mvi-library-my-ai-coding-agent-can-debug-live-b35a9763b2dd?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "5295210ccbbe",
+      "title": "Show GN: WIPI-X - 한국 피처폰 게임을 안드로이드에서 실행하는 에뮬레이터",
+      "url": "https://news.hada.io/topic?id=39631&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e6b7361e39e6",
+      "title": "Building a Compose design system without Material",
+      "url": "https://proandroiddev.com/building-a-compose-design-system-without-material-97315625ca60?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "5ae799e01ed6",
+      "title": "How Does That Blue Cloud Move in ChatGPT Voice?",
+      "url": "https://proandroiddev.com/how-does-that-blue-cloud-move-in-chatgpt-voice-5c4e5b82ef90?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "1c1bfafdaa9b",
+      "title": "Beware of Platform Types in Kotlin",
+      "url": "https://proandroiddev.com/beware-of-platform-types-in-kotlin-47b96f9e3419?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "1fdd74dade91",
+      "title": "Your Smart Reply Was Right One Message Ago",
+      "url": "https://proandroiddev.com/your-smart-reply-was-right-one-message-ago-242bfdad0d2e?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    }
+  ],
+  "created_at": "2026-12-24T19:19:12.064777Z"
+}

@@ -1,0 +1,73 @@
+{
+  "topic": "android",
+  "date": "2026-12-08",
+  "episode_title": "안드로이드 팟캐스트: 컴포즈 디자인 시스템, AI 디버깅 혁신과 ProfilingManager 성능 최적화",
+  "episode_summary": "이번 에피소드에서는 Compose Multiplatform을 활용한 일관된 디자인 시스템 구축, ProfilingManager를 통한 ANR 및 메모리 절감 사례, 그리고 안드로이드 스튜디오의 AI 디버깅 플러그인과 웹어셈블리 기반 안드로이드 17 구동 소식까지 안드로이드 개발자의 필수 최신 트렌드를 심층 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-08/android-2026-12-08.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-08/transcript.txt",
+  "audio_size_bytes": 11060485,
+  "duration_seconds": 689.45,
+  "tts_engine": "gemini",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "Kindle Author Notes와 모바일 UX 트레이드오프",
+      "start_seconds": 1.95,
+      "duration_seconds": 84.08
+    },
+    {
+      "chapter_index": 2,
+      "title": "Compose Multiplatform 디자인 시스템과 ProfilingManager 실무 적용",
+      "start_seconds": 87.63,
+      "duration_seconds": 293.96
+    },
+    {
+      "chapter_index": 3,
+      "title": "AI 네트워크 툴링과 웹어셈블리 안드로이드",
+      "start_seconds": 383.19,
+      "duration_seconds": 204.1
+    },
+    {
+      "chapter_index": 4,
+      "title": "에피소드 마무리 및 아웃트로",
+      "start_seconds": 588.89,
+      "duration_seconds": 98.76
+    }
+  ],
+  "articles": [
+    {
+      "id": "263619ad0b45",
+      "title": "You Need a Design System: Consistent UIs with Compose Multiplatform",
+      "url": "https://proandroiddev.com/you-need-a-design-system-consistent-uis-with-compose-multiplatform-851995cdcfd6?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "c202e1bf1faf",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ae52d2e4b6d5",
+      "title": "Your AI Was Debugging Blind. Until Now.",
+      "url": "https://proandroiddev.com/your-ai-was-debugging-blind-until-now-04fbf939fea2?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "94c6a5735664",
+      "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
+      "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "db03139e738b",
+      "title": "Kindle books are getting author commentaries",
+      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "source": "The Verge"
+    }
+  ],
+  "created_at": "2026-12-08T06:46:20.990023Z"
+}

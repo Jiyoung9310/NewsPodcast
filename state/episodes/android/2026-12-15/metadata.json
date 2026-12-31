@@ -1,0 +1,80 @@
+{
+  "topic": "android",
+  "date": "2026-12-15",
+  "episode_title": "안드로이드 팟캐스트: 컴포즈 멀티플랫폼 5주년과 온디바이스 AI 음성인식 엔진",
+  "episode_summary": "이번 에피소드에서는 컴포즈 멀티플랫폼 5주년 회고와 코틀린 툴체인 업데이트를 다루고, GPU 없이 스마트폰에서 동작하는 온디바이스 한국어 음성인식 엔진과 크로스플랫폼 시뮬레이션 트렌드를 심도 있게 짚어봅니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-15/android-2026-12-15.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-15/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-15/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-15/transcript.txt",
+  "audio_size_bytes": 12952231,
+  "duration_seconds": 807.58,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 모바일 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 82.51
+    },
+    {
+      "chapter_index": 2,
+      "title": "Compose Multiplatform 5주년과 Kotlin Toolchain 0.15의 모든 것",
+      "start_seconds": 86.06,
+      "duration_seconds": 248.78
+    },
+    {
+      "chapter_index": 3,
+      "title": "온디바이스 한국어 STT 엔진과 BakeNative의 시도",
+      "start_seconds": 336.44,
+      "duration_seconds": 325.19
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 & 클로징",
+      "start_seconds": 663.23,
+      "duration_seconds": 142.55
+    }
+  ],
+  "articles": [
+    {
+      "id": "8fefa60b1e58",
+      "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "bf459360c8e2",
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "source": "Hacker News"
+    },
+    {
+      "id": "173ce83c2f96",
+      "title": "Compose Multiplatform Turns 5: Stories From the Team and the Community",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "76cf11239e72",
+      "title": "Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크",
+      "url": "https://news.hada.io/topic?id=39034&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a2a1cc8f65ce",
+      "title": "Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진",
+      "url": "https://news.hada.io/topic?id=39017&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e01debafb88e",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "source": "The Verge"
+    }
+  ],
+  "created_at": "2026-12-15T07:31:58.989629Z"
+}

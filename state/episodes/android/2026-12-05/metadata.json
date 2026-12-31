@@ -1,0 +1,98 @@
+{
+  "topic": "android",
+  "date": "2026-12-05",
+  "episode_title": "안드로이드 18 첫 베타 공개, Kotlin 2.5.0 릴리스와 AI 에이전트 네이티브 UI 시대의 개막",
+  "episode_summary": "안드로이드 18 첫 번째 공식 베타 출시 소식과 함께 Wasm 정식 지원 및 Valhalla 연계 가치 클래스를 선보인 Kotlin 2.5.0 핵심 변경점을 살펴봅니다. 또한 안정화된 AppFunctions 1.0과 챗봇을 네이티브 컴포즈 뷰로 렌더링하는 A2UI 기술, 그리고 컴포즈 리컴포지션 최적화 기법을 집중 분석합니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-05/android-2026-12-05-v2.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-05/transcript.txt",
+  "audio_size_bytes": 17563892,
+  "duration_seconds": 1094.19,
+  "tts_engine": "gemini",
+  "guid_suffix": "v2",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 & 모바일 헤드라인: 안드로이드 18 첫 베타 공개",
+      "start_seconds": 1.95,
+      "duration_seconds": 110.68
+    },
+    {
+      "chapter_index": 2,
+      "title": "코어 안드로이드·코틀린·컴포즈 딥다이브",
+      "start_seconds": 114.23,
+      "duration_seconds": 380.43
+    },
+    {
+      "chapter_index": 3,
+      "title": "생태계·툴링·온디바이스 AI & 커뮤니티 반응",
+      "start_seconds": 496.26,
+      "duration_seconds": 397.8
+    },
+    {
+      "chapter_index": 4,
+      "title": "단신 라운드업 & 클로징",
+      "start_seconds": 895.66,
+      "duration_seconds": 196.74
+    }
+  ],
+  "articles": [
+    {
+      "id": "15ddb5048310",
+      "title": "Kotlin 2.5.0 Released",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "b457e9909c1d",
+      "title": "How to Direct AI Coding Agents Like a Tech Lead in Modern Android Development",
+      "url": "https://proandroiddev.com/how-to-direct-ai-coding-agents-like-a-tech-lead-in-modern-android-development-a8c5596c6069?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "a931d566b50c",
+      "title": "The first beta of Android 18",
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "source": "Android Developers Blog"
+    },
+    {
+      "id": "503393e91814",
+      "title": "A2UI for Android: Let AI Agents Build Native Jetpack Compose Interfaces",
+      "url": "https://proandroiddev.com/a2ui-for-android-let-ai-agents-build-native-jetpack-compose-interfaces-e87ded9633a2?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "15ba3d3cce5c",
+      "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+      "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "967308492225",
+      "title": "Value classes in Kotlin 2.5.0 and beyond",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/",
+      "source": "Kotlin Blog"
+    },
+    {
+      "id": "c02d3b5c78c2",
+      "title": "AppFunctions 1.0 Is Stable: Turning Your Android App Into a Tool for AI Agents",
+      "url": "https://proandroiddev.com/appfunctions-1-0-is-stable-turning-your-android-app-into-a-tool-for-ai-agents-ad3bad998f4d?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "43458b003ab7",
+      "title": "Smart Recomposition in Jetpack Compose: Computed State and Deferred Reads",
+      "url": "https://proandroiddev.com/jetpack-compose-state-read-optimization-64e9fcbc4ca0?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "fa70f93d88d7",
+      "title": "Compose Multiplatform 1.13.0 Released",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/",
+      "source": "Kotlin Blog"
+    }
+  ],
+  "created_at": "2026-12-08T13:53:25.349465Z"
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[2026-12-16] [안드로이드 데일리 브리프] 젯팩 컴포즈 성능 최적화부터 새로운 생체 인증 라이브러리 및 AI 코딩 트렌드까지</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; max-width: 820px; margin: 0 auto; padding: 1.5rem 1rem 4rem; line-height: 1.7; color: #111827; background: #f9fafb; }
+    header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 1.45rem; margin: 0.25rem 0 0.75rem; line-height: 1.35; }
+    .meta { font-size: 0.88rem; color: #6b7280; }
+    audio { width: 100%; margin: 1rem 0 0.75rem; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .btn { display: inline-block; font-size: 0.85rem; padding: 0.35rem 0.75rem; border-radius: 8px; background: #eef2ff; color: #3730a3; text-decoration: none; font-weight: 600; }
+    .toc, .refs { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+    .toc ul, .refs ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+    .chapter { margin-bottom: 2rem; }
+    .chapter h2 { font-size: 1.15rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.35rem; }
+    .turn { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 0.85rem 1rem; margin: 0.65rem 0; }
+    .turn.host { border-left: 4px solid #3ddc84; }
+    .turn.expert { border-left: 4px solid #6366f1; }
+    .speaker { font-size: 0.82rem; font-weight: 700; color: #4b5563; margin-bottom: 0.2rem; }
+    .reaction { display: inline-block; background: #fef3c7; color: #92400e; font-size: 0.82rem; padding: 0.05rem 0.45rem; border-radius: 999px; margin: 0 0.2rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.86em; }
+    .source { color: #6b7280; font-size: 0.88em; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111827; color: #f3f4f6; }
+      header, .toc, .refs, .turn { background: #1f2937; border-color: #374151; }
+      .meta, .speaker, .source { color: #9ca3af; }
+      code { background: #374151; }
+      .btn { background: #312e81; color: #e0e7ff; }
+      .reaction { background: #78350f; color: #fde68a; }
+    }
+  </style>
+</head>
+<body>
+  <header id="intro">
+    <div class="meta">[android] · 2026-12-16 · 12:25 · TTS: gemini</div>
+    <h1>[안드로이드 데일리 브리프] 젯팩 컴포즈 성능 최적화부터 새로운 생체 인증 라이브러리 및 AI 코딩 트렌드까지</h1>
+    <p>최신 안드로이드 개발 소식을 깊이 있게 다루는 이번 에피소드에서는 젯팩 컴포즈 성능 개선과 AI 에이전트 활용법, 새로워진 AndroidX Biometric Compose 라이브러리, 그리고 안드로이드 CLI 툴링 및 코틀린 개발자들의 AI 활용 실태를 집중 분석합니다.</p>
+    <audio controls preload="metadata" src="https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-16/android-2026-12-16.mp3"></audio>
+    <div class="downloads">
+      <a class="btn" href="transcript.txt" download>📄 YouTube 자막 업로드용 (.txt)</a>
+      <a class="btn" href="transcript.vtt" download>💬 WebVTT 자막 (.vtt)</a>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <strong>챕터 목차</strong>
+    <ul>
+      <li><a href="#intro"><code>00:00</code> 인트로</a></li><li><a href="#ch-1"><code>00:02</code> 1. AndroidX Biometric 1.4.0 and Jetpack Compose</a></li><li><a href="#ch-2"><code>01:50</code> 2. Jetpack Compose 성능 최적화와 새로운 Biometric 라이브러리</a></li><li><a href="#ch-3"><code>05:21</code> 3. 안드로이드 CLI의 에이전트 대격변과 코틀린 개발자의 AI 실무</a></li><li><a href="#ch-4"><code>10:35</code> 4. 단신 라운드업 &amp; 클로징</a></li>
+    </ul>
+  </nav>
+
+  <section id="ch-1" class="chapter"><h2><code>00:02</code> 1. AndroidX Biometric 1.4.0 and Jetpack Compose</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">어, 준호 님 오늘 아침에 안드로이드 개발자 블로그 올라온 거 보셨어요? 완전 대박 소식 있던데요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아, 그 안드로이드엑스 바이오메트릭 라이브러리 리프레시된 거 말씀하시는 거죠? <span class="reaction">네 맞아요!</span> 저도 출근하면서 보는데 솔직히 좀 놀랐어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그니까요. 맨날 프래그먼트 감싸고 콜백 메서드 세 개씩 따로 처리하느라 골치 아팠잖아요. 드디어 컴포즈 전용으로 깔끔하게 나왔더라고요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞습니다. 이번에 일점사점영 버전으로 전면 개편되면서 안드로이드엑스 바이오메트릭 컴포즈가 드디어 공식 출시됐어요. 이제 컴포저블에서 바로 호출할 수 있습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와 진짜 컴포즈 쓰면서 인증 띄울 때마다 묘하게 불편했던 게 한두 가지가 아니었는데, 진짜 단비 같은 소식이네요. <span class="reaction">정말요</span></div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">게다가 화면 회전이나 폴더블 기기에서 펼칠 때 다이얼로그 날아가던 버그도 싹 잡혔어요. 콜백도 성공이랑 에러, 커스텀 폴백으로 딱 단순해졌고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오 콜백 지옥에서 진짜 탈출이네요. 게다가 금융앱이나 핀테크앱에서 중요하게 보는 암호화 키 조합 검증도 컴파일 타임에 미리 막아준다고 하더라고요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 약한 생체 인식이랑 암호화 키를 잘못 조합하면 런타임에 크래시 나던 걸 빌드 단계에서 잡아주니까 디버깅 시간이 엄청 줄어들 거예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">거기다 프롬프트 안에 글머리 기호 리스트나 커스텀 폴백 버튼도 네 개까지 넣을 수 있다면서요? UI 커스텀 폭이 진짜 넓어졌어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">핀테크 앱에서 송금할 때 거래 내역 요약 보여주고 비밀번호나 QR 코드로 전환하는 버튼 넣기가 훨씬 수월해졌죠. 웨어오스 연동까지 자동이라 개발자 입장에선 완벽합니다.</div></div></section><section id="ch-2" class="chapter"><h2><code>01:50</code> 2. Jetpack Compose 성능 최적화와 새로운 Biometric 라이브러리</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">생체 인증 이야기 이어서, 이번엔 정말 많은 분들이 기다리셨던 젯팩 컴포즈 성능 최적화 이야기로 넘어가볼까요? 120Hz 화면에서 8.3밀리초 프레임 예산 맞추는 게 진짜 보통 일이 아니잖아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 한 프레임이라도 놓치면 사용자들은 바로 버벅인다고 느끼니까요. 특히 애니메이션이나 리스트 스크롤할 때 미세하게 뚝 끊기는 현상 잡는 게 정말 골치 아프죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">이번에 구글에서 AI 코딩 에이전트한테 컴포즈 성능 최적화를 시킬 수 있는 공식 스킬을 공개했더라고요 <span class="reaction">어, 보셨어요?</span> 이거 명령어 한 줄이면 프로젝트에 바로 붙는다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, 안드로이드 CLI로 jetpack-compose-performance 스킬을 추가하면 끝이에요. 솔직히 에이전트한테 그냥 최적화하라고 시키면 옛날 방식 조언을 앵무새처럼 반복하거나 아무 데나 Immutable 붙이는 실수를 자주 하거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance"><span class="reaction">아 맞다,</span> 요즘은 Strong Skipping Mode가 기본이라 그런 예전 방식은 오히려 독이 될 수도 있잖아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정말 정확한 지적이에요. 게다가 에이전트들이 보통 첫 번째로 눈에 띄는 문제 하나 고치고 나면 빌드가 성공했다고 그냥 끝내버리는 경우가 많거든요. 그 밑에 진짜 심각한 프레임 드랍 병목 구간이 버티고 있는데 말이죠.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">그럼 이 공식 스킬을 쓰면 그런 맹점들을 다 피해 갈 수 있는 건가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 상태 관리, 레이아웃 측정, 애니메이션, 커스텀 모디파이어까지 컴포즈 성능을 깎아먹는 일곱 가지 핵심 영역을 체계적으로 싹 훑어줘요. 안드로이드파이 샘플 앱에 돌려봤더니 레이아웃 콜백 안에서 몰래 일어나던 백워드 라이트 문제까지 단번에 잡아내더라고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">백워드 라이트라니, 상상만 해도 리컴포지션 지옥에 빠지기 딱 좋은 구조네요 <span class="reaction">오, 소름 돋았어</span> 그런 미세한 안티패턴을 AI가 잡아주니까 실무 프로덕션 코드에 적용하면 진짜 든든하겠어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">구글 포토나 헬스 팀에서도 내부 프로덕션 코드에 이 스킬을 써보고 효과를 톡톡히 봤다고 하니까요. 여러분도 컴포즈 화면 개발하다가 묘하게 버벅인다 싶으면 꼭 한번 에이전트에 붙여서 감사 돌려보시는 걸 강력하게 추천합니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와, AI 에이전트까지 동원해서 컴포즈 코드를 뜯어고친다니까 진짜 미래에 사는 기분이네요. 자, 그리고 오늘 또 하나 주목해야 할 게 있죠? 바로 안드로이드엑스 Biometric 라이브러리가 버전 1.4.0으로 새로 나왔다는 소식이에요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">기다리던 분들 많으실 거예요. 이번에 biometric이랑 biometric-compose 두 가지 아티팩트로 완전히 쪼개서 재설계됐거든요. 이제 컴포저블 안에서 직접 생체 인증을 호출할 수 있어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance"><span class="reaction">아 진짜요?</span> 옛날에는 프래그먼트나 액티비티 래퍼 덕지덕지 붙이느라 꽤 골치 아팠는데, 컴포즈에서 다이렉트로 떨어진다니 구조가 엄청 깔끔해지겠네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 콜백도 성공, 에러, 커스텀 폴백 이렇게 딱 세 가지 명확한 결과로 들어와서 중복 다이얼로그 버그나 엉뚱한 예외 처리가 싹 사라졌어요. 화면 회전이나 폴더블 기기에서 화면 접힐 때도 다이얼로그가 알아서 잘 살아남고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">금융이나 핀테크 앱 개발할 때 보안 인증 흐름이 훨씬 자연스러워지겠어요. 비밀번호나 QR 코드 같은 커스텀 폴백 버튼도 네 개까지 넣을 수 있다면서요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 게다가 컴파일 타임에 키 조합 검증까지 싹 잡아주니까 앱 출시하고 나서 런타임 크래시 날 확률도 확 줄었습니다. 이번 기회에 인증 관련 레거시 코드 싹 정리해보시면 좋을 것 같아요.</div></div></section><section id="ch-3" class="chapter"><h2><code>05:21</code> 3. 안드로이드 CLI의 에이전트 대격변과 코틀린 개발자의 AI 실무</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">이번에는 개발 툴링이랑 요즘 다들 이야기하는 AI 에이전트 쪽으로 넘어가 볼까요? 솔직히 요즘 터미널 창에 에이전트 안 띄워두고 코딩하는 분들 거의 없잖아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 터미널이 단순한 명령어 입력창이 아니라 개발 파트너의 작업대가 됐죠. 특히 이번에 구글이 안드로이드 CLI를 에이전트 중심 인터페이스로 완전히 갈아엎었거든요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">에이전트 중심 CLI라니 좀 생소한데요? 기존 터미널 도구들이랑 구체적으로 뭐가 다른 거예요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">예전에는 에이전트가 ADB나 그레이들 명령어를 치면 사람이 보던 텍스트 로그를 그대로 파싱해야 했잖아요. <span class="reaction">아 맞아요, 줄바꿈이랑 정규식 깨지면 난리 나죠</span> 그렇죠. 이제는 구조화된 JSON 출력으로 바로 결과를 받으니까 헛발질이 싹 사라졌어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">게다가 구글 Antigravity나 Claude Code, Codex 전용 공식 플러그인까지 나왔고, 안드로이드 전용 스킬만 마흔 개 넘게 탑재됐습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">스킬이 마흔 개나요? 그중에서 실무에서 바로 써먹을 만한 핵심 기능은 뭔가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">제일 소름 돋았던 건 에이전트가 직접 젯팩 컴포즈 프리뷰를 렌더링하고 시각적으로 검증한다는 점이에요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">잠깐만요, 에이전트가 컴포즈 프리뷰를 본다고요? 안드로이드 스튜디오나 에뮬레이터도 안 켜고 그게 돼요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네, android preview 명령어로 레이아웃을 PNG 이미지랑 컴포넌트 트리 JSON으로 직접 뽑아내거든요. 에이전트가 자기가 짠 UI를 시각적으로 확인하고 패딩이나 정렬을 바로 수정하는 거죠. <span class="reaction">와, 진짜 신기하네요</span> 내부 벤치마크에서는 UI 수정 작업이 최대 77퍼센트나 빨라졌대요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">매번 전체 빌드 걸고 에뮬레이터에 앱 올리느라 몇 분씩 날리던 거 생각하면 체감이 엄청나겠네요. 컴포즈 성능 분석도 되나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그럼요. 불필요한 리컴포지션을 잡아주는 컴포즈 퍼포먼스 스킬이나 구글 플레이 정책 위반을 사전에 걸러주는 정책 인사이트 스킬, 심지어 R8 분석까지 전부 CLI 스킬로 들어갔어요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">와, 정책 검토까지요? 배포 직전에 리젝당해서 식은땀 흘리던 개발자들한테는 구세주 같은 기능이네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">거기에 파이어베이스 크래시라이틱스 연동도 대박입니다. 프로덕션에서 터진 크래시나 ANR 스택 트레이스를 에이전트가 직접 긁어오거든요. 특히 메모리 부족 OOM 터졌을 때 힙 덤프를 페르페토 트레이스로 내려받아 메모리 누수 지점을 짚어줍니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">프로덕션 OOM 힙 덤프를 에이전트가 페르페토로 읽는다니 믿기지가 않네요. 그런데 회사에 없는 희귀한 단말기에서만 재현되는 버그는 어쩌죠?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그것도 해결했어요. android device remote 명령어로 구글 클라우드의 실기기를 에이전트 작업 공간에 즉시 할당받을 수 있거든요. <span class="reaction">폴더블폰 없어도 되네요</span> 맞아요, 그리고 로컬에서는 안드로이드 디바이스 허브 데스크톱 창으로 ADB 연결 기기들을 실시간 미러링하면서 자유롭게 전환할 수 있습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">구글이 정말 에이전트 네이티브 개발 환경을 제대로 깔아주고 있네요. 이런 도구 혁신에 맞춰서 실제 코틀린 개발자들의 실무 방식도 많이 바뀌었을 것 같아요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">맞아요. 제트브레인에서 코틀린 컨프 2026 전후로 개발자 623명을 심층 설문했는데요. 무려 98퍼센트가 AI 코딩 도구를 이미 쓰고 있다고 답했습니다. 5년 이상 경력자가 절반이 넘는 설문인데도요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">시니어들까지 포함해서 98퍼센트면 사실상 업계 표준이 된 거네요. 단순 자동 완성 수준인가요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">아닙니다. 응답자의 94퍼센트가 여러 단계를 스스로 추론해서 처리하는 멀티스텝 에이전트를 쓰고 있었어요. 특히 원격 클라우드 에이전트보다는 로컬 CLI나 IDE 내장형 도구 선호도가 압도적이었습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">클라우드 에이전트보다 로컬 CLI를 훨씬 선호하는 이유는 뭘까요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">내 로컬 깃 브랜치 상태와 프로젝트 컨텍스트를 즉각 반영할 수 있고, 빌드 검증을 개발자 눈앞에서 통제할 수 있으니까요. 도구 중에서는 단연 Claude Code가 가장 많이 언급됐습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">역시 요즘 현업에선 Claude Code 반응이 제일 뜨겁네요. 그럼 설문에서 개발자들은 AI를 구체적으로 어떤 워크플로우로 굴리고 있었나요?</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">가장 두드러진 패턴이 바로 휴먼 인 더 루프 방식이었습니다. 응답자의 30퍼센트가 주관식으로 명확히 설명했는데요. 개발자가 지라 티켓을 분석해 작업 범위를 정의해주면, 에이전트가 코드를 짜고, 개발자는 인텔리제이나 안드로이드 스튜디오에서 변경점을 꼼꼼히 리뷰한 뒤 테스트를 통과시키는 구조예요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">에이전트한테 무작정 운전대를 넘기는 게 아니라, 개발자가 확실한 오케스트레이터이자 코드 리뷰어로 자리를 잡은 거군요. 낯선 레거시 코드 파악할 때도 진짜 도움 많이 되겠어요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">정확합니다. 문서가 부족한 레거시 도메인을 빠르게 학습하거나, 복잡한 재현 불가능 버그의 원인 후보군을 좁힐 때 에이전트가 엄청난 시간을 아껴주거든요. 결국 우리는 타이핑 치는 노동에서 벗어나 시스템 아키텍처와 제품 안정성 검증에 더 집중하게 되는 셈입니다.</div></div></section><section id="ch-4" class="chapter"><h2><code>10:35</code> 4. 단신 라운드업 &amp; 클로징</h2><div class="turn host"><div class="speaker">민지</div><div class="utterance">맞아요. 진짜 오늘 나눈 이야기들만 봐도 안드로이드 개발 환경이 정말 빠르게 바뀌고 있다는 게 실감 나네요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">그렇죠. 오늘 다룬 내용들 핵심만 짚어봐도 꽤 묵직했잖아요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">Jetpack Compose 성능 최적화부터 시작해서 새로 나온 AndroidX Biometric Compose, 그리고 CLI 툴이랑 AI 에이전트 워크플로우까지 쭉 훑었죠.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">당장 내일 출근해서 해볼 만한 액션 아이템도 명확해요 <span class="reaction">완전 실무 꿀팁이죠</span> 일단 프로젝트에서 FragmentActivity 때문에 골치 아팠던 생체 인증 로직이 있다면 Biometric Compose 알파 버전 한번 띄워보시고요.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">순수 Compose 환경으로 가볍게 마이그레이션할 각을 재보는 거군요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">네. 그리고 팀 내에서 AI 코딩 툴을 쓰실 때는 무작정 전체 코드를 맡기기보다는, 아까 말씀드린 휴먼 인 더 루프 방식으로 테스트 코드 작성이나 레거시 분석 같은 좁은 범위부터 점진적으로 적용해보시면 좋겠습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">진짜 그게 핵심 같아요. 조급해하지 말고 우리 워크플로우에 맞게 레버리지 삼는 태도요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">도구는 계속 쏟아져 나오니까요 <span class="reaction">맞아요, 다 쫓아가긴 벅차죠</span> 원리를 이해하고 차근차근 내 것으로 만드는 엔지니어링 기본기가 결국 제일 중요합니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">오늘 방송 들으시면서 팀에서 실제로 겪고 계신 Compose 최적화 고민이나 AI 툴 도입 경험이 있다면 댓글이나 메일로 편하게 남겨주세요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">청취자분들이 현업에서 어떻게 풀고 계시는지 저희도 너무 궁금하거든요. 재미있는 사례는 다음 에피소드에서 또 소개해 드리겠습니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">다음 시간에는 더 흥미진진한 Kotlin 2.0 생태계 소식과 최신 아키텍처 이야기로 돌아올게요.</div></div>
+<div class="turn expert"><div class="speaker">준호</div><div class="utterance">오늘도 빌드 에러 없는 편안한 코딩 하루 되시길 바랍니다.</div></div>
+<div class="turn host"><div class="speaker">민지</div><div class="utterance">지금까지 안드로이드 데일리 브리프였습니다. 다들 다음 시간에 또 만나요!</div></div></section>
+
+  <section class="refs">
+    <strong>참고 기사</strong>
+    <ul>
+      <li><a href="https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent" target="_blank" rel="noopener">Catching Jetpack Compose performance gotchas with your AI coding agent</a> <span class="source">(Android Developers Blog)</span></li>
+<li><a href="https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android" target="_blank" rel="noopener">Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android</a> <span class="source">(Android Developers Blog)</span></li>
+<li><a href="https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling" target="_blank" rel="noopener">Compose Previews, Crashlytics signals, profiling, and 40+ skills — what&#x27;s new in Android CLI and skills</a> <span class="source">(Android Developers Blog)</span></li>
+<li><a href="https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/" target="_blank" rel="noopener">How Kotlin developers are using AI today</a> <span class="source">(Kotlin Blog)</span></li>
+    </ul>
+  </section>
+</body>
+</html>

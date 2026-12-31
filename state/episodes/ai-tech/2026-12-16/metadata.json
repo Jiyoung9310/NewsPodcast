@@ -1,0 +1,164 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-16",
+  "episode_title": "AI 에이전트의 명암: 급증하는 PR과 비용, 그리고 개발자의 생존 전략",
+  "episode_summary": "AI 코딩 에이전트와 서비스 사용량이 급증하면서 변화하는 개발 생태계와 비용 구조를 심층 분석하고, 빅테크 및 커뮤니티의 뜨거운 화제를 살펴봅니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-16/ai-tech-2026-12-16.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-16/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-16/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-16/transcript.txt",
+  "audio_size_bytes": 15515984,
+  "duration_seconds": 967.65,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 141.85
+    },
+    {
+      "chapter_index": 2,
+      "title": "Gemini Decision 2부터 ChatGPT 탭 통합까지, AI 개발 생태계 대격변",
+      "start_seconds": 145.4,
+      "duration_seconds": 225.33
+    },
+    {
+      "chapter_index": 3,
+      "title": "에이전트의 시간표와 시스템 엔지니어링의 대변혁",
+      "start_seconds": 372.33,
+      "duration_seconds": 204.49
+    },
+    {
+      "chapter_index": 4,
+      "title": "AI 시대의 개발자 역량과 오픈소스 생태계의 위기",
+      "start_seconds": 578.42,
+      "duration_seconds": 225.16
+    },
+    {
+      "chapter_index": 5,
+      "title": "퀵 라운드업 및 클로징",
+      "start_seconds": 805.18,
+      "duration_seconds": 160.68
+    }
+  ],
+  "articles": [
+    {
+      "id": "99de9dac0fec",
+      "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
+      "url": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "668bebbc222b",
+      "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+      "url": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c976762bd91c",
+      "title": "Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델",
+      "url": "https://news.hada.io/topic?id=39091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6bcb57b1b47e",
+      "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
+      "url": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "08b29789d152",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "source": "Hacker News"
+    },
+    {
+      "id": "44b6993080b6",
+      "title": "MNT Research의 AI 정책",
+      "url": "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "33e817d07c0e",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "018e300bad78",
+      "title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
+      "url": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "4de6a683130c",
+      "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
+      "url": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d072d8a69367",
+      "title": "네이버 AI 에이전트 서비스, 버드 출시",
+      "url": "https://news.hada.io/topic?id=39090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "ed0d160274ea",
+      "title": "AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?",
+      "url": "https://news.hada.io/topic?id=39088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "99c91fd75ae0",
+      "title": "메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까?",
+      "url": "https://news.hada.io/topic?id=39082&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b02078b1b8bf",
+      "title": "ACE Music V1 Flash - 노트북에서 최대 10분짜리 노래를 생성하는 AI 모델",
+      "url": "https://news.hada.io/topic?id=39081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "0b934048628e",
+      "title": "Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임",
+      "url": "https://news.hada.io/topic?id=39100&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "d5d13d2aa08e",
+      "title": "AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다",
+      "url": "https://news.hada.io/topic?id=39083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6b5c4403920d",
+      "title": "Ask HN: Hacker News가 점점 느려지고 있나요?",
+      "url": "https://news.hada.io/topic?id=39075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "2e21538de471",
+      "title": "CVS가 사용을 의무화한 처방전 앱, 이용자 건강 정보로 AI를 학습시키고 광고 판매",
+      "url": "https://news.hada.io/topic?id=39074&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "bb79fed3f9f0",
+      "title": "ChatGPT, Chat과 Work를 통합하고 Codex와 사용량 한도 공유",
+      "url": "https://news.hada.io/topic?id=39073&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "39e658c01e23",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "source": "Hacker News"
+    }
+  ],
+  "created_at": "2026-12-16T07:29:23.467007Z"
+}

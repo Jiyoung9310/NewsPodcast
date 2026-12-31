@@ -1,0 +1,194 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-21",
+  "episode_title": "[AI·테크 데일리 딥다이브] OpenAI 수학 난제 해결 주장부터 Anthropic 사태, Git AI 코드 생존율 분석까지",
+  "episode_summary": "오늘의 테크 헤드라인과 OpenAI의 밀레니엄 수학 문제 해결 주장, 앤스로픽의 연구 제한 정책을 둘러싼 논란을 짚어보고, AI 코딩 도구의 실제 생존율 분석과 최신 소프트웨어 엔지니어링 트렌드를 깊이 있게 파헤칩니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-21/ai-tech-2026-12-21.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-21/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-21/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-21/transcript.txt",
+  "audio_size_bytes": 15794763,
+  "duration_seconds": 985.05,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 171.25
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 에이전트 시대의 명암: 코드 생존율부터 방화벽까지",
+      "start_seconds": 174.8,
+      "duration_seconds": 173.04
+    },
+    {
+      "chapter_index": 3,
+      "title": "실무 개발 트렌드와 AI 바퀴벌레",
+      "start_seconds": 349.44,
+      "duration_seconds": 210.11
+    },
+    {
+      "chapter_index": 4,
+      "title": "긱뉴스의 뜨거운 감자들: 개인정보 유출부터 반도체 직물 예술까지",
+      "start_seconds": 561.15,
+      "duration_seconds": 211.28
+    },
+    {
+      "chapter_index": 5,
+      "title": "최신 테크 및 과학계 이슈 딥다이브",
+      "start_seconds": 774.03,
+      "duration_seconds": 209.22
+    }
+  ],
+  "articles": [
+    {
+      "id": "1283eab85cca",
+      "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
+      "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "5be16847449c",
+      "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+      "url": "https://news.hada.io/topic?id=39354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "9f2d413ad795",
+      "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+      "url": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "dfca85f3d703",
+      "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
+      "url": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "24ff82727aa2",
+      "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+      "url": "https://news.hada.io/topic?id=39355&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "82be8f6011eb",
+      "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 눌러앉는다면?",
+      "url": "https://news.hada.io/topic?id=39351&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "ccb3ec3261ed",
+      "title": "유리수체 ℚ 위의 타원곡선에 대한 버치-스위너턴다이어 랭크 추측",
+      "url": "https://news.hada.io/topic?id=39342&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "c555bac6bc21",
+      "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
+      "url": "https://news.hada.io/topic?id=39341&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "6f12caec3980",
+      "title": "Claudn’t - 모든 요청을 거절하는 챗봇",
+      "url": "https://news.hada.io/topic?id=39340&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "ba72713304dc",
+      "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
+      "url": "https://news.hada.io/topic?id=39362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "01aff478e0d1",
+      "title": "미 당국, 우유와 소고기서 하수 슬러지 유래 ‘영원한 화학물질’ 검출하고도 위험 축소",
+      "url": "https://news.hada.io/topic?id=39361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "cfbb105fbcbd",
+      "title": "Show HN: 링크를 따라 깊이 파고드는 웹 브라우저",
+      "url": "https://news.hada.io/topic?id=39360&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "57e500d6d29c",
+      "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
+      "url": "https://news.hada.io/topic?id=39357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "44fc42caac24",
+      "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+      "url": "https://news.hada.io/topic?id=39356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "8479d268de15",
+      "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
+      "url": "https://news.hada.io/topic?id=39353&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b8d29124677c",
+      "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
+      "url": "https://news.hada.io/topic?id=39352&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "bef098f48a29",
+      "title": "Ask GN: 유튜브 쇼츠 조회수는 한 달 4만인데 앱 설치로 안 이어질 때, 어떻게 연결하셨나요?",
+      "url": "https://news.hada.io/topic?id=39350&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b8769b2eaf6c",
+      "title": "컴퓨터 칩을 짜 넣은 화려한 디네(Diné) 직물",
+      "url": "https://news.hada.io/topic?id=39349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "7184af4481ec",
+      "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
+      "url": "https://news.hada.io/topic?id=39345&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3e05770872a1",
+      "title": "이제 Electron에서 벗어났을까?",
+      "url": "https://news.hada.io/topic?id=39344&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "a7cfa8806caf",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge"
+    },
+    {
+      "id": "7141433172c0",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "23527102dc84",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "c3301701eef4",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch"
+    }
+  ],
+  "created_at": "2026-12-20T19:13:11.996570Z"
+}

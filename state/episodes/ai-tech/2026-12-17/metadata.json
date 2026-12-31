@@ -1,0 +1,158 @@
+{
+  "topic": "ai-tech",
+  "date": "2026-12-17",
+  "episode_title": "[AI 데일리 딥다이브] DeepSeek V4.1 Flash의 코딩 벤치마크 급부상과 차세대 AI 에이전트 생태계",
+  "episode_summary": "오늘의 테크 및 AI 주요 소식으로 DeepSeek V4.1 Flash의 놀라운 코딩 벤치마크 성과, 구글의 새로운 멀티모달·음성 에이전트 모델 Gemini Live 1/Duplex, 그리고 개발자 생산성을 혁신하는 다양한 AI 도구와 에이전트 전용 브라우저 트렌드를 깊이 있게 살펴봅니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-ai-tech-2026-12-17/ai-tech-2026-12-17.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-17/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-17/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/ai-tech/2026-12-17/transcript.txt",
+  "audio_size_bytes": 17224842,
+  "duration_seconds": 1074.34,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 오늘의 테크 헤드라인",
+      "start_seconds": 1.95,
+      "duration_seconds": 106.28
+    },
+    {
+      "chapter_index": 2,
+      "title": "AI 에이전트와 실무 개발 도구",
+      "start_seconds": 109.83,
+      "duration_seconds": 228.25
+    },
+    {
+      "chapter_index": 3,
+      "title": "개발 생태계의 거대한 지진",
+      "start_seconds": 339.68,
+      "duration_seconds": 274.97
+    },
+    {
+      "chapter_index": 4,
+      "title": "클로드 폭탄, AI 공방전, 그리고 모바일 디지털 주권",
+      "start_seconds": 616.25,
+      "duration_seconds": 294.78
+    },
+    {
+      "chapter_index": 5,
+      "title": "퀵 라운드업 및 클로징",
+      "start_seconds": 912.63,
+      "duration_seconds": 159.91
+    }
+  ],
+  "articles": [
+    {
+      "id": "dd0e8bdd06a9",
+      "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+      "url": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "60af8b1f9eda",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News"
+    },
+    {
+      "id": "043c2a65b295",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "f59b7fb56148",
+      "title": "Show GN: BrowserDo·Embiody 0.9 – AI 에이전트 전용 브라우저",
+      "url": "https://news.hada.io/topic?id=39154&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "534ee8932662",
+      "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+      "url": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "e7ab7f758d08",
+      "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+      "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "ef9dbe2736f2",
+      "title": "DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위",
+      "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "007849d96f5d",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ab56cddde3d5",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News"
+    },
+    {
+      "id": "8b47db7a4157",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "358a0bfee7a9",
+      "title": "가장 쓰라린 교훈 (The Bitterest Lesson)",
+      "url": "https://news.hada.io/topic?id=39157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "2392b85cb87e",
+      "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+      "url": "https://news.hada.io/topic?id=39152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "ec764b2627e2",
+      "title": "풀 리퀘스트를 없애고 장점만 남기기",
+      "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "3c80276e8591",
+      "title": "RTX 4090 두 장으로 AI를 돌리고 샤워할 물을 데우는 월 799달러짜리 온수기",
+      "url": "https://news.hada.io/topic?id=39136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "b3591d0acd59",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "ffd8bfd50516",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "e2b3caeccae8",
+      "title": "Tell HN: 캐나다에서 사생활 보호를 무너뜨리는 법안 C-22가 막 통과됐고, 기업들이 떠나고 있습니다",
+      "url": "https://news.hada.io/topic?id=39155&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    },
+    {
+      "id": "34e054c1fafa",
+      "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+      "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "source": "GeekNews"
+    }
+  ],
+  "created_at": "2026-12-17T07:43:41.039439Z"
+}

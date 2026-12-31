@@ -1,0 +1,68 @@
+{
+  "topic": "android",
+  "date": "2026-12-28",
+  "episode_title": "[안드로이드 브리프] Claude Code 실무 세팅부터 OkHttp HttpEngine, 온디바이스 AI 가드레일, 샤잠 알고리즘까지",
+  "episode_summary": "최신 안드로이드 개발 트렌드를 짚어봅니다. Claude Code CLI 실무 연동 팁, OkHttp-HttpEngine 알파 버전의 네트워크 폴백 분석, 코틀린 기반 모바일 AI 에이전트 보안 가드레일, 그리고 샤잠의 오디오 핑거프린팅 원리를 Kotlin으로 구현하는 심층 아키텍처를 다룹니다.",
+  "audio_filename": "episode.mp3",
+  "audio_url": "https://github.com/Jiyoung9310/NewsPodcast/releases/download/ep-android-2026-12-28/android-2026-12-28.mp3",
+  "script_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-28/script.html",
+  "transcript_vtt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-28/transcript.vtt",
+  "transcript_txt_url": "https://Jiyoung9310.github.io/NewsPodcast/episodes/android/2026-12-28/transcript.txt",
+  "audio_size_bytes": 9671478,
+  "duration_seconds": 602.72,
+  "tts_engine": "gemini",
+  "guid_suffix": null,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "title": "오프닝 및 모바일 네트워크 생태계 동향",
+      "start_seconds": 1.95,
+      "duration_seconds": 98.51
+    },
+    {
+      "chapter_index": 2,
+      "title": "OkHttp-HttpEngine 알파 버전의 명암과 실무 마이그레이션 전략",
+      "start_seconds": 102.06,
+      "duration_seconds": 184.7
+    },
+    {
+      "chapter_index": 3,
+      "title": "안드로이드 AI 개발의 현실: CLI 에이전트부터 오디오 핑거프린팅까지",
+      "start_seconds": 288.36,
+      "duration_seconds": 210.7
+    },
+    {
+      "chapter_index": 4,
+      "title": "오늘의 테크 토크 마무리와 실무 인사이트",
+      "start_seconds": 500.66,
+      "duration_seconds": 100.27
+    }
+  ],
+  "articles": [
+    {
+      "id": "c66681f46797",
+      "title": "Setting Up Claude Code CLI for Android: 3 Real Gotchas Nobody Mentions",
+      "url": "https://proandroiddev.com/setting-up-claude-code-cli-for-android-3-real-gotchas-nobody-mentions-78f0ff2b101b?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "dd4dbfc639cb",
+      "title": "Guardrailing Mobile AI Agents in Kotlin: PII Redaction and Tool Fencing",
+      "url": "https://proandroiddev.com/guardrailing-mobile-ai-agents-in-kotlin-pii-redaction-and-tool-fencing-0d432d7eeffd?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "7876ba417c78",
+      "title": "How Can Shazam Recognize a Song When You Missed the Beginning?",
+      "url": "https://proandroiddev.com/how-can-shazam-recognize-a-song-when-you-missed-the-beginning-f0b89ad64bf7?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    },
+    {
+      "id": "c0423e924794",
+      "title": "okhttp-httpengine alpha01: Catch Silent OkHttp Fallbacks",
+      "url": "https://proandroiddev.com/okhttp-httpengine-alpha01-catch-silent-okhttp-fallbacks-23522ec813fc?source=rss----c72404660798---4",
+      "source": "ProAndroidDev"
+    }
+  ],
+  "created_at": "2026-12-27T19:18:30.057854Z"
+}
